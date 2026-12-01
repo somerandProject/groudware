@@ -1,0 +1,8 @@
+[
+    {
+        "@" : "switch",
+        "title" : "@use_proximity_sensor",
+        "description" : "@use_proximity_sensor_des",
+	    "key" : "proximitySensorLock"
+    }
+]

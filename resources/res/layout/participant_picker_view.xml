@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="70.0dip" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:gui="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="60.0dip" android:layout_height="60.0dip" android:layout_marginStart="10.0dip">
+        <com.google.android.material.imageview.ShapeableImageView android:id="@id/participant_view" android:layout_width="50.0dip" android:layout_height="50.0dip" android:scaleType="centerCrop" android:layout_centerVertical="true" android:contentDescription="@string/group_participant" gui:shapeAppearance="@style/ShapeAppearance.Circular" />
+        <ImageView android:id="@id/delete_participant" android:background="@drawable/qd_delete_button_bg" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginTop="2.5dip" android:contentDescription="@string/delete_participant" android:layout_marginEnd="2.5dip" android:layout_alignParentEnd="true" gui:srcCompat="@drawable/ic_close_black_24dp" />
+    </RelativeLayout>
+    <TextView android:layout_gravity="center_horizontal" android:id="@id/participant_name" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/ParticipantNameStyle" />
+</LinearLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/date_header" android:paddingTop="20.0dip" android:paddingBottom="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" style="@style/HomeActivityNameTextView" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/info_row" android:paddingTop="15.0dip" android:paddingBottom="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+                <TextView android:id="@id/time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentStart="true" style="@style/HistoryDetailRowTextStyle" />
+                <TextView android:id="@id/call_result" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:textAllCaps="true" android:paddingStart="8.0dip" android:layout_toEndOf="@id/time" style="@style/HistoryDetailRowTextStyle" />
+                <LinearLayout android:orientation="vertical" android:id="@id/end_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/HistoryDetailRowTextStyle">
+                    <TextView android:theme="@style/HistoryDetailRowTextStyle" android:id="@id/duration" android:layout_width="fill_parent" android:layout_height="wrap_content" android:textAlignment="viewEnd" />
+                    <TextView android:theme="@style/HistoryDetailRowTextStyle" android:id="@id/account_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:textAlignment="viewEnd" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toStartOf="@id/end_container">
+                    <TextView android:layout_gravity="center_vertical" android:id="@id/called_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="5.0dip" style="@style/HistoryDetailRowTextStyle" />
+                    <ImageView android:layout_gravity="center_vertical" android:id="@id/recording_protected" android:visibility="gone" android:layout_width="15.0dip" android:layout_height="15.0dip" android:src="@drawable/ic_protected_lock" android:layout_marginStart="5.0dip" android:layout_marginEnd="5.0dip" />
+                </LinearLayout>
+            </RelativeLayout>
+            <cz.acrobits.softphone.widget.PlaybackControlsView android:id="@id/recording_playback_controls" android:paddingTop="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="4.0dip" />
+        </LinearLayout>
+        <View android:background="@color/contact_item_divider_color" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" />
+    </LinearLayout>
+</LinearLayout>

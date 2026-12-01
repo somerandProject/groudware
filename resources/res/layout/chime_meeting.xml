@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/chime_home_bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent" android:keepScreenOn="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/active_speaker_view_layout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <cz.acrobits.softphone.chime.widget.ChimeActiveSpeakerView android:id="@id/active_speaker_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <Space android:id="@id/top_shadow_guide" android:layout_width="fill_parent" android:layout_height="50.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/meeting_top_controls_view_layout" app:layout_constraintVertical_bias="0.0" />
+        <FrameLayout android:id="@id/top_controls_shadow" android:background="@drawable/chime_tile_top_shadow_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="@id/top_shadow_guide" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.0" />
+        <Space android:id="@id/bottom_shadow_guide" android:layout_width="fill_parent" android:layout_height="50.0dip" app:layout_constraintBottom_toTopOf="@id/meeting_bottom_controls_view_layout" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="1.0" />
+        <FrameLayout android:id="@id/bottom_controls_shadow" android:background="@drawable/chime_tile_bottom_shadow_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="@id/bottom_shadow_guide" app:layout_constraintVertical_bias="1.0" />
+        <FrameLayout android:id="@id/meeting_top_controls_view_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+            <cz.acrobits.softphone.chime.widget.MeetingTopControls android:id="@id/meeting_top_controls_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" />
+        </FrameLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/attendees_view" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="15.0dip" android:layout_marginBottom="5.0dip" app:layout_constraintBottom_toTopOf="@id/meeting_bottom_controls_view_layout" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/meeting_top_controls_view_layout" app:layout_constraintVertical_bias="0.0" />
+        <cz.acrobits.softphone.chime.widget.ChimeFloatingSpeakerView android:id="@id/floating_speaker_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@id/meeting_bottom_controls_view_layout" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="1.0" />
+        <FrameLayout android:id="@id/meeting_info_view" android:background="@color/chime_home_bg_color" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <FrameLayout android:id="@id/meeting_bottom_controls_view_layout" android:paddingTop="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip" android:layout_alignParentBottom="true" app:layout_constraintBottom_toBottomOf="parent">
+            <cz.acrobits.softphone.chime.widget.MeetingBottomControls android:id="@id/meeting_bottom_controls_view" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="24.0dip" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group>
+        <clip-path android:pathData="M0,0h24v24h-24z" />
+        <path android:fillColor="@color/chime_meeting_options_dialog_color" android:pathData="M15.2426,6.3436L5.3431,16.2431C4.9526,16.6336 4.9526,17.2668 5.3431,17.6573C5.7336,18.0478 6.3668,18.0478 6.7573,17.6573L16.6568,7.7578C17.0473,7.3673 17.0473,6.7341 16.6568,6.3436C16.2663,5.9531 15.6331,5.9531 15.2426,6.3436Z" />
+        <path android:fillColor="@color/chime_meeting_options_dialog_color" android:pathData="M16.6569,16.2423L6.7574,6.3429C6.3669,5.9523 5.7337,5.9523 5.3432,6.3429C4.9526,6.7334 4.9526,7.3665 5.3432,7.7571L15.2427,17.6566C15.6332,18.0471 16.2664,18.0471 16.6569,17.6566C17.0474,17.266 17.0474,16.6329 16.6569,16.2423Z" />
+    </group>
+</vector>

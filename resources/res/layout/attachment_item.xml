@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:gui="http://schemas.android.com/apk/res-auto">
+    <cz.acrobits.softphone.widget.PlaybackControlsView android:id="@id/playback_view" android:background="@android:color/black" android:padding="10.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" gui:hideMoreIcon="true" />
+    <RelativeLayout android:id="@id/graphic_container" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/image_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:scaleType="centerCrop" android:contentDescription="@string/attachemnt_view" />
+    </RelativeLayout>
+    <ProgressBar android:layout_gravity="center" android:id="@id/circular_progress_bar" android:visibility="gone" android:layout_width="@dimen/attachment_progress_size" android:layout_height="@dimen/attachment_progress_size" android:max="100" android:progress="0" android:secondaryProgress="100" android:indeterminate="false" android:progressDrawable="@drawable/circle_progress_bar" android:min="0" style="?android:progressBarStyleHorizontal" />
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/attachment_item_delete_progress" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ProgressBar android:layout_gravity="center_vertical" android:layout_width="35.0dip" android:layout_height="35.0dip" android:layout_margin="5.0dip" />
+        <TextView android:textSize="16.0sp" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:text="@string/deletion" />
+    </LinearLayout>
+</FrameLayout>

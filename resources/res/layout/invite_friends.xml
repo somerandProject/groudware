@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/message_layout" android:background="@color/message_detail_bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="top" android:id="@id/addressView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_above="@id/bottom_container" />
+    <FrameLayout android:id="@id/bottom_container" android:tag="toolbar" android:background="@color/message_detail_bg_color" android:paddingBottom="@dimen/message_container_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/message_container_padding" android:layout_alignParentBottom="true" />
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/call_item_secure_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitCenter" android:contentDescription="@string/secure_calls" />
+    <TextView android:textSize="12.0sp" android:textStyle="bold" android:ellipsize="marquee" android:id="@id/call_item_secure_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_below="@id/call_item_secure_image" android:layout_centerHorizontal="true" style="@style/InCallNumberStyle" />
+</RelativeLayout>

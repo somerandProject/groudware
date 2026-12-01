@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/conditions" android:layout_centerVertical="true" android:contentDescription="@string/form_subtitle" android:layout_marginEnd="5.0dip" android:layout_toStartOf="@id/add_conditions" style="?settingsTitleTextStyle" />
+            <com.google.android.material.floatingactionbutton.FloatingActionButton android:id="@id/add_conditions" android:background="@color/actionbar_background_color" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_marginTop="10.0dip" android:contentDescription="@string/new_condition" android:layout_marginEnd="10.0dip" android:layout_alignParentEnd="true" app:srcCompat="@drawable/ic_add_white_24dp" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/list_conditions" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="16.0dip" />
+        <TextView android:textSize="14.0sp" android:id="@id/no_conditions" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_conditions" android:contentDescription="@string/form_footer" style="?settingsTitleTextStyle" />
+        <View android:id="@id/separator" android:background="@color/settings_divider_color" android:layout_width="fill_parent" android:layout_height="1.0px" android:contentDescription="@string/form_separator" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" />
+        <RelativeLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/actions" android:layout_centerVertical="true" android:contentDescription="@string/form_subtitle" android:layout_marginEnd="5.0dip" android:layout_toStartOf="@id/add_actions" style="?settingsTitleTextStyle" />
+            <com.google.android.material.floatingactionbutton.FloatingActionButton android:id="@id/add_actions" android:background="@color/actionbar_background_color" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_marginTop="10.0dip" android:contentDescription="@string/new_action" android:layout_marginEnd="10.0dip" android:layout_alignParentEnd="true" app:srcCompat="@drawable/ic_add_white_24dp" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/list_actions" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="16.0dip" />
+        <TextView android:textSize="14.0sp" android:id="@id/no_actions" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_actions" android:contentDescription="@string/form_footer" style="?settingsTitleTextStyle" />
+    </LinearLayout>
+</ScrollView>

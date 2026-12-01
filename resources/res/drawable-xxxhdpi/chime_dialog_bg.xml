@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="20.0dip" />
+    <stroke android:width="1.0dip" android:color="@color/chime_meeting_schedule_conflicts_dialog_bg_border_color" />
+    <gradient android:startColor="@color/chime_dialog_bg_start_color" android:endColor="@color/chime_dialog_bg_end_color" android:angle="270.0" android:type="linear" />
+</shape>

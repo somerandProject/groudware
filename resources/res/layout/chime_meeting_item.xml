@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/chime_meeting_item_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/join_meeting_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="20.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:srcCompat="@drawable/ic_chime_join_meeting" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/right_container_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true">
+        <ImageView android:id="@id/share_meeting_view" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginEnd="16.0dip" app:srcCompat="@drawable/ic_meeting_share" />
+        <ImageView android:id="@id/schedule_meeting_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="16.0dip" app:srcCompat="@drawable/ic_chime_calender" />
+        <ImageView android:id="@id/setup_meeting_view" android:layout_width="wrap_content" android:layout_height="wrap_content" app:srcCompat="@drawable/ic_chime_create_meeting_setup" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toStartOf="@id/right_container_view" android:layout_toEndOf="@id/join_meeting_view">
+        <TextView android:id="@id/main_text_view" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/ChimeMeetingItemTextStyle" />
+        <TextView android:id="@id/secondary_text_view" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/ChimeMeetingItemSecondaryTextStyle" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector android:drawable="@drawable/$our_ringer_anim__0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <target android:name="path_5" android:animation="@drawable/$our_ringer_anim__1" />
+    <target android:name="path_4" android:animation="@drawable/$our_ringer_anim__2" />
+    <target android:name="path_6" android:animation="@drawable/$our_ringer_anim__3" />
+    <target android:name="path_7" android:animation="@drawable/$our_ringer_anim__4" />
+    <target android:name="path_3" android:animation="@drawable/$our_ringer_anim__5" />
+</animated-vector>

@@ -1,0 +1,19 @@
+{
+  "message_received_count_color" : "@received_count_color",
+  "message_list_background" : "@item_normal_bg_color",
+  "message_sent_text2" : "#383838",
+  "message_received_text2" : "white",
+  "message_sent_background" : "#e6e6e6",
+  "message_received_background" : "#3a6a88",
+  "message_sent_smart_background" : "none",
+  "message_conversation_background" : "@conversation_screen_bg_color",
+  "message_header" : "#999999",
+  "message_sent_link":"#0000FF",
+  "message_received_link":"#0000FF",
+  "message_send_button_background":"@toolbar_background",
+  "message_input_text_color":"#000000",
+  "message_status_read":"@toolbar_background",
+  "message_status_unread":"@message_conversation_background",
+  "message_typing_dots_color":"@toolbar_background",
+  "message_bottom_container_background":"@message_detail_bg_color"
+}

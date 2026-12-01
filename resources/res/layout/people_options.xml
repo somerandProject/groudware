@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/toolbar" />
+    <LinearLayout android:layout_gravity="fill_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="8.0dip">
+        <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="8.0dip" android:text="@string/lbl_general" style="@style/PeopleOptionHeaderStyle" />
+        <androidx.appcompat.widget.SwitchCompat android:id="@id/notification_switch" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="8.0dip" android:checked="true" android:text="@string/notifications" style="@style/PeopleOptionMainTextStyle" />
+        <LinearLayout android:orientation="vertical" android:id="@id/sound_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="8.0dip" android:layout_marginTop="4.0dip" android:layout_marginBottom="4.0dip">
+            <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/sound" style="@style/PeopleOptionMainTextStyle" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/txt_selected_ringtone" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/PeopleOptionTextStyle" />
+        </LinearLayout>
+        <androidx.appcompat.widget.SwitchCompat android:id="@id/vibrate_switch" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="8.0dip" android:layout_marginTop="4.0dip" android:checked="true" android:text="@string/lbl_vibrate" style="@style/PeopleOptionMainTextStyle" />
+    </LinearLayout>
+    <View android:id="@id/group_divider" android:background="@color/item_divider_color" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="8.0dip" />
+    <LinearLayout android:orientation="vertical" android:id="@id/contact_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="8.0dip">
+        <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="8.0dip" android:text="@string/lbl_people_in_conversation" style="@style/PeopleOptionHeaderStyle" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/contact_list" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="4.0dip" />
+    </LinearLayout>
+</LinearLayout>

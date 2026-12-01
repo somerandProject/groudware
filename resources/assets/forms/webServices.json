@@ -1,0 +1,353 @@
+[
+    {
+        "@": "group",
+        "title": "@custom_web_callback",
+        "description" : "@custom_web_callback_footer",
+        "items": [
+            {
+                "@" : "label",
+                "title" : "@see_docs",
+                "action" : {
+                    "@" : "link",
+                    "href" : "https://doc.acrobits.net/api/client/web_callback.html"
+                }
+            },
+            {
+                "@": "label",
+                "title": "@web_callback",
+                "action": {
+                    "@": "form",
+                    "name": "web_callback"
+                }
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@lbl_callthrough",
+        "description" : "@lbl_callthrough_footer",
+        "condition" : {
+            "@" : "hasCellularNetwork",
+            "negate" : true
+        },
+        "items": [
+            {
+                "@" : "label",
+                "title" : "@see_docs",
+                "action" : {
+                    "@" : "link",
+                    "href" : "https://doc.acrobits.net/api/client/web_callthrough.html"
+                }
+            },
+            {
+                "@" : "switch",
+                "title" : "@enabled",
+                "key" : "cth_enabled"
+            },
+            {
+                "@" : "input",
+                "title" : "@dial_string",
+                "key" : "cth_dialString",
+                "condition" : {
+                    "@" : "match",
+                    "key" : "cth_enabled",
+                    "value" : true
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@lbl_contact_title",
+                "key" : "cth_contact_title",
+                "condition" : {
+                    "@" : "match",
+                    "key" : "cth_enabled",
+                    "value" : true
+                }
+            },
+            {
+                "@" : "switch",
+                "title" : "@web_service",
+                "key" : "cth_ws_enabled",
+                "condition" : {
+                    "@" : "match",
+                    "key" : "cth_enabled",
+                    "value" : true
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@url",
+                "key" : "cth_ws_url",
+                "condition" : {
+                    "@" : "and",
+                    "operands" : [
+                        {
+                            "@": "match",
+                            "key": "cth_enabled",
+                            "value": true
+                        },
+                        {
+                            "@" : "match",
+                            "key" : "cth_ws_enabled",
+                            "value" : true
+                        }
+                    ]
+                }
+            },
+            {
+                "@" : "select",
+                "title" : "@callback_method",
+                "key" : "cth_ws_method",
+                "options" : [
+                    {
+                        "title" : "@method_get",
+                        "value" : "get"
+                    },
+                    {
+                        "title" : "@method_post",
+                        "value" : "post"
+                    }
+                ],
+                "condition" : {
+                    "@" : "and",
+                    "operands" : [
+                        {
+                            "@": "match",
+                            "key": "cth_enabled",
+                            "value": true
+                        },
+                        {
+                            "@" : "match",
+                            "key" : "cth_ws_enabled",
+                            "value" : true
+                        },
+                        {
+                            "@" : "match",
+                            "key" : "cth_ws_url",
+                            "method" : "required"
+                        },
+                        {
+                            "@" : "match",
+                            "key" : "cth_dialString",
+                            "method" : "required"
+                        }
+                    ]
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@post_data",
+                "key" : "cth_ws_postData",
+                "condition" : {
+                    "@" : "and",
+                    "operands" : [
+                        {
+                            "@": "match",
+                            "key": "cth_enabled",
+                            "value": true
+                        },
+                        {
+                            "@": "match",
+                            "key": "cth_ws_enabled",
+                            "value": true
+                        },
+                        {
+                            "@" : "match",
+                            "key" : "cth_ws_url",
+                            "method" : "required"
+                        },
+                        {
+                            "@": "match",
+                            "key": "cth_ws_method",
+                            "value": "post"
+                        },
+                        {
+                            "@" : "match",
+                            "key" : "cth_dialString",
+                            "method" : "required"
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@pre_registration_action",
+        "items": [
+            {
+                "@" : "input",
+                "title" : "@url",
+                "description" : "@pre_registration_action_des",
+                "key" : "vpnStartupUrl"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@external_provisioning_url",
+        "items": [
+            {
+                "@" : "label",
+                "title" : "@see_docs",
+                "action" : {
+                    "@" : "link",
+                    "href" : "https://doc.acrobits.net/provisioning/external_provisioning.html#external-provisioning"
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@url",
+                "description" : "@external_provisioning_footer",
+                "key" : "extProvUrl"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@custom_balance_checker",
+        "items": [
+            {
+                "@" : "label",
+                "title" : "@see_docs",
+                "action" : {
+                    "@" : "link",
+                    "href" : "https://doc.acrobits.net/api/client/balance_checker.html"
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@url",
+                "description" : "@custom_balance_checker_footer",
+                "key" : "genericBalanceCheckUrl"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@custom_rate_checker",
+        "items": [
+            {
+                "@" : "label",
+                "title" : "@see_docs",
+                "action" : {
+                    "@" : "link",
+                    "href" : "https://doc.acrobits.net/api/client/rate_checker.html"
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@url",
+                "description" : "@custom_rate_checker_footer",
+                "key" : "genericRateCheckUrl"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@custom_sms_sender",
+        "items": [
+            {
+                "@" : "label",
+                "title" : "@see_docs",
+                "action" : {
+                    "@" : "link",
+                    "href" : "https://doc.acrobits.net/api/client/send_message.html"
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@url",
+                "key" : "genericSmsSendUrl"
+            },
+            {
+                "@" : "input",
+                "title" : "@method_post",
+                "description" : "@custom_sms_sender_footer",
+                "key" : "genericSmsSendPostData"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@custom_sms_fetcher",
+        "items": [
+            {
+                "@" : "label",
+                "title" : "@see_docs",
+                "action" : {
+                    "@" : "link",
+                    "href" : "https://doc.acrobits.net/api/client/fetch_messages.html"
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@url",
+                "key" : "genericSmsFetchUrl"
+            },
+            {
+                "@" : "input",
+                "title" : "@method_post",
+                "description" : "@custom_sms_fetcher_footer",
+                "key" : "genericSmsFetchPostData"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@acrobits_messaging",
+        "items": [
+            {
+                "@" : "input",
+                "title" : "@url",
+                "description" : "@acrobits_messaging_desc",
+                "key" : "acrobitsMessagingUrl"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@media_upload",
+        "items": [
+            {
+                "@" : "label",
+                "title" : "@see_docs",
+                "action" : {
+                    "@" : "link",
+                    "href" : "https://doc.acrobits.net/api/client/media_upload.html"
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@url",
+                "description" : "@media_upload_desc",
+                "key" : "genericMediaUploaderUrl"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@push_token_reporter",
+        "items": [
+            {
+                "@" : "label",
+                "title" : "@see_docs",
+                "action" : {
+                    "@" : "link",
+                    "href" : "https://doc.acrobits.net/api/client/push_token_reporter.html"
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@url",
+                "key" : "pushTokenReporterUrl"
+            },
+            {
+                "@" : "input",
+                "title" : "@method_post",
+                "description" : "@push_token_reporter_footer",
+                "key" : "pushTokenReporterPostData"
+            }
+        ]
+    }
+]

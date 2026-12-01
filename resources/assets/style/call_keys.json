@@ -1,0 +1,54 @@
+{
+  "@activity": "cz.acrobits.softphone.call.CallActivity",
+  "@id": "keys",
+  "rules": [
+    {
+      "@tag": "1",
+      "image": "@call_keypad_1"
+    },
+    {
+      "@tag": "2",
+      "image": "@call_keypad_2"
+    },
+    {
+      "@tag": "3",
+      "image": "@call_keypad_3"
+    },
+    {
+      "@tag": "4",
+      "image": "@call_keypad_4"
+    },
+    {
+      "@tag": "5",
+      "image": "@call_keypad_5"
+    },
+    {
+      "@tag": "6",
+      "image": "@call_keypad_6"
+    },
+    {
+      "@tag": "7",
+      "image": "@call_keypad_7"
+    },
+    {
+      "@tag": "8",
+      "image": "@call_keypad_8"
+    },
+    {
+      "@tag": "9",
+      "image": "@call_keypad_9"
+    },
+    {
+      "@tag": "*",
+      "image": "@call_keypad_star"
+    },
+    {
+      "@tag": "0",
+      "image": "@call_keypad_0"
+    },
+    {
+      "@tag": "#",
+      "image": "@call_keypad_hash"
+    }
+  ]
+}

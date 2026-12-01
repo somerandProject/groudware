@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/photo_view" android:layout_width="30.0dip" android:layout_height="30.0dip" android:contentDescription="@string/qd_photo" android:layout_marginEnd="7.0dip" />
+    <TextView android:textStyle="bold" android:textColor="@color/white_color" android:ellipsize="end" android:gravity="start" android:layout_gravity="center_vertical" android:id="@id/name_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:fontFamily="@string/font_regular" android:textAlignment="viewStart" android:layout_marginEnd="10.0dip" />
+</LinearLayout>

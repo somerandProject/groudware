@@ -1,0 +1,41 @@
+[
+    {
+        "@": "group",
+        "description" : "@use_outbound_proxy",
+        "items": [
+            {
+                "@": "switch",
+                "title": "@enabled",
+                "key": "outboundProxy_enabled"
+            },
+            {
+                "@": "input",
+                "title": "@host",
+                "key": "outboundProxy_host"
+            },
+            {
+                "@": "select",
+                "title": "@transport_protocol",
+                "key": "outboundProxy_transport",
+                "options": [
+                    {
+                        "title": "udp",
+                        "value": "udp"
+                    },
+                    {
+                        "title": "tcp",
+                        "value": "tcp"
+                    },
+                    {
+                        "title": "tls (sips)",
+                        "value": "tls"
+                    },
+                    {
+                        "title": "tls (sip)",
+                        "value": "tls+sip:"
+                    }
+                ]
+            }
+        ]
+    }
+]

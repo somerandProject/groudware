@@ -1,0 +1,78 @@
+[
+    {
+        "@" : "contactSources",
+        "title" : "@contact_sources",
+        "key" : "contactSourceType",
+        "minCount" : "1",
+        "titleEnabled" : "@contact_sources_enabled",
+        "titleDisabled" : "@contact_sources_disabled",
+        "options" : [
+            {
+                "title" : "@contact_source_address_book",
+                "value" : "ab"
+            },
+            {
+                "title" : "@contact_source_carddav",
+                "value" : "dav",
+                "form"  : "contact_source_carddav",
+                "description" : "@contact_source_carddav_description"
+            },
+            {
+                "title" : "@contact_source_webservice",
+                "value" : "ws",
+                "form"  : "contact_source_webservice",
+                "description" : "@contact_source_webservice_description"
+            },
+            {
+                "title" : "@contact_source_office365",
+                "value" : "office365"
+            },
+            {
+                "title" : "@acrobits_contact_source_google",
+                "value" : "google"
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "condition" : {
+            "@" : "match",
+            "key" : "contactSourceType",
+            "method" : {
+                "@" : "contains",
+                "value" : "dav"
+            }
+        },
+        "items" : [
+            {
+                "@" : "label",
+                "title" : "@card_dav_setup",
+                "action" : {
+                    "@" : "form",
+                    "name" : "contact_source_carddav"
+                }
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "condition" : {
+            "@" : "match",
+            "key" : "contactSourceType",
+            "method" : {
+                "@" : "contains",
+                "value" : "ws"
+            }
+        },
+        "items" : [
+            {
+                "@" : "label",
+                "title" : "@webservice_setup",
+                "action" : {
+                    "@" : "form",
+                    "name" : "contact_source_webservice"
+                }
+            }
+        ]
+    }
+]

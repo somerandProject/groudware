@@ -1,0 +1,81 @@
+[
+    {
+        "@": "group",
+        "title": "@immediate_forwarding",
+        "items": [
+            {
+                "@": "switch",
+                "title": "@enabled",
+                "key": "forwardingEnabled"
+            },
+            {
+                "@": "input",
+                "title": "@forward_to",
+                "key": "forwardingNumber",
+                "condition": {
+                    "@": "match",
+                    "key": "forwardingEnabled",
+                    "value": true
+                },
+                "onConditionChange": "save",
+                "validator": "required"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@forward_when_no_answer",
+        "condition": {
+            "@": "match",
+            "key": "dfks",
+            "value": true
+        },
+        "items": [
+            {
+                "@": "switch",
+                "title": "@enabled",
+                "key": "forwardingNoAnswerEnabled"
+            },
+            {
+                "@": "input",
+                "title": "@forward_to",
+                "key": "forwardingNoAnswerNumber",
+                "condition": {
+                    "@": "match",
+                    "key": "forwardingNoAnswerEnabled",
+                    "value": true
+                },
+                "onConditionChange": "save",
+                "validator": "required"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@forward_when_busy",
+        "condition": {
+            "@": "match",
+            "key": "dfks",
+            "value": true
+        },
+        "items": [
+            {
+                "@": "switch",
+                "title": "@enabled",
+                "key": "forwardingBusyEnabled"
+            },
+            {
+                "@": "input",
+                "title": "@forward_to",
+                "key": "forwardingBusyNumber",
+                "condition": {
+                    "@": "match",
+                    "key": "forwardingBusyEnabled",
+                    "value": true
+                },
+                "onConditionChange": "save",
+                "validator": "required"
+            }
+        ]
+    }
+]

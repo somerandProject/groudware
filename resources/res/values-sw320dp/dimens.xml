@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="account_max_text_size">12.0sp</dimen>
+    <dimen name="account_oval_margin_end">8.0dip</dimen>
+    <dimen name="account_oval_size">130.0dip</dimen>
+    <dimen name="account_text_size">12.0sp</dimen>
+    <dimen name="filter_text_size">11.0sp</dimen>
+    <dimen name="search_icon_padding">1.0dip</dimen>
+    <dimen name="search_icon_size">26.0dip</dimen>
+</resources>

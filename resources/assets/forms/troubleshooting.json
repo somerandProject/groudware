@@ -1,0 +1,14 @@
+[
+    {
+        "@": "switch",
+        "title": "@log_sip_traffic",
+        "description": "@writes_log_of",
+        "key": "sipTrafficLogging"
+    },
+    {
+        "@": "switch",
+        "title": "@log_video_details",
+        "description": "@log_video_details_description",
+        "key": "enableExtendedVideoDebug"
+    }
+]

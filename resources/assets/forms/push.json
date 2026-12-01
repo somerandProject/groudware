@@ -1,0 +1,83 @@
+[
+    {
+        "@" : "input",
+        "title" : "@proxy",
+        "description" : "@enter_other_proxy",
+        "type" : "url",
+        "key" : "pushProxy"
+    },
+    {
+        "@": "switch",
+        "title": "@simulate_nat",
+        "description" : "@simulate_nat_footer",
+        "key": "pushNAT"
+    },
+    {
+        "@": "switch",
+        "title": "@single_registration",
+        "description" : "@single_registration_footer",
+        "key": "sipisMustUnregister"
+    },
+    {
+        "@": "switch",
+        "title": "@track_errors",
+        "key": "pushDebug"
+    },
+    {
+        "@": "switch",
+        "title": "@push_voicemail",
+        "key": "pushVoicemail",
+        "condition" : {
+            "@" : "prefKey",
+            "key" : "vmcheck",
+            "value" : true
+        }
+    },
+    {
+        "@": "switch",
+        "title": "@block_registration_during_call",
+        "key": "pushBlockReg"
+    },
+    {
+        "@": "group",
+        "title": "@private_sipis",
+        "items": [
+            {
+                "@" : "input",
+                "title" : "@sipis_host",
+                "key" : "sipisHost"
+            },
+            {
+                "@" : "input",
+                "title" : "@sipis_registrar",
+                "key" : "sipisRegServer"
+            },
+            {
+                "@" : "input",
+                "title" : "@sipis_prefix_length",
+                "key" : "sipisHostPrefixLength",
+                "type" : "number"
+            },
+            {
+                "@" : "select",
+                "title" : "@message_preview",
+                "description" : "@message_preview_footer",
+                "key" : "messagePreview",
+                "options" : [
+                    {
+                        "title" : "@full",
+                        "value" : "full"
+                    },
+                    {
+                        "title" : "@sender",
+                        "value" : "sender"
+                    },
+                    {
+                        "title" : "@none",
+                        "value" : "none"
+                    }
+                ]
+            }
+        ]
+    }
+]

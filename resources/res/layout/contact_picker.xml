@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/main_content" android:background="@color/item_normal_bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:theme="@style/ToolbarPopup" android:id="@id/toolbar" android:tag="toolbar" android:layout_width="fill_parent" android:layout_height="?android:actionBarSize" app:popupTheme="@style/ToolbarPopup" style="@style/Toolbar">
+        <RelativeLayout android:id="@id/filter_container" android:layout_width="fill_parent" android:layout_height="fill_parent" android:animateLayoutChanges="true">
+            <androidx.appcompat.widget.AppCompatTextView android:layout_gravity="end" android:id="@id/button_contact_filter" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/contact_filter" android:maxLines="1" android:contentDescription="@string/contact_filter" android:layout_alignParentEnd="true" style="@style/homebarTextView" />
+        </RelativeLayout>
+    </androidx.appcompat.widget.Toolbar>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/participants_list_view" android:padding="6.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <cz.acrobits.softphone.contact.ContactListView android:id="@id/contactListView" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

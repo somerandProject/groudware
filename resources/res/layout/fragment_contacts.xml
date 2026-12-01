@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/contact_bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <cz.acrobits.softphone.contact.ContactListView android:id="@id/contactListView" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:layout_gravity="top" android:orientation="vertical" android:id="@id/contacts_progress_bar" android:background="@color/contact_bg_color" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="-6.5dip" android:layout_marginBottom="0.0dip">
+        <ProgressBar android:layout_width="fill_parent" android:layout_height="wrap_content" android:indeterminate="true" style="@style/Widget.AppCompat.ProgressBar.Horizontal" />
+        <TextView android:gravity="center" android:id="@id/contacts_progress_bar_msg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="7.0dip" android:text="@string/loading" />
+        <View android:background="@color/item_divider_color" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    </LinearLayout>
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.google.android.material.floatingactionbutton.FloatingActionButton android:layout_gravity="end|bottom|center" android:id="@id/action_button" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_margin="16.0dip" android:contentDescription="@string/contact_add_new" app:srcCompat="@drawable/ic_add_white_24dp" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</FrameLayout>

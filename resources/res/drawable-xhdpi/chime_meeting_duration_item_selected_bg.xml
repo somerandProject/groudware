@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="10.0dip" />
+    <solid android:color="@color/chime_join_btn_color" />
+    <stroke android:width="2.0dip" android:color="@color/chime_bottom_sheet_stroke_color" />
+</shape>

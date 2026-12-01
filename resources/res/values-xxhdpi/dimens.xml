@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="usage_content_tb_padding">12.0dip</dimen>
+    <dimen name="usage_item_txt_size">16.0sp</dimen>
+    <dimen name="usage_title_txt_size">24.0sp</dimen>
+</resources>

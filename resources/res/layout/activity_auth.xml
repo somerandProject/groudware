@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/ToolbarPopup" android:id="@id/toolbar" android:tag="toolbar" android:layout_width="fill_parent" android:layout_height="wrap_content" app:popupTheme="@style/ToolbarPopup" style="@style/Toolbar" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <cz.acrobits.widget.AcrobitsWebView android:id="@id/web_view_auth" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ProgressBar android:layout_gravity="center" android:id="@id/progress_bar" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?android:progressBarStyleLarge" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

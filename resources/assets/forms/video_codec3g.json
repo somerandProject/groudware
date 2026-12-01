@@ -1,0 +1,68 @@
+[
+    {
+        "@" : "codec",
+        "minCount" : "0",
+        "titleEnabled" : "@enabled_codecs",
+        "titleDisabled" : "@disabled_codecs",
+        "description" : "@drag_drop_between",
+        "type" : "video",
+	    "key" : "videoCodecOrder3G"
+    },
+    {
+        "@" : "select",
+        "title" : "@resolution",
+        "key" : "videoDims3G",
+        "options" : [
+            {
+                "title" : "QCIF",
+                "value" : "qcif"
+            },
+            {
+                "title" : "CIF",
+                "value" : "cif"
+            },
+            {
+                "title" : "VGA",
+                "value" : "vga"
+            },
+            {
+                "title" : "CIF4",
+                "value" : "cif4"
+            },
+            {
+                "title" : "720p",
+                "value" : "720p"
+            },
+            {
+                "title" : "1080p",
+                "value" : "1080p"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@bitrate",
+        "items": [
+            {
+                "@" : "input",
+                "title" : "@min_kbps",
+                "key" : "videoMinKbps3G",
+                "type" : "number"
+            },
+            {
+                "@" : "input",
+                "title" : "@max_kbps",
+                "description" : "@bitrate_footer",
+                "key" : "videoMaxKbps3G",
+                "type" : "number"
+            },
+            {
+                "@" : "input",
+                "title" : "@fps",
+                "description" : "@fps_footer",
+                "key" : "videoFPS3G",
+                "type" : "number"
+            }
+        ]
+    }
+]

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.button.MaterialButton android:id="@id/left_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="1.0dip" app:backgroundTint="@color/chime_personal_meeting_bg_color" app:iconPadding="0.0dip" app:theme="@style/ChimeShareMeetingButtonTheme" style="@style/ChimeShareMeetingButtonStyle" />
+    <com.google.android.material.button.MaterialButton android:id="@id/right_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/left_button" app:backgroundTint="@color/chime_personal_meeting_bg_color" app:theme="@style/ChimePersonalMeetingButtonStyle" style="@style/ChimeRightMeetingButtonStyle" />
+</merge>

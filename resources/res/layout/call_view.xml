@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/call_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingEnd="10.0dip">
+        <androidx.cardview.widget.CardView android:id="@id/user_photo_container" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_margin="10.0dip" app:cardCornerRadius="28.0dip">
+            <ImageView android:id="@id/userPhoto" android:layout_width="56.0dip" android:layout_height="56.0dip" android:scaleType="centerCrop" android:contentDescription="@string/qd_photo" />
+        </androidx.cardview.widget.CardView>
+        <TextView android:id="@id/nameField" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_toStartOf="@id/pausedIcon" android:layout_toEndOf="@id/user_photo_container" style="@style/InCallNameStyleCallList" />
+        <ImageView android:id="@id/pausedIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignBottom="@id/nameField" android:contentDescription="@string/pause" android:layout_alignParentEnd="true" />
+        <TextView android:id="@id/mixingField" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_mixing" android:layout_alignBottom="@id/nameField" android:layout_alignParentEnd="true" style="@style/InCallNumberStyleCallList" />
+        <TextView android:id="@id/numberField" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/call_info_number_top_margin" android:layout_below="@id/nameField" android:layout_toStartOf="@id/calltime" android:layout_toEndOf="@id/user_photo_container" style="@style/InCallNumberStyleCallList" />
+        <Chronometer android:id="@id/calltime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@id/numberField" android:layout_alignParentEnd="true" style="@style/InCallNumberStyleCallList" />
+    </RelativeLayout>
+    <cz.acrobits.softphone.call.widget.ConferenceCallSeperator android:id="@id/conference_call_seperator" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/conference_call_seperator" />
+</LinearLayout>

@@ -1,0 +1,156 @@
+[
+    {
+        "@" : "group",
+        "title" : "@sdes_rfc",
+        "description" : "@secure_sdes_footer",
+        "items" : [
+            {
+                "@" : "select",
+                "title" : "@incoming_calls",
+                "key" : "sdesIncoming",
+                "options" : [
+                    {
+                        "title" : "@disabled",
+                        "value" : "disabled"
+                    },
+                    {
+                        "title" : "@enabled",
+                        "value" : "enabled"
+                    },
+                    {
+                        "title" : "@required",
+                        "value" : "required"
+                    }
+                ]
+            },
+            {
+                "@" : "select",
+                "title" : "@outgoing_calls",
+                "key" : "sdesOutgoing",
+                "options" : [
+                    {
+                        "title" : "@disabled",
+                        "value" : "disabled"
+                    },
+                    {
+                        "title" : "@best_effort",
+                        "value" : "enabled"
+                    },
+                    {
+                        "title" : "@required",
+                        "value" : "required"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@zrtp",
+        "description" : "@secure_zrtp_footer",
+        "items" : [
+            {
+                "@" : "select",
+                "title" : "@incoming_calls",
+                "key" : "zrtpIncoming",
+                "options" : [
+                    {
+                        "title" : "@disabled",
+                        "value" : "disabled"
+                    },
+                    {
+                        "title" : "@enabled",
+                        "value" : "enabled"
+                    },
+                    {
+                        "title" : "@required",
+                        "value" : "required"
+                    }
+                ]
+            },
+            {
+                "@" : "select",
+                "title" : "@outgoing_calls",
+                "key" : "zrtpOutgoing",
+                "options" : [
+                    {
+                        "title" : "@disabled",
+                        "value" : "disabled"
+                    },
+                    {
+                        "title" : "@best_effort",
+                        "value" : "enabled"
+                    },
+                    {
+                        "title" : "@required",
+                        "value" : "required"
+                    }
+                ],
+                "condition" : {
+                    "@" : "zrtp",
+                    "negate" : false
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@outgoing_calls",
+                "description" : "@zrtp_no_addon",
+                "action" : {
+                    "@" : "intent",
+                    "class" : "cz.acrobits.forms.activity.AddonsActivity",
+                    "extras" : {
+                        "BUY_ADDON_ID" : "addon.zrtp"
+                    }
+                },
+                "condition" : {
+                    "@" : "zrtp",
+                    "negate" : true
+                }
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@dtls",
+        "items" : [
+            {
+                "@" : "select",
+                "title" : "@incoming_calls",
+                "key" : "dtlsIncoming",
+                "options" : [
+                    {
+                        "title" : "@disabled",
+                        "value" : "disabled"
+                    },
+                    {
+                        "title" : "@enabled",
+                        "value" : "enabled"
+                    },
+                    {
+                        "title" : "@required",
+                        "value" : "required"
+                    }
+                ]
+            },
+            {
+                "@" : "select",
+                "title" : "@outgoing_calls",
+                "key" : "dtlsOutgoing",
+                "options" : [
+                    {
+                        "title" : "@disabled",
+                        "value" : "disabled"
+                    },
+                    {
+                        "title" : "@best_effort",
+                        "value" : "enabled"
+                    },
+                    {
+                        "title" : "@required",
+                        "value" : "required"
+                    }
+                ]
+            }
+        ]
+    }
+]

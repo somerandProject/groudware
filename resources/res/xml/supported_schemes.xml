@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<schemes>
+    <scheme type="call" value="sip" />
+    <scheme type="call" value="sips" />
+    <scheme type="call" value="tel" />
+    <scheme type="call" value="groundwire" />
+    <scheme type="call" value="content" />
+    <scheme type="provlink" value="provlink" />
+    <scheme type="provlink" value="provlinks" />
+    <scheme type="provlink" value="provlinkb" />
+    <scheme type="provlink" value="provlinkbs" />
+</schemes>

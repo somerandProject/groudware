@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="24.0dip" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:name="background">
+        <path android:name="circle" android:fillColor="#ff0668ad" android:pathData="M12,12 m -12, 0         a 12,12 0 1,0 24,0         a 12,12 0 1,0 -24,0" />
+    </group>
+    <group android:name="check">
+        <path android:name="tick" android:pathData="M6,11 l3.5,4 l8.5,-7.5" android:strokeColor="#ffffffff" android:strokeWidth="1.0" />
+    </group>
+</vector>

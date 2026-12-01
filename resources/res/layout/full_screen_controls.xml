@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/established_call_controls" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <cz.acrobits.softphone.widget.FloatActionButton android:id="@id/hangup_btn" android:layout_width="@dimen/end_call_button_dim" android:layout_height="@dimen/end_call_button_dim" android:layout_marginBottom="16.0dip" android:layout_centerHorizontal="true" android:contentDescription="@string/lbl_hang_up" android:layout_marginEnd="12.0dip" />
+        <cz.acrobits.softphone.widget.FloatActionButton android:id="@id/mute_btn" android:layout_width="@dimen/end_call_button_dim" android:layout_height="@dimen/end_call_button_dim" android:layout_marginBottom="16.0dip" android:contentDescription="@string/lbl_mute" android:layout_marginEnd="12.0dip" android:layout_toStartOf="@id/hangup_btn" />
+        <cz.acrobits.softphone.widget.FloatActionButton android:id="@id/camera_btn" android:layout_width="@dimen/end_call_button_dim" android:layout_height="@dimen/end_call_button_dim" android:layout_marginBottom="16.0dip" android:contentDescription="@string/lbl_camera" android:layout_toEndOf="@id/hangup_btn" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/incoming_call_controls" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dip">
+        <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/reject_btn_layout" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <cz.acrobits.softphone.widget.FloatActionButton android:layout_gravity="center_horizontal" android:id="@id/reject_btn" android:layout_width="@dimen/keypad_call_button" android:layout_height="@dimen/keypad_call_button" android:contentDescription="@string/lbl_reject" />
+        </FrameLayout>
+        <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/answer_video_btn_layout" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <cz.acrobits.softphone.widget.FloatActionButton android:layout_gravity="center_horizontal" android:id="@id/answer_video_btn" android:layout_width="@dimen/keypad_call_button" android:layout_height="@dimen/keypad_call_button" android:contentDescription="@string/lbl_answer_video" />
+        </FrameLayout>
+        <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/answer_btn_layout" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <cz.acrobits.softphone.widget.FloatActionButton android:layout_gravity="center_horizontal" android:id="@id/answer_btn" android:layout_width="@dimen/keypad_call_button" android:layout_height="@dimen/keypad_call_button" android:contentDescription="@string/answer_call" />
+        </FrameLayout>
+    </LinearLayout>
+</merge>

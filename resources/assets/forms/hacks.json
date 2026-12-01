@@ -1,0 +1,371 @@
+[
+    {
+        "@" : "input",
+        "title" : "@rtp_port_start",
+        "key" : "rtpPortRangeStart",
+        "type" : "number"
+    },
+    {
+        "@" : "input",
+        "title" : "@rtp_port_end",
+        "key" : "rtpPortRangeEnd",
+        "type" : "number",
+        "description" : "@the_port_range"
+    },
+    {
+        "@" : "input",
+        "title" : "@sip_port",
+        "key" : "listeningPort",
+        "type" : "number",
+        "description" : "@the_listening_port"
+    },
+    {
+        "@": "group",
+        "title": "@forced_contact",
+        "items": [
+            {
+                "@" : "input",
+                "title" : "@ip_port",
+                "description" : "@fake_local_ip",
+                "key" : "forcedContact",
+                "type" : "url"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@authorization",
+        "items": [
+            {
+                "@": "switch",
+                "title": "@send_on_request",
+                "key": "sendAuthenticationPreemptively",
+                "negate":true,
+                "description" : "@authorization_footer"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@number_dialing",
+        "items": [
+            {
+                "@" : "select",
+                "title" : "@uri_scheme",
+                "key" : "uriSchemeForNumbers",
+                "description" : "@uri_scheme_footer",
+                "options" : [
+                    {
+                        "title" : "sip:",
+                        "value" : ""
+                    },
+                    {
+                        "title" : "tel:",
+                        "value" : "tel"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@escaping",
+        "items": [
+            {
+                "@": "switch",
+                "title": "@escape_no",
+                "key": "escapeHash",
+                "description" : "@escaping_footer"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@remote_user_domain",
+        "items": [
+            {
+                "@": "switch",
+                "title": "@ignore",
+                "key": "ignoreRemoteUserDomain",
+                "description" : "@remote_user_domain_footer"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@form_account_hacks_incorrect_ack",
+        "items": [
+            {
+                "@": "switch",
+                "title": "@form_account_hacks_incorrect_ack_domain",
+                "key": "enableIncorrectLegacy2xxAckBehavior",
+                "description" : "@form_account_hacks_incorrect_ack_domain_description"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@to_header_mismatch",
+        "items": [
+            {
+                "@": "switch",
+                "title": "@allow",
+                "key": "allowToHeaderMismatch",
+                "description" : "@to_header_mismatch_footer"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@nortelnetworks",
+        "items": [
+            {
+                "@": "switch",
+                "title": "@proxy_require",
+                "key": "nortelProxyRequire",
+                "description" : "@nortelnetworks_footer"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@srtp",
+        "items": [
+            {
+                "@": "switch",
+                "title": "@prefer_80_bit",
+                "key": "preferLongerAuthenticationTags",
+                "description" : "@srtp_footer"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@srtp",
+        "items": [
+            {
+                "@": "switch",
+                "title": "@ignore_rfc7714_errata_4938",
+                "key": "ignoreRfc7714Errata4938",
+                "description" : "@ignore_rfc7714_errata_4938_footer"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@zrtp",
+        "items": [
+            {
+                "@": "switch",
+                "title": "@disable_80_bit",
+                "key": "freeswitchZrtpCompatibility",
+                "description" : "@disable_80_bit_footer"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "items": [
+            {
+                "@": "switch",
+                "title": "@use_gruu",
+                "key": "useGruu",
+                "description" : "@gruu_footer"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title" : "@registration_state",
+        "items": [
+            {
+                "@": "switch",
+                "title": "@reuse",
+                "key": "rememberRegistrationState"
+            },
+            {
+                "@": "switch",
+                "title": "@adjust_via",
+                "key": "staleVia",
+                "description" : "@registration_state_footer"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title" : "@well_known_codecs",
+        "items": [
+            {
+                "@": "switch",
+                "title": "@use_rtpmap",
+                "key": "includeRtpmapForWellKnownCodecs",
+                "description" : "@well_known_codecs_footer"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title" : "@feedback",
+        "items": [
+            {
+                "@": "switch",
+                "title": "@use_avpf",
+                "key": "useAvpf"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title" : "@tones",
+        "items": [
+            {
+                "@" : "select",
+                "title" : "@trying_tone",
+                "key" : "tryingTone",
+                "options" : [
+                    {
+                        "title" : "@on",
+                        "value" : "periodic(sine(50ms,500,440Hz),silence(40ms))"
+                    },
+                    {
+                        "title" : "@off",
+                        "value" : "periodic(silence(100ms))"
+                    }
+                ]
+            },
+            {
+                "@" : "select",
+                "title" : "@ringback_tone",
+                "key" : "ringingTone",
+                "options" : [
+                    {
+                        "title" : "Default",
+                        "value" : ""
+                    },
+                    {
+                        "title" : "Silent",
+                        "value" : "periodic(silence(2000ms))"
+                    },
+                    {
+                        "title" : "Canada",
+                        "value" : "periodic(sine(2000ms,2500,440Hz,480Hz),silence(4000ms))"
+                    },
+                    {
+                        "title" : "Italy",
+                        "value" : "periodic(sine(1000ms,2500,425Hz),silence(4000ms))"
+                    },
+                    {
+                        "title" : "Japan",
+                        "value" : "periodic(sine(1000ms,2500,400Hz,416Hz),silence(2000ms))"
+                    },
+                    {
+                        "title" : "US",
+                        "value" : "periodic(sine(2000ms,2500,440Hz,480Hz),silence(4000ms))"
+                    },
+                    {
+                        "title" : "UK",
+                        "value" : "periodic(sine(400ms,2500,400Hz,450Hz),silence(200ms),sine(400ms,2500,400Hz,450Hz),silence(2000ms))"
+                    }
+                ]
+            },
+            {
+                "@" : "select",
+                "title" : "@busy_tone",
+                "key" : "busyTone",
+                "options" : [
+                    {
+                        "title" : "Default",
+                        "value" : ""
+                    },
+                    {
+                        "title" : "Silent",
+                        "value" : "periodic(silence(500ms))"
+                    },
+                    {
+                        "title" : "US",
+                        "value" : "periodic(sine(500ms,2500,480Hz,620Hz),silence(500ms))"
+                    },
+                    {
+                        "title" : "UK",
+                        "value" : "periodic(sine(375ms,2500,400Hz,450Hz),silence(375ms))"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title" : "SIP interoperability",
+        "items": [
+            {
+                "@" : "select",
+                "title" : "@variant",
+                "key" : "siplibInterop",
+                "options" : [
+                    {
+                        "title" : "standard",
+                        "value" : "standard"
+                    },
+                    {
+                        "title" : "ims",
+                        "value" : "ims"
+                    }
+                ]
+            },
+            {
+                "@" : "input",
+                "title" : "IMS: service centre number",
+                "description" : "",
+                "key" : "imssms_serviceCentreNumber"
+            },
+            {
+                "@" : "input",
+                "title" : "IMS: service centre URI",
+                "description" : "",
+                "key" : "imssms_serviceCentreUri"
+            },
+            {
+                "@": "switch",
+                "title": "IMS: request status report",
+                "key": "imssms_requestStatusReport",
+                "description" : ""
+            },
+            {
+                "@" : "input",
+                "title" : "IMS: national language identifier",
+                "description" : "",
+                "key" : "imssms_nationalLanguageIdentifier",
+                "type" : "number"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@dtmf_rfc_2833",
+        "items": [
+            {
+                "@": "switch",
+                "title": "@rfc2833_negotiate_only8khz_clockrate",
+                "key": "rfc2833NegotiateOnly8kHzClockRate",
+                "description" : "@rfc2833_negotiate_only8khz_clockrate_des"
+            },
+            {
+                "@": "switch",
+                "title": "@rfc2833_enforce_duration_in8khz_timestamp_units",
+                "key": "rfc2833EnforceDurationIn8KHzTimestampUnits",
+                "description" : "@rfc2833_enforce_duration_in8khz_timestamp_units_des"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "items": [
+            {
+                "@": "switch",
+                "title": "@udp_from_unknown_addresses_title",
+                "key": "udpFromUnknownAddresses",
+                "description" : "@udp_from_unknown_addresses_description"
+            }
+        ]
+    }
+]

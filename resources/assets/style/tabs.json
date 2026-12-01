@@ -1,0 +1,64 @@
+{
+    "@activity" : "cz.acrobits.softphone.app.HomeActivity",
+    "@id" : "tabs",
+    "rules" : [
+        {
+            "@tag" : "qd",
+            "image" : "@tab_quick_dial"
+        },
+        {
+            "@tag" : "history",
+            "image" : "@tab_history"
+        },
+        {
+            "@tag" : "keypad",
+            "image" : "@tab_keypad"
+        },
+        {
+            "@tag" : "contacts",
+            "image" : "@tab_contacts"
+        },
+        {
+            "@tag" : "messages",
+            "image" : "@tab_messages"
+        },
+        {
+            "@tag" : "browser",
+            "image" : "@tab_browser"
+        },
+        {
+            "@tag" : "conferencing",
+            "image" : "@tab_conference"
+        },
+        {
+            "@tag" : "linkup_messaging",
+            "image" : "@tab_messages"
+        },
+        {
+            "@tag" : "icon",
+            "@prefKey" : {
+                "key" : "showTabTitles",
+                "value" : true
+            },
+            "padding" : {
+                "top" : "12dp",
+                "bottom" : "14dp"
+            }
+        },
+        {
+            "@tag" : "icon",
+            "@prefKey" : {
+                "key" : "showTabTitles",
+                "value" : false
+            },
+            "padding" : {
+                "top" : "10dp",
+                "bottom" : "10dp"
+            }
+        },
+        {
+            "@id" : "tab_strip",
+            "color" : "@tab_strip"
+        }
+    ]
+}

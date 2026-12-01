@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="24.0dip" android:paddingEnd="24.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/overlay_dialog_message" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fontFamily="@string/font_regular" />
+    <LinearLayout android:orientation="horizontal" android:paddingTop="16.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatCheckBox android:layout_gravity="center_vertical" android:id="@id/check_dont_ask" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingEnd="12.0dip" app:buttonTint="@color/color_control_activated" />
+        <TextView android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dont_ask_again" android:fontFamily="@string/font_regular" />
+    </LinearLayout>
+</LinearLayout>

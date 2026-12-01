@@ -1,0 +1,346 @@
+[
+    {
+        "@" : "group",
+        "title" : "@group_sound_setting",
+        "items" : [
+            {
+                "@" : "ringtone",
+                "title" : "@ringtone",
+                "key" : "ringTone",
+                "global" : true,
+                "condition": {
+                    "@": "callIntegration",
+                    "mode": "managed",
+                    "negate": true
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@ringtone",
+                "description": "@call_integration_enabled",
+                "condition": {
+                    "@": "callIntegration",
+                    "mode": "managed",
+                    "negate": false
+                }
+            },
+            {
+                "@" : "notification",
+                "title" : "@notifications",
+                "key" : "notificationTone",
+                "global" : true,
+                "condition": "messagingEnabled"
+            },
+            {
+                "@" : "label",
+                "title" : "@call_recording",
+                "action" : {
+                    "@" : "form",
+                    "name" : "recording"
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@sound",
+                "action" : {
+                    "@" : "form",
+                    "name" : "sound"
+                }
+            },
+            {
+                "@" : "select",
+                "title" : "@form_preferences_ringer_vibrate",
+                "key" : "ringerSettingOverride.vibrate",
+                "options" : [
+                    {
+                        "title" : "@form_preferences_ringer_vibrate_default",
+                        "value" : "default"
+                    },
+                    {
+                        "title" : "@form_preferences_ringer_vibrate_on",
+                        "value" : "on"
+                    },
+                    {
+                        "title" : "@form_preferences_ringer_vibrate_off",
+                        "value" : "off"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@group_ab_nr_setting",
+        "items" : [
+            {
+                "@" : "label",
+                "title" : "@number_rewriting",
+                "action" : {
+                    "@" : "form",
+                    "type" : "numberRewriting"
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@incoming_call_rewriting",
+                "action" : {
+                    "@" : "form",
+                    "type" : "incomingCallRewriting"
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@dial_action_custom",
+                "action" : {
+                    "@" : "form",
+                    "type" : "customDialActions"
+                },
+                "condition": "businessApp"
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@group_network_and_security_setting",
+        "items" : [
+            {
+                "@" : "label",
+                "title" : "@lbl_network",
+                "action" : {
+                    "@" : "form",
+                    "name" : "network"
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@security",
+                "action" : {
+                    "@" : "form",
+                    "name" : "security"
+                }
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@group_contacts",
+        "items" : [
+            {
+                "@" : "label",
+                "title" : "@contact_source",
+                "action" : {
+                    "@" : "form",
+                    "name" : "contact_source"
+                },
+                "condition": "businessApp"
+            },
+            {
+                "@" : "label",
+                "title" : "@contact_match_order_form_title",
+                "action" : {
+                    "@" : "form",
+                    "name" : "contact_match_order"
+                }
+            },
+            {
+                "@" : "select",
+                "title" : "@contact_sort_order",
+                "key" : "contactSortOrder",
+                "options" : [
+                    {
+                        "title" : "@contact_first_last",
+                        "value" : "firstLast"
+                    },
+                    {
+                        "title" : "@contact_last_first",
+                        "value" : "lastFirst"
+                    }
+                ]
+            },
+            {
+                "@" : "switch",
+                "title" : "@t9_contacts_search",
+                "key" : "t9ContactsSearch"
+            },
+            {
+                "@" : "label",
+                "title" : "@contact_advanced",
+                "action" : {
+                    "@" : "form",
+                    "name" : "contact_advanced",
+                    "title" : "@contact_advanced"
+                }
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@group_other",
+        "items" : [
+            {
+                "@" : "label",
+                "title" : "@call_forwarding",
+                "action" : {
+                    "@" : "form",
+                    "name" : "callforwarding"
+                },
+                "condition": "businessApp"
+            },
+            {
+                "@" : "label",
+                "title" : "@call_integration_title",
+                "action" : {
+                    "@" : "form",
+                    "type" : "callIntegration",
+                    "name" : "callIntegration"
+                },
+                "condition" : {
+                    "@": "canSupportCallIntegration"
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@device_type_title",
+                "action" : {
+                    "@" : "form",
+                    "name" : "device_type"
+                }
+            },
+            {
+                "@" : "select",
+                "title" : "@tab_initial",
+                "key" : "initialTab",
+                "options" : [
+                    {
+                        "title" : "@tab_quick_dial",
+                        "value" : "qd"
+                    },
+                    {
+                        "title" : "@tab_history",
+                        "value" : "history"
+                    },
+                    {
+                        "title" : "@tab_keypad",
+                        "value" : "keypad"
+                    },
+                    {
+                        "title" : "@tab_contacts",
+                        "value" : "contacts"
+                    },
+                    {
+                        "title" : "@tab_messages",
+                        "value" : "messages"
+                    }
+                ]
+            },
+            {
+                "@" : "label",
+                "title" : "@automation",
+                "action" : {
+                    "@" : "form",
+                    "name" : "automation"
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@other",
+                "action" : {
+                    "@" : "form",
+                    "name" : "other"
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@controls",
+                "action" : {
+                    "@" : "form",
+                    "name" : "controls"
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@do_not_disturb",
+                "action" : {
+                    "@" : "form",
+                    "type" : "dndRules"
+                },
+                "condition": "businessApp"
+            },
+            {
+                "@" : "label",
+                "title" : "@qos",
+                "action" : {
+                    "@" : "form",
+                    "name" : "qos"
+                },
+                "condition": "businessApp"
+            },
+            {
+                "@" : "language",
+                "key" : "language",
+                "title" : "@language"
+            }
+        ]
+    },
+    {
+        "@" : "label",
+        "title" : "@troubleshooting",
+        "action" : {
+            "@" : "form",
+            "name" : "troubleshooting"
+        }
+    },
+    {
+        "@" : "group",
+        "title" : "@group_user_agent_override",
+        "items" : [
+            {
+                "@" : "input",
+                "title" : "@user_agent_override",
+                "resettable" : true,
+                "description" : "@user_agent_override_description",
+                "key" : "userAgentOverride"
+            }
+        ]
+    },
+    {
+        "@" : "switch",
+        "title" : "@start_video_automatically",
+        "key" : "autoSendVideo",
+        "condition": "videoEnabled"
+    },
+    {
+        "@" : "group",
+        "title" : "@dns_lookup",
+        "items" : [
+            {
+                "@" : "switch",
+                "title" : "@dont_cache",
+                "description" : "@this_will_force",
+                "key" : "noDNSCache"
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@configurations",
+        "items" : [
+            {
+                "@" : "label",
+                "title" : "@backup_configurations",
+                "action" : {
+                    "@" : "form",
+                    "type" : "backupConfiguration"
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@restore_configuration",
+                "action" : {
+                    "@" : "form",
+                    "type" : "restoreConfiguration"
+                }
+            }
+        ]
+    }
+]

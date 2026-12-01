@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/bottomLayout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <cz.acrobits.softphone.call.widget.TopView android:id="@id/top_view" android:layout_width="fill_parent" android:layout_height="@dimen/top_view_height" />
+        <cz.acrobits.softphone.call.widget.CallControlsView android:id="@id/call_controls" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="15.0dip" android:layout_above="@id/bottom_sheet_layout" android:layout_below="@id/top_view" />
+        <cz.acrobits.softphone.call.widget.BottomSheetControlsView android:id="@id/bottom_sheet_layout" android:paddingBottom="@dimen/bottom_sheet_control_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+        <cz.acrobits.softphone.call.widget.KeypadView android:id="@id/call_keypad_view" android:background="#ffeceff1" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/top_view" />
+    </RelativeLayout>
+    <cz.acrobits.softphone.call.widget.DtmfView android:layout_gravity="top" android:id="@id/dtmf_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

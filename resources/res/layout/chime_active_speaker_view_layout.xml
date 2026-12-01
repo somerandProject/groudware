@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:id="@id/active_speaker_attendee_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <cz.acrobits.softphone.chime.widget.DefaultItemTile android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="@dimen/chime_meeting_speaker_tile_icon_bottom_margin" app:tileIconSize="@dimen/chime_meeting_speaker_tile_icon_size" />
+            <TextView android:textSize="@dimen/chime_meeting_speaker_tile_text_size" android:ellipsize="end" android:id="@id/speaker_name_attendee_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/chime_meeting_speaker_tile_text_bottom_margin" android:maxLines="1" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="@style/ChimeDefaultItemTxtStyle" />
+            <cz.acrobits.softphone.chime.data.VideoStreamView android:id="@id/active_speaker_video_attendee_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </RelativeLayout>
+        <FrameLayout android:id="@id/active_speaker_content_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <cz.acrobits.softphone.chime.data.VideoStreamView android:id="@id/active_speaker_video_content_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

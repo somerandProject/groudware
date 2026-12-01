@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="bottom|center" android:id="@id/mic_layout" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/mic_button" android:layout_width="@dimen/chime_meeting_bottom_btn_bg_hw" android:layout_height="@dimen/chime_meeting_bottom_btn_bg_hw" app:backgroundTint="@android:color/transparent" app:theme="@style/ChimeMeetingBottomButtonTheme" style="@style/ChimeMeetingBottomButtonStyle" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="bottom|center" android:id="@id/video_layout" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/video_button" android:layout_width="@dimen/chime_meeting_bottom_btn_bg_hw" android:layout_height="@dimen/chime_meeting_bottom_btn_bg_hw" app:backgroundTint="@android:color/transparent" app:theme="@style/ChimeMeetingBottomButtonTheme" style="@style/ChimeMeetingBottomButtonStyle" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="bottom|center" android:id="@id/record_layout" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/record_button" android:layout_width="@dimen/chime_meeting_bottom_btn_bg_hw" android:layout_height="@dimen/chime_meeting_bottom_btn_bg_hw" app:backgroundTint="@android:color/transparent" app:iconTint="@null" app:theme="@style/ChimeMeetingBottomButtonTheme" style="@style/ChimeMeetingBottomButtonStyle" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="bottom|center" android:id="@id/more_layout" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/more_button" android:layout_width="@dimen/chime_meeting_bottom_btn_bg_hw" android:layout_height="@dimen/chime_meeting_bottom_btn_bg_hw" app:backgroundTint="@android:color/transparent" app:iconTint="@null" app:theme="@style/ChimeMeetingBottomButtonTheme" style="@style/ChimeMeetingBottomButtonStyle" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/end_call_layout" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.2">
+        <com.google.android.material.floatingactionbutton.FloatingActionButton android:layout_gravity="center_horizontal" android:id="@id/end_meeting_button" android:focusable="true" android:clickable="true" android:layout_width="68.0dip" android:layout_height="68.0dip" android:contentDescription="@string/lbl_end_call_cd" app:elevation="0.0dip" app:fabCustomSize="68.0dip" app:maxImageSize="36.0dip" />
+    </FrameLayout>
+</LinearLayout>

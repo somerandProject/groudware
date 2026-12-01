@@ -1,0 +1,5 @@
+{
+    "toolbar" : "white",
+    "toolbar_background" : "@toolbar_background_color",
+    "status_bar" : "@toolbar_background"
+}

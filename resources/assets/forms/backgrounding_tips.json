@@ -1,0 +1,65 @@
+[
+    {
+        "@" : "label",
+        "description" : "@backgrounding_intro_description",
+        "textHtml": true
+    },
+    {
+        "@":"permission",
+        "title" : "@wizard_battery_optimization_title",
+        "description" : "@form_permissions_ignore_battery_optimizations",
+        "permission":"permission.ignore_battery_optimization",
+        "showIfGranted" : true,
+        "condition":{
+            "@":"api",
+            "min":23
+        }
+    },
+    {
+        "@":"permission",
+        "title" : "@battery_saver_title",
+        "description" : "@battery_saver_desc",
+        "permission":"permission.battery_saver",
+        "showIfGranted" : true,
+        "condition":{
+            "@":"api",
+            "min":22
+        }
+    },
+    {
+        "@" : "label",
+        "title" : "@notification_settings",
+        "action" : {
+            "@" : "notificationSettings"
+        }
+    },
+    {
+        "@" : "label",
+        "title" : "@app_sys_settings",
+        "action" : {
+            "@" : "systemSettings"
+        }
+    },
+    {
+        "@" : "group",
+        "title" : "@useful_links",
+        "items" : [
+            {
+                "@" : "label",
+                "title" : "@donot_kill_my_app",
+                "action" : {
+                    "@" : "link",
+                    "href" : "https://dontkillmyapp.com/"
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@install_donot_kill_my_app",
+                "action" : {
+                    "@" : "link",
+                    "href" : "https://play.google.com/store/apps/details?id=com.urbandroid.dontkillmyapp"
+                }
+            }
+        ]
+    }
+]

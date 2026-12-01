@@ -1,0 +1,549 @@
+[
+    {
+        "@" : "switch",
+        "title" : "@anonymous_call_rejection",
+	    "key" : "broadsoft.anonymousCallRejection",
+        "condition" : {
+            "@" : "match",
+            "key": "broadsoft.anonymousCallRejection",
+            "value": "disabled",
+            "negate": true
+        }
+    },
+    {
+        "@" : "switch",
+        "title" : "@automatic_callback",
+	    "key" : "broadsoft.automaticCallback",
+        "condition" : {
+            "@" : "match",
+            "key": "broadsoft.automaticCallback",
+            "value": "disabled",
+            "negate": true
+        }
+    },
+    {
+        "@" : "switch",
+        "title" : "@barge_in_exempt",
+        "key" : "broadsoft.bargeInExempt",
+        "condition" : {
+            "@" : "match",
+            "key": "broadsoft.bargeInExempt",
+            "value": "disabled",
+            "negate": true
+        }
+    },
+    {
+        "@" : "switch",
+        "title" : "@calling_name_retrieval",
+        "key" : "broadsoft.callingNameRetrieval",
+        "condition" : {
+            "@" : "match",
+            "key": "broadsoft.callingNameRetrieval",
+            "value": "disabled",
+            "negate": true
+
+        }
+    },
+    {
+        "@" : "switch",
+        "title" : "@call_waiting",
+        "key" : "broadsoft.callWaiting",
+        "condition" : {
+            "@" : "match",
+            "key": "broadsoft.callWaiting",
+            "value": "disabled",
+            "negate": true
+        }
+    },
+    {
+        "@" : "switch",
+        "title" : "@connected_line_identification_restriction",
+        "key" : "broadsoft.connectedLineIdentificationRestriction",
+        "condition" : {
+            "@" : "match",
+            "key": "broadsoft.connectedLineIdentificationRestriction",
+            "value": "disabled",
+            "negate": true
+        }
+    },
+    {
+        "@" : "switch",
+        "title" : "@external_calling_line_id_delivery",
+        "key" : "broadsoft.externalCallingLineIdDelivery",
+        "condition" : {
+            "@" : "match",
+            "key": "broadsoft.externalCallingLineIdDelivery",
+            "value": "disabled",
+            "negate": true
+        }
+    },
+    {
+        "@" : "switch",
+        "title" : "@integrated_imp",
+        "key" : "broadsoft.integratedImp",
+        "condition" : {
+            "@" : "match",
+            "key": "broadsoft.integratedImp",
+            "value": "disabled",
+            "negate": true
+        }
+    },
+    {
+        "@" : "switch",
+        "title" : "@internal_calling_line_delivery",
+        "key" : "broadsoft.internalCallingLineIdDelivery",
+        "condition" : {
+            "@" : "match",
+            "key": "broadsoft.internalCallingLineIdDelivery",
+            "value": "disabled",
+            "negate": true
+        }
+    },
+    {
+        "@" : "switch",
+        "title" : "@legacy_automatic_callback",
+        "key" : "broadsoft.legacyAutomaticCallback",
+        "condition" : {
+            "@" : "match",
+            "key": "broadsoft.legacyAutomaticCallback",
+            "value": "disabled",
+            "negate": true
+        }
+    },
+    {
+        "@" : "switch",
+        "title" : "@lbl_music_on_hold",
+        "key" : "broadsoft.musicOnHold",
+        "condition" : {
+            "@" : "match",
+            "key": "broadsoft.musicOnHold",
+            "value": "disabled",
+            "negate": true
+        }
+    },
+    {
+        "@" : "group",
+        "title" : "@automatic_hold_group",
+        "items" : [
+            {
+                "@" : "switch",
+                "title" : "@automatic_hold_retrieve",
+                "key" : "broadsoft.automaticHoldRetrieve",
+                "condition" : {
+                    "@" : "match",
+                    "key": "broadsoft.automaticHoldRetrieve",
+                    "value": "disabled",
+                    "negate": true
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@automatic_hold_retrieve_recall_timer_seconds",
+                "key" : "broadsoft.automaticHoldRetrieveTimerSeconds",
+                "type" : "number",
+                "condition" : {
+                    "@": "and",
+                    "operands": [
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.automaticHoldRetrieveTimerSeconds",
+                            "value": "disabled",
+                            "negate": true
+                        },
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.automaticHoldRetrieve",
+                            "value": true
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@call_forwarding_group",
+        "items" : [
+            {
+                "@" : "switch",
+                "title" : "@always",
+                "key" : "broadsoft.callForwardingAlways",
+                "condition" : {
+                    "@" : "match",
+                    "key": "broadsoft.callForwardingAlways",
+                    "value": "disabled",
+                    "negate": true
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@call_forwarding_always_number",
+                "key" : "broadsoft.callForwardingAlwaysNumber",
+                "type" : "number",
+                "condition" : {
+                    "@": "and",
+                    "operands": [
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.callForwardingAlwaysNumber",
+                            "value": "disabled",
+                            "negate": true
+                        },
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.callForwardingAlways",
+                            "value": true
+                        }
+                    ]
+                }
+            },
+            {
+                "@" : "switch",
+                "title" : "@call_forwarding_ringsplash",
+                "key" : "broadsoft.callForwardingAlwaysRingSplash",
+                "condition" : {
+                    "@": "and",
+                    "operands": [
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.callForwardingAlwaysRingSplash",
+                            "value": "disabled",
+                            "negate": true
+                        },
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.callForwardingAlways",
+                            "value": true
+                        }
+                    ]
+                }
+            },
+            {
+                "@" : "switch",
+                "title" : "@busy",
+                "key" : "broadsoft.callForwardingBusy",
+                "condition" : {
+                    "@" : "match",
+                    "key": "broadsoft.callForwardingBusy",
+                    "value": "disabled",
+                    "negate": true
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@call_forwarding_busy_number",
+                "key" : "broadsoft.callForwardingBusyNumber",
+                "type" : "number",
+                "condition" : {
+                    "@": "and",
+                    "operands": [
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.callForwardingBusyNumber",
+                            "value": "disabled",
+                            "negate": true
+                        },
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.callForwardingBusy",
+                            "value": true
+                        }
+                    ]
+                }
+            },
+            {
+                "@" : "switch",
+                "title" : "@call_forwarding_no_answer",
+                "key" : "broadsoft.callForwardingNoAnswer",
+                "condition" : {
+                    "@" : "match",
+                    "key": "broadsoft.callForwardingNoAnswer",
+                    "value": "disabled",
+                    "negate": true
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@call_forwarding_no_answer_number",
+                "key" : "broadsoft.callForwardingNoAnswerNumber",
+                "type" : "number",
+                "condition" : {
+                    "@": "and",
+                    "operands": [
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.callForwardingNoAnswerNumber",
+                            "value": "disabled",
+                            "negate": true
+                        },
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.callForwardingNoAnswer",
+                            "value": true
+                        }
+                    ]
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@call_forwarding_no_answer_number_of_rings",
+                "key" : "broadsoft.callForwardingNoAnswerNumberOfRings",
+                "type" : "number",
+                "condition" : {
+                    "@": "and",
+                    "operands": [
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.callForwardingNoAnswerNumberOfRings",
+                            "value": "disabled",
+                            "negate": true
+                        },
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.callForwardingNoAnswer",
+                            "value": true
+                        }
+                    ]
+                }
+            },
+            {
+                "@" : "switch",
+                "title" : "@call_forwarding_not_reachable",
+                "key" : "broadsoft.callForwardingNotReachable",
+                "condition" : {
+                    "@" : "match",
+                    "key": "broadsoft.callForwardingNotReachable",
+                    "value": "disabled",
+                    "negate": true
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@call_forwarding_not_reachable_number",
+                "key" : "broadsoft.callForwardingNotReachableNumber",
+                "type" : "number",
+                "condition" : {
+                    "@": "and",
+                    "operands": [
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.callForwardingNotReachableNumber",
+                            "value": "disabled",
+                            "negate": true
+                        },
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.callForwardingNotReachable",
+                            "value": true
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@calling_line_group",
+        "items" : [
+            {
+                "@" : "switch",
+                "title" : "@calling_line_id_blocking_override",
+                "key" : "broadsoft.callingLineIdBlockingOverride",
+                "condition" : {
+                    "@" : "match",
+                    "key": "broadsoft.callingLineIdBlockingOverride",
+                    "value": "disabled",
+                    "negate": true
+                }
+            },
+            {
+                "@" : "switch",
+                "title" : "@calling_line_id_delivery_blocking",
+                "key" : "broadsoft.callingLineIdDeliveryBlocking",
+                "condition" : {
+                    "@" : "match",
+                    "key": "broadsoft.callingLineIdDeliveryBlocking",
+                    "value": "disabled",
+                    "negate": true
+                }
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@do_not_disturb",
+        "items" : [
+            {
+                "@" : "switch",
+                "title" : "@do_not_disturb",
+                "key" : "broadsoft.doNotDisturb",
+                "condition" : {
+                    "@" : "match",
+                    "key": "broadsoft.doNotDisturb",
+                    "value": "disabled",
+                    "negate": true
+                }
+            },
+            {
+                "@" : "switch",
+                "title" : "@donot_disturb_ring_splash",
+                "key" : "broadsoft.doNotDisturbRingSplash",
+                "condition" : {
+                    "@": "and",
+                    "operands": [
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.doNotDisturbRingSplash",
+                            "value": "disabled",
+                            "negate": true
+                        },
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.doNotDisturb",
+                            "value": true
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@fax_messaging",
+        "items" : [
+            {
+                "@" : "switch",
+                "title" : "@fax_messaging",
+                "key" : "broadsoft.faxMessaging",
+                "condition" : {
+                    "@" : "match",
+                    "key": "broadsoft.faxMessaging",
+                    "value": "disabled",
+                    "negate": true
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@fax_messaging_number",
+                "key" : "broadsoft.faxMessagingNumber",
+                "type" : "number",
+                "condition" : {
+                    "@": "and",
+                    "operands": [
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.faxMessagingNumber",
+                            "value": "disabled",
+                            "negate": true
+                        },
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.faxMessaging",
+                            "value": true
+                        }
+                    ]
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@fax_messaging_extension",
+                "key" : "broadsoft.faxMessagingExtension",
+                "type" : "number",
+                "condition" : {
+                    "@": "and",
+                    "operands": [
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.faxMessagingExtension",
+                            "value": "disabled",
+                            "negate": true
+                        },
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.faxMessaging",
+                            "value": true
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@mwi_delivery_to_mobile",
+        "items" : [
+            {
+                "@" : "switch",
+                "title" : "@mwi_delivery_to_mobile_endpoint",
+                "key" : "broadsoft.mwiDeliveryToMobileEndpoint",
+                "condition" : {
+                    "@" : "match",
+                    "key": "broadsoft.mwiDeliveryToMobileEndpoint",
+                    "value": "disabled",
+                    "negate": true
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@number",
+                "key" : "broadsoft.mwiDeliveryToMobileEndpointNumber",
+                "type" : "number",
+                "condition" : {
+                    "@": "and",
+                    "operands": [
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.mwiDeliveryToMobileEndpointNumber",
+                            "value": "disabled",
+                            "negate": true
+                        },
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.mwiDeliveryToMobileEndpoint",
+                            "value": true
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@remote_office",
+        "items" : [
+            {
+                "@" : "switch",
+                "title" : "@remote_office",
+                "key" : "broadsoft.remoteOffice",
+                "condition" : {
+                    "@" : "match",
+                    "key": "broadsoft.remoteOffice",
+                    "value": "disabled",
+                    "negate": true
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@remote_office_number",
+                "key" : "broadsoft.remoteOfficeNumber",
+                "type" : "number",
+                "condition" : {
+                    "@": "and",
+                    "operands": [
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.remoteOfficeNumber",
+                            "value": "disabled",
+                            "negate": true
+                        },
+                        {
+                            "@" : "match",
+                            "key": "broadsoft.remoteOffice",
+                            "value": true
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+]

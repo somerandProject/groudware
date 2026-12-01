@@ -1,0 +1,13 @@
+[
+  {
+    "@" : "group",
+    "title" : "@nfc_contact_exchange",
+    "items" : [
+      {
+        "@" : "label",
+        "title" : "",
+        "description" :"@string/nfc_contact_footer"
+      }
+    ]
+  }
+]

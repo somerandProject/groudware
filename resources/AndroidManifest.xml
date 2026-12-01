@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="34" android:compileSdkVersionCodename="14" android:installLocation="auto" package="cz.acrobits.softphone.aliengroundwire" platformBuildVersionCode="34" platformBuildVersionName="14">
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="com.android.vending.BILLING"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY"/>
+    <uses-permission android:name="android.permission.ANSWER_PHONE_CALLS"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.MANAGE_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.AUTHENTICATE_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.GET_ACCOUNTS"/>
+    <uses-permission android:name="android.permission.READ_SYNC_SETTINGS"/>
+    <uses-permission android:name="android.permission.WRITE_SYNC_SETTINGS"/>
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT"/>
+    <uses-feature android:name="android.hardware.bluetooth" android:required="false"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.WRITE_CONTACTS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:maxSdkVersion="32" android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:maxSdkVersion="32" android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.BROADCAST_STICKY"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.NFC"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.GET_CONTENT"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SENDTO"/>
+            <data android:scheme="*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SEND"/>
+            <data android:mimeType="*/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.DIAL"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.CALL"/>
+        </intent>
+        <intent>
+            <action android:name="com.android.vending.billing.InAppBillingService.BIND"/>
+        </intent>
+    </queries>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_PHONE_CALL"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.MANAGE_OWN_CALLS"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+    <uses-feature android:name="android.hardware.telephony" android:required="false"/>
+    <uses-feature android:glEsVersion="0x00020000" android:required="true"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <permission android:name="cz.acrobits.softphone.aliengroundwire.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="cz.acrobits.softphone.aliengroundwire.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <application android:allowBackup="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:extractNativeLibs="true" android:fullBackupContent="@xml/backup_rules" android:hardwareAccelerated="true" android:icon="@mipmap/icon" android:label="@string/app_name" android:name="cz.acrobits.softphone.aliengroundwire.app.GroundwireApplication" android:supportsRtl="@bool/supportsRtl" android:theme="@style/Theme">
+        <provider android:authorities="cz.acrobits.softphone.aliengroundwire.files" android:exported="false" android:grantUriPermissions="true" android:name="cz.acrobits.softphone.aliengroundwire.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/files"/>
+        </provider>
+        <activity android:excludeFromRecents="true" android:name="cz.acrobits.deeplink.RouterActivity" android:theme="@style/Theme.Transparent">
+            <meta-data android:name="cz.acrobits.app.start" android:value="false"/>
+        </activity>
+        <activity-alias android:exported="true" android:name="cz.acrobits.softphone.DialAlias" android:targetActivity="cz.acrobits.deeplink.RouterActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="cz.acrobits.softphone.aliengroundwire"/>
+                <data android:scheme="groundwire"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="cz.acrobits.softphone.ACTION_CALL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.CALL"/>
+                <action android:name="android.intent.action.CALL_PRIVILEGED"/>
+                <action android:name="android.intent.action.DIAL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.CALL"/>
+                <action android:name="android.intent.action.CALL_PRIVILEGED"/>
+                <action android:name="android.intent.action.DIAL"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.item/phone"/>
+                <data android:mimeType="vnd.android.cursor.item/phone_v2"/>
+                <data android:mimeType="vnd.android.cursor.item/person"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.CALL"/>
+                <action android:name="android.intent.action.CALL_PRIVILEGED"/>
+                <action android:name="android.intent.action.DIAL"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="sip"/>
+                <data android:scheme="sips"/>
+                <data android:scheme="tel"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:exported="true" android:name="cz.acrobits.softphone.ProcessUrlAlias" android:targetActivity="cz.acrobits.deeplink.RouterActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="provlink"/>
+                <data android:scheme="provlinks"/>
+                <data android:scheme="provlinkb"/>
+                <data android:scheme="provlinkbs"/>
+            </intent-filter>
+            <intent-filter android:icon="@mipmap/icon">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="vnd.android.cursor.item/vnd.cz.acrobits.softphone.aliengroundwire.profile" android:scheme="content"/>
+            </intent-filter>
+        </activity-alias>
+        <service android:exported="true" android:name="cz.acrobits.softphone.contact.AuthenticationService">
+            <intent-filter>
+                <action android:name="android.accounts.AccountAuthenticator"/>
+            </intent-filter>
+            <meta-data android:name="android.accounts.AccountAuthenticator" android:resource="@xml/authenticator"/>
+        </service>
+        <service android:exported="true" android:name="cz.acrobits.softphone.contact.SyncService">
+            <intent-filter>
+                <action android:name="android.content.SyncAdapter"/>
+            </intent-filter>
+            <meta-data android:name="android.content.SyncAdapter" android:resource="@xml/syncadapter"/>
+            <meta-data android:name="android.provider.CONTACTS_STRUCTURE" android:resource="@xml/contacts"/>
+        </service>
+        <meta-data android:name="com.google.mlkit.vision.DEPENDENCIES" android:value="barcode"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <meta-data android:name="cz.acrobits.theme" android:value="SoftphoneTheme"/>
+        <meta-data android:name="cz.acrobits.injector" android:value="SoftphoneInjector"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:launchMode="singleTask" android:name="cz.acrobits.softphone.app.HomeActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustPan"/>
+        <activity-alias android:name="cz.acrobits.HomeAlias" android:targetActivity="cz.acrobits.softphone.app.HomeActivity"/>
+        <activity-alias android:exported="false" android:name="cz.acrobits.softphone.NotificationAlias" android:targetActivity="cz.acrobits.softphone.app.HomeActivity">
+            <intent-filter>
+                <action android:name="cz.acrobits.softphone.INCOMING_MESSAGE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="cz.acrobits.softphone.MISSED_CALL"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:configChanges="keyboard|keyboardHidden" android:launchMode="singleTask" android:name="cz.acrobits.softphone.app.TabActivity" android:screenOrientation="portrait"/>
+        <activity android:name="cz.acrobits.softphone.app.SplashActivity" android:screenOrientation="portrait" android:theme="@style/SplashTheme"/>
+        <activity-alias android:exported="true" android:name="cz.acrobits.softphone.LauncherAlias" android:targetActivity="cz.acrobits.softphone.app.SplashActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:excludeFromRecents="true" android:launchMode="singleTask" android:name="cz.acrobits.softphone.call.CallActivity" android:screenOrientation="portrait" android:showOnLockScreen="true" android:taskAffinity=""/>
+        <activity android:excludeFromRecents="true" android:label="@string/call_redirection" android:launchMode="singleTask" android:name="cz.acrobits.softphone.call.dialog.CallRedirectionDialog" android:process=":remote.CallRedirectionDialog" android:screenOrientation="portrait" android:taskAffinity="" android:theme="@style/Theme.Dialog"/>
+        <activity android:excludeFromRecents="true" android:name="cz.acrobits.softphone.app.ExitDialogActivity" android:taskAffinity="" android:theme="@style/Theme.Dialog"/>
+        <activity android:excludeFromRecents="true" android:name="cz.acrobits.softphone.call.RateAppActivity" android:taskAffinity="" android:theme="@style/Theme.Dialog"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:excludeFromRecents="true" android:name="cz.acrobits.softphone.message.RecentConversationsActivity" android:taskAffinity="" android:theme="@style/Theme"/>
+        <activity-alias android:enabled="false" android:exported="true" android:name="cz.acrobits.softphone.message.MediaAlias" android:targetActivity="cz.acrobits.softphone.message.RecentConversationsActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="image/*"/>
+                <data android:mimeType="text/plain"/>
+                <data android:mimeType="video/*"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:excludeFromRecents="true" android:name="cz.acrobits.softphone.message.PreviewActivity" android:taskAffinity="" android:theme="@style/Theme"/>
+        <activity android:name="cz.acrobits.softphone.contact.ContactDetailActivity" android:screenOrientation="portrait" android:theme="@style/Theme"/>
+        <activity android:name="cz.acrobits.softphone.contact.ContactPickerActivity" android:screenOrientation="portrait" android:theme="@style/Theme"/>
+        <activity android:name="cz.acrobits.softphone.history.HistoryDetailActivity" android:screenOrientation="portrait" android:theme="@style/Theme"/>
+        <activity android:name="cz.acrobits.softphone.message.ShowMediaActivity"/>
+        <activity android:name="cz.acrobits.softphone.message.ViewAttachmentActivity"/>
+        <activity android:name="cz.acrobits.softphone.call.RateCallQualityActivity" android:screenOrientation="portrait"/>
+        <activity android:name="cz.acrobits.softphone.quickdial.EditQuickDialActivity" android:screenOrientation="portrait" android:theme="@style/Theme"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:name="cz.acrobits.softphone.message.MessageDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="cz.acrobits.softphone.message.CreateManageGroupChatActivity"/>
+        <activity android:name="cz.acrobits.softphone.media.MediaActivity" android:screenOrientation="portrait" android:theme="@style/ThemeFullScreen">
+            <meta-data android:name="cz.acrobits.translations.hot_reload" android:value="false"/>
+        </activity>
+        <activity android:name="cz.acrobits.softphone.message.AddEditGroupInfoActivity"/>
+        <activity android:name="cz.acrobits.softphone.message.MessageInfoActivity"/>
+        <activity android:name="cz.acrobits.softphone.content.SoftphonCallActionSheetConfigDialogActivity" android:theme="@style/Theme.Dialog"/>
+        <activity android:name="cz.acrobits.forms.activity.DndRulesActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.NewDndRuleActivity"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:name="cz.acrobits.softphone.invite.InviteFriendsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.CallIntegrationActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.CallIntegrationWizardActivity" android:screenOrientation="portrait"/>
+        <activity android:excludeFromRecents="true" android:launchMode="singleTask" android:name="cz.acrobits.softphone.chime.MeetingActivity" android:screenOrientation="portrait" android:taskAffinity=""/>
+        <activity android:excludeFromRecents="true" android:launchMode="singleTask" android:name="cz.acrobits.softphone.chime.RecordingPlaybackActivity" android:screenOrientation="landscape" android:taskAffinity=""/>
+        <activity android:name="cz.acrobits.softphone.chime.MeetingScheduleActivity"/>
+        <activity android:name="cz.acrobits.forms.activity.BackupConfigurationActivity">
+            <meta-data android:name="cz.acrobits.manifest.backup_config_mime_type" android:value="application/backup"/>
+        </activity>
+        <activity android:exported="false" android:name="cz.acrobits.forms.activity.RestoreConfigurationActivity">
+            <meta-data android:name="cz.acrobits.app.start" android:value="false"/>
+            <meta-data android:name="cz.acrobits.manifest.backup_config_mime_type" android:value="application/backup"/>
+        </activity>
+        <activity-alias android:exported="true" android:name="cz.acrobits.softphone.RestoreConfigurationAlias" android:targetActivity="cz.acrobits.forms.activity.RestoreConfigurationActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:mimeType="application/octet-stream"/>
+                <data android:mimeType="application/backup"/>
+                <data android:scheme="content"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:mimeType="application/octet-stream"/>
+                <data android:mimeType="application/backup"/>
+                <data android:scheme="file"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:name="cz.acrobits.softphone.app.WebCallbackActivity" android:theme="@style/Theme.Dialog"/>
+        <activity android:name="cz.acrobits.softphone.app.CallOverlayPermissionActivity" android:theme="@style/Theme.Dialog"/>
+        <activity android:label="@string/title_activity_office365_auth" android:launchMode="singleTask" android:name="cz.acrobits.softphone.contact.auth.Office365AuthActivity" android:theme="@style/Theme.Design.NoActionBar"/>
+        <activity android:label="@string/title_activity_google_auth" android:launchMode="singleTask" android:name="cz.acrobits.softphone.contact.auth.GoogleAuthActivity" android:theme="@style/Theme.Design.NoActionBar"/>
+        <activity android:excludeFromRecents="true" android:launchMode="singleTask" android:name="cz.acrobits.forms.activity.LocationAlertActivity" android:taskAffinity="" android:theme="@style/Theme.Dialog"/>
+        <activity android:excludeFromRecents="true" android:launchMode="singleTask" android:name="cz.acrobits.softphone.overlay.BlankOverlayActivity" android:showOnLockScreen="true" android:showWhenLocked="true" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
+        <activity android:name="cz.acrobits.softphone.app.NotificationActionsDispatcherActivity" android:taskAffinity="notification.dispatcher"/>
+        <activity-alias android:exported="false" android:name="cz.acrobits.softphone.app.NotificationActionsDispatcherAlias" android:targetActivity="cz.acrobits.softphone.app.NotificationActionsDispatcherActivity">
+            <intent-filter>
+                <action android:name="cz.acrobits.gui.ACTION_DISPATCH_ACTION"/>
+            </intent-filter>
+        </activity-alias>
+        <receiver android:directBootAware="true" android:enabled="true" android:exported="true" android:name="cz.acrobits.softphone.content.receiver.TaskReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.QUICKBOOT_POWERON"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="cz.acrobits.softphone.actions.LAUNCH_IN_BACKGROUND"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="cz.acrobits.softphone.actions.CLOSE_APP"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="false" android:exported="true" android:name="cz.acrobits.softphone.content.receiver.IncomingGsmCallReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.PHONE_STATE"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="true" android:name="cz.acrobits.softphone.call.CallRedirectionServiceImp" android:permission="android.permission.BIND_CALL_REDIRECTION_SERVICE">
+            <intent-filter>
+                <action android:name="android.telecom.CallRedirectionService"/>
+            </intent-filter>
+        </service>
+        <receiver android:exported="true" android:name="cz.acrobits.softphone.app.NotificationBroadcastReceiver"/>
+        <service android:exported="false" android:name="cz.acrobits.softphone.push.FirebaseMessagingService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:name="cz.acrobits.softphone.service.VideoService"/>
+        <service android:name="cz.acrobits.softphone.service.CallActivityButtonService"/>
+        <service android:name="cz.acrobits.softphone.service.ExitService" android:stopWithTask="false"/>
+        <meta-data android:name="com.google.android.maps.v2.API_KEY" android:value="@string/google_map_key"/>
+        <service android:exported="true" android:name="cz.acrobits.softphone.telecom.ConnectionService" android:permission="android.permission.BIND_TELECOM_CONNECTION_SERVICE">
+            <intent-filter>
+                <action android:name="android.telecom.ConnectionService"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="google_analytics_automatic_screen_reporting_enabled" android:value="false"/>
+        <provider android:authorities="cz.acrobits.softphone.aliengroundwire.lifecycle" android:exported="false" android:name="cz.acrobits.libsoftphone.support.lifecycle.LifecycleTrackerInitializer"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.AboutActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.AccountActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.AccountListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.AddonsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.AddonDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.IncomingCallRewritingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.EventStreamActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.ExceptionSettingsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.MusicOnHoldActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.NumberRewritingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.CustomDialActionsActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.EditDialActionActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.PermissionActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.PreferencesActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.ProviderListActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.RewritingRuleEditActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.RewritingTestActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.RewritingHelpActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.SipLogActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.ShareSipLogActivity" android:screenOrientation="portrait">
+            <meta-data android:name="cz.acrobits.app.start" android:value="false"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.UsageActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.GsmInterceptActivity" android:screenOrientation="portrait"/>
+        <activity android:name="cz.acrobits.wizard.WelcomeWizardActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="cz.acrobits.forms.activity.WebViewActivity" android:screenOrientation="portrait"/>
+        <activity android:name="cz.acrobits.util.ExitActivity"/>
+        <activity android:configChanges="orientation" android:name="cz.acrobits.qrcode.QRCodeActivity" android:screenOrientation="portrait"/>
+        <activity android:name="cz.acrobits.browser.BrowserActivity" android:screenOrientation="portrait"/>
+        <receiver android:name="cz.acrobits.libsoftphone.internal.Alarm"/>
+        <service android:foregroundServiceType="microphone" android:name="cz.acrobits.libsoftphone.internal.process.ServiceBundle$MicrophoneService"/>
+        <service android:foregroundServiceType="phoneCall" android:name="cz.acrobits.libsoftphone.internal.process.ServiceBundle$PhoneCallService"/>
+        <service android:foregroundServiceType="location" android:name="cz.acrobits.libsoftphone.internal.process.ServiceBundle$LocationService"/>
+        <service android:name="cz.acrobits.libsoftphone.internal.Alarm$Service"/>
+        <provider android:authorities="cz.acrobits.softphone.aliengroundwire.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+        </provider>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.segmentation.internal.SegmentationRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <provider android:authorities="cz.acrobits.softphone.aliengroundwire.mlkitinitprovider" android:exported="false" android:initOrder="99" android:name="com.google.mlkit.common.internal.MlKitInitProvider"/>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.iid.Registrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.ndk.CrashlyticsNdkRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <provider android:authorities="cz.acrobits.softphone.aliengroundwire.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <meta-data android:name="com.google.android.play.billingclient.version" android:value="6.0.1"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <activity android:exported="false" android:name="com.jakewharton.processphoenix.ProcessPhoenix" android:process=":phoenix" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+    </application>
+</manifest>

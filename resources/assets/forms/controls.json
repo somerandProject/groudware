@@ -1,0 +1,395 @@
+[
+    {
+        "@": "label",
+        "title": "@group_gsm_setting",
+        "action": {
+            "@": "form",
+            "name": "advanced_gsm_setting"
+        }
+    },
+    {
+        "@" : "value",
+        "title" : "@music_on_hold",
+        "key" : "musicOnHoldEnabled",
+        "action" :
+        {
+            "@" : "form",
+            "title" : "@music_on_hold",
+            "type" : "musicOnHold"
+        }
+    },
+    {
+        "@" : "select",
+        "title" : "@default_uri_dial_action",
+        "description" : "@allows_you_to_configure",
+        "key" : "defaultUriDialAction",
+        "options" : [
+            {
+                "title" : "@ask",
+                "value" : ""
+            },
+            {
+                "title" : "@acrobits_dial_action_auto_call",
+                "value" : "autoCall"
+            },
+            {
+                "title" : "@acrobits_dial_action_voice_call",
+                "value" : "voiceCall"
+            },
+            {
+                "title" : "@acrobits_dial_action_video_call",
+                "value" : "videoCall"
+            },
+            {
+                "title" : "@acrobits_dial_action_gsm_call",
+                "value" : "gsmCall"
+            },
+            {
+                "title" : "@acrobits_dial_action_text",
+                "value" : "text"
+            },
+            {
+                "title" : "@acrobits_dial_action_web_callback",
+                "value" : "webCallback"
+            },
+            {
+                "title" : "@acrobits_dial_action_call_through",
+                "value" : "callThrough"
+            }
+        ]
+    },
+    {
+        "@" : "select",
+        "title" : "@form_controls_account_title_call",
+        "key" : "showAccountTitleForActiveCalls",
+        "options" : [
+            {
+                "title" : "@form_controls_account_title_call_auto",
+                "value" : "auto"
+            },
+            {
+                "title" : "@form_controls_account_title_call_always",
+                "value" : "always"
+            },
+            {
+                "title" : "@form_controls_account_title_call_never",
+                "value" : "never"
+            }
+        ]
+    },
+    {
+        "@" : "switch",
+        "title" : "@form_controls_account_title_history",
+        "key" : "showAccountTitleInHistory"
+    },
+    {
+        "@" : "select",
+        "title" : "@form_controls_reject_with",
+        "key" : "rejectEverywhereCode",
+        "options" : [
+            {
+                "title" : "@form_controls_reject_with_busy",
+                "value" : "486"
+            },
+            {
+                "title" : "@form_controls_reject_with_decline",
+                "value" : "603"
+            }
+        ]
+    },
+    {
+        "@" : "switch",
+        "title" : "@show_gsm_button",
+        "key" : "showGSMButton"
+    },
+    {
+        "@" : "switch",
+        "title" : "@show_tab_titles",
+        "key" : "showTabTitles"
+    },
+    {
+        "@" : "switch",
+        "title" : "@use_proximity_sensor",
+        "description": "@use_proximity_sensor_on_call_screen_desc",
+        "key" : "useProximitySensorForIncomingCalls"
+    },
+    {
+        "@" : "switch",
+        "title" : "@form_controls_web_callback_auto_answer",
+        "description" : "@form_controls_web_callback_auto_answer_description",
+        "key" : "webCallbackAutoAnswer",
+        "condition": {
+            "@": "api",
+            "min": 23
+        }
+    },
+    {
+        "@" : "switch",
+        "title" : "@swipe_between_tabs",
+        "key" : "swipeBetweenTabs"
+    },
+    {
+        "@": "switch",
+        "title": "@enable_busy_lamp",
+        "key": "enableBlf",
+        "condition": "businessApp"
+    },
+    {
+        "@" : "select",
+        "title" : "@location_policy",
+        "description" : "@location_policy_description",
+        "key" : "locationPolicy",
+        "options" : [
+            {
+                "title" : "@location_policy_none",
+                "value" : "none"
+            },
+            {
+                "title" : "@location_policy_optional",
+                "value" : "optional"
+            },
+            {
+                "title" : "@location_policy_optional_with_wait",
+                "value" : "optionalWithWait"
+            },
+            {
+                "title" : "@location_policy_required",
+                "value" : "required"
+            }
+        ],
+        "condition": "businessApp"
+    },
+    {
+        "@" : "select",
+        "title" : "@registration_location_policy",
+        "description" : "@registration_location_policy_description",
+        "key" : "regLocationPolicy",
+        "options" : [
+            {
+                "title" : "@location_policy_none",
+                "value" : "none"
+            },
+            {
+                "title" : "@location_policy_optional",
+                "value" : "optional"
+            },
+            {
+                "title" : "@location_policy_required",
+                "value" : "required"
+            }
+        ],
+        "condition": "businessApp"
+    },
+    {
+        "@" : "switch",
+        "title" : "@show_persistent_notification",
+        "key" : "usePersistentNotification",
+        "description" : "@show_persistent_notification_des",
+        "condition" : {
+            "@" : "HasAccountKeepAwake",
+            "negate" : true
+        }
+    },
+    {
+        "@" : "switch",
+        "title" : "@confirm_exit",
+        "key" : "confirmExit",
+        "description" : "@confirm_exit_des",
+        "condition" : {
+            "@" : "HasAccountKeepAwake"
+        }
+    },
+    {
+        "@": "group",
+        "condition": {
+            "@": "api",
+            "min": "29"
+        },
+        "items": [
+            {
+                "@" : "switch",
+                "title" : "@incoming_call_fullscreen",
+                "key" : "incomingCallFullscreen",
+                "description" : "@incoming_call_fullscreen_des",
+                "condition" : {
+                    "@" : "callIntegration",
+                    "mode": "managed",
+                    "negate": true
+                }
+            },
+            {
+                "@" : "permission",
+                "title" : "@incoming_call_fullscreen_permission_needed",
+                "description" : "@incoming_call_fullscreen_permission",
+                "permission" : "permission.draw_overlay",
+                "showIfGranted" : false,
+                "condition" : {
+                    "@": "match",
+                    "key": "incomingCallFullscreen",
+                    "value": true
+                }
+            }
+        ]
+    },
+    {
+        "@" : "switch",
+        "title" : "@always_show_voicemail_button",
+        "description" : "@enable_to_show",
+        "key" : "vmButtonAlwaysVisible",
+        "condition": "businessApp"
+    },
+    {
+        "@" : "switch",
+        "title" : "@form_control_call_back_same_account",
+        "description" : "@form_control_call_back_same_account_description",
+        "key" : "callBackUsingSameAccount"
+    },
+    {
+	"@" : "group",
+        "title" : "@form_controls_dial_action_label",
+        "items" : [
+            {
+                "@" : "select",
+                "title" : "@form_controls_dial_action_single",
+                "key" : "dialActionOnTap",
+                "options" : [
+                    {
+                        "title" : "@acrobits_dial_action_auto_call",
+                        "value" : "autoCall"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_voice_call",
+                        "value" : "voiceCall"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_video_call",
+                        "value" : "videoCall"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_gsm_call",
+                        "value" : "gsmCall"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_web_callback",
+                        "value" : "webCallback"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_call_through",
+                        "value" : "callThrough"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_text",
+                        "value" : "text"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_options",
+                        "value" : "options"
+                    }
+                ]
+            },
+	        {
+                "@" : "select",
+                "title" : "@form_controls_dial_action_long",
+                "key" : "dialActionOnLongPress",
+                "options" : [
+                    {
+                        "title" : "@acrobits_dial_action_auto_call",
+                        "value" : "autoCall"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_voice_call",
+                        "value" : "voiceCall"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_video_call",
+                        "value" : "videoCall"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_gsm_call",
+                        "value" : "gsmCall"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_web_callback",
+                        "value" : "webCallback"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_call_through",
+                        "value" : "callThrough"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_text",
+                        "value" : "text"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_options",
+                        "value" : "options"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_off",
+                        "value" : "off"
+                    }
+                ]
+            },
+	        {
+                "@" : "select",
+                "title" : "@form_controls_dial_action_double",
+                "key" : "dialActionOnDoubleTap",
+                "options" : [
+                    {
+                        "title" : "@acrobits_dial_action_auto_call",
+                        "value" : "autoCall"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_voice_call",
+                        "value" : "voiceCall"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_video_call",
+                        "value" : "videoCall"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_gsm_call",
+                        "value" : "gsmCall"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_web_callback",
+                        "value" : "webCallback"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_call_through",
+                        "value" : "callThrough"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_text",
+                        "value" : "text"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_options",
+                        "value" : "options"
+                    },
+                    {
+                        "title" : "@acrobits_dial_action_off",
+                        "value" : "off"
+                    }
+                ]
+            },
+            {
+                "@" : "label",
+                "description" : "@form_controls_dial_action_description"
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@standard_incoming_calls_mode",
+        "items" : [
+            {
+                "@" : "switch",
+                "title" : "@use_reliable_alarms",
+                "description" : "@use_reliable_alarms_desc",
+                "key" : "useReliableAlarms",
+                "condition" : "hasAccountKeepAwake"
+            }
+        ]
+    }
+]

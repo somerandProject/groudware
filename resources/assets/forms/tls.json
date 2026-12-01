@@ -1,0 +1,101 @@
+[
+  {
+    "@" : "group",
+    "items" : [
+      {
+        "@" : "switch",
+        "title" : "@verify_certificates",
+        "key" : "verifyCerts"
+      },
+      {
+        "@" : "label",
+        "title" : "@security_exceptions",
+        "action" : {
+          "@" : "form",
+          "type" : "exceptionSettings"
+        }
+      }
+    ]
+  },
+  {
+    "@" : "group",
+    "title" : "@tls_version",
+    "items" : [
+      {
+        "@" : "select",
+        "title" : "@minimum",
+        "key" : "minTlsVersion",
+        "options" : [
+          "1.0",
+          "1.1",
+          "1.2"
+        ]
+      },
+      {
+        "@" : "select",
+        "title" : "@maximum",
+        "key" : "maxTlsVersion",
+        "options" : [
+          "1.0",
+          "1.1",
+          "1.2"
+        ]
+      }
+    ]
+  },
+  {
+    "@" : "group",
+    "title" : "@tls_rsa_modulus",
+    "items" : [
+      {
+        "@" : "select",
+        "title" : "@minimum_size",
+        "key" : "minRsaKeySize",
+        "options" : [
+          2048,
+          1024,
+          768,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "@" : "group",
+    "title" : "@tls_dhs_modulus",
+    "items" : [
+      {
+        "@" : "select",
+        "title" : "@minimum_size",
+        "key" : "minDhKeySize",
+        "options" : [
+          2048,
+          1024,
+          768,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "@" : "securityOption",
+    "minCount" : "1",
+    "titleEnabled" : "@title_enabled_cipher",
+    "titleDisabled" : "@title_disabled_cipher",
+    "description" : "@drag_drop_between",
+    "protocol"  : "tls",
+    "type"  : "cipher",
+    "key" : "tlsEnabledCipherSuites"
+  },
+  "separator",
+  {
+    "@" : "securityOption",
+    "minCount" : "0",
+    "titleEnabled" : "@title_enabled_curves",
+    "titleDisabled" : "@title_disabled_curves",
+    "description" : "@drag_drop_between",
+    "protocol"  : "tls",
+    "type"  : "elliptic",
+    "key" : "tlsEnabledNamedEllipticCurves"
+  }
+]

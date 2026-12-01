@@ -1,0 +1,17 @@
+<html>
+<head>
+	<link rel="stylesheet" href="minimal.css"/>
+	<script type="text/javascript" src="compatibility.js"></script>
+</head>
+<body>
+	<div><canvas id="the-canvas" style="border:0px solid black"></canvas></div>
+	<script>
+		var canvas = document.getElementById('the-canvas');
+		var ctx = canvas.getContext('2d');
+		ctx.font = '30pt sans-serif';
+		ctx.fillText('Loading…', 0, canvas.height/2);
+	</script>
+	<script type="text/javascript" src="pdf.js"></script>
+	<script type="text/javascript" src="customview.js"></script>
+</body>
+</html>

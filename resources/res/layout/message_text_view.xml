@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/attachment_button" android:padding="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:contentDescription="@string/qd_photo" android:layout_marginEnd="4.0dip" android:layout_alignParentEnd="true" />
+    <EditText android:textColor="@color/my_message_color" android:gravity="start" android:id="@id/message_input_text" android:background="@null" android:padding="@dimen/message_item_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="4" android:inputType="textAutoComplete|textAutoCorrect|textCapSentences|textMultiLine" android:fontFamily="@string/font_regular" android:textAlignment="viewStart" android:layout_toStartOf="@id/attachment_button" style="@style/MessageInputEditTextCursorStyle" />
+</RelativeLayout>

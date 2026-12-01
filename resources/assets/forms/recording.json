@@ -1,0 +1,123 @@
+[
+    {
+        "@" : "switch",
+        "title" : "@show_call_recording_btn",
+        "key" : "norec",
+        "negate": true
+    },
+    {
+        "@" : "group",
+        "items" : [
+            {
+                "@" : "switch",
+                "title" : "@record_all",
+                "description" : "@recorded_automatically",
+                "key" : "recordAllCalls"
+            },
+            {
+                "@" : "switch",
+                "title" : "@multichannel",
+                "description" : "@own_track",
+                "key" : "recordMultichannel"
+            },
+            {
+                "@" : "select",
+                "title" : "@recording_format",
+                "key" : "recordingFormat",
+                "options" : [
+                    {
+                        "title" : "@recording_format_ulaw",
+                        "value" : "ulaw"
+                    },
+                    {
+                        "title" : "@recording_format_pcm16",
+                        "value" : "pcm16"
+                    },
+                    {
+                        "title" : "@recording_format_opus",
+                        "value" : "opus"
+                    }
+                ]
+            },
+            {
+                "@" : "select",
+                "title" : "@delete_after",
+                "key" : "deleteRecordedAudioAfterWeeks",
+                "options" : [
+                    {
+                        "title" : "@keep_forever",
+                        "value" : 0
+                    },
+                    {
+                        "title" : "@week_1",
+                        "value" : 1
+                    },
+                    {
+                        "title" : "@weeks_2",
+                        "value" : 2
+                    },
+                    {
+                        "title" : "@month_1",
+                        "value" : 3
+                    },
+                    {
+                        "title" : "@months_2",
+                        "value" : 4
+                    },
+                    {
+                        "title" : "@months_3",
+                        "value" : 5
+                    },
+                    {
+                        "title" : "@months_6",
+                        "value" : 6
+                    }
+                ]
+            },
+            {
+                "@" : "switch",
+                "title" : "@warning_beep",
+                "description" : "@beep_15",
+                "key" : "recordWarningBeep",
+                "alertWhenOff": "@disable_recording_beep_alert"
+            },
+            {
+                "@" : "input",
+                "title" : "@email_address",
+                "description" : "@email_address_long",
+                "type":"email",
+                "key" : "lastEmailAddress"
+            },
+            {
+                "@" : "input",
+                "title" : "@upload_url",
+                "description" : "@upload_url_des",
+                "textHtml": true,
+                "type":"url",
+                "key" : "callRecordingsUploaderUrl"
+            },
+            {
+                "@" : "recordingStorage",
+                "title" : "@recording_storage",
+                "description" : "@recording_storage_description",
+                "key" : "recordingStorage",
+                "options" : [
+                    {
+                        "title" : "@recording_storage_external",
+                        "value" : "external"
+                    },
+                    {
+                        "title" : "@recording_storage_internal",
+                        "value" : "internal"
+                    }
+                ]
+            }
+        ],
+        "condition" : {
+            "@" : "match",
+            "key" : "norec",
+            "value": false,
+            "negate": true
+        }
+    }
+]

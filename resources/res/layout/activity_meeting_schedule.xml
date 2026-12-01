@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/chime_home_bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/meeting_schedule_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/chime_schedule_meeting_complete_layout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="15.0dip" android:layout_marginEnd="15.0dip">
+        <TextView android:layout_gravity="center_horizontal" android:id="@id/meeting_schedule_complete_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/chime_meeting_schedule_event_complete_title" style="@style/ChimeSetupTitleTextStyle" />
+        <com.google.android.material.button.MaterialButton android:id="@id/confirm_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" android:text="@string/ok" android:insetTop="0.0dip" android:insetBottom="0.0dip" app:backgroundTint="@color/chime_join_btn_color" app:theme="@style/ChimeJoinMeetingButtonStyle" style="@style/ChimeJoinMeetingButtonStyle" />
+        <com.google.android.material.button.MaterialButton android:id="@id/review_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="@string/chime_meeting_schedule_event_review_button_text" android:insetTop="0.0dip" android:insetBottom="0.0dip" app:theme="@style/Theme.MaterialComponents.Light" style="@style/ChimeScheduleMeetingButtonStyle" />
+    </LinearLayout>
+</FrameLayout>

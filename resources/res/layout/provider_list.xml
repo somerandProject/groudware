@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/toolbar" />
+    <LinearLayout android:orientation="vertical" android:id="@id/content" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/newSipAccount" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?android:listPreferredItemHeight">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sip" android:contentDescription="@string/new_sip_account" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" android:letterSpacing="0.2" style="@style/SIPAccIconTxtStyle" />
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@android:color/black" android:ellipsize="marquee" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/new_sip_account" android:singleLine="true" android:fontFamily="@string/font_regular" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" />
+        </LinearLayout>
+        <View android:background="?android:listDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/newGSMAccount" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="?android:listPreferredItemHeight">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/gsm" android:contentDescription="@string/gsm" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" style="@style/GSMAccIconTxtStyle" />
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@android:color/black" android:ellipsize="marquee" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/new_gsm_account" android:singleLine="true" android:fontFamily="@string/font_regular" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" />
+        </LinearLayout>
+        <View android:background="?android:listDivider" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <RelativeLayout android:id="@id/providerListLayout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/providerListSwipeRefresh" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/providerList" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+            </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:textColor="@android:color/black" android:ellipsize="end" android:id="@id/providerListEmptyText" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:text="@string/no_providers" android:singleLine="true" android:layout_centerHorizontal="true" android:fontFamily="@string/font_regular" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

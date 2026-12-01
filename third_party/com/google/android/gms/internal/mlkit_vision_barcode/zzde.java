@@ -1,0 +1,48 @@
+package com.google.android.gms.internal.mlkit_vision_barcode;
+
+final class zzde implements zzdj {
+    private final int zza;
+    private final zzdi zzb;
+
+    zzde(int i, zzdi zzdiVar) {
+        this.zza = i;
+        this.zzb = zzdiVar;
+    }
+
+    @Override
+    public final Class annotationType() {
+        return zzdj.class;
+    }
+
+    @Override
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof zzdj)) {
+            return false;
+        }
+        zzdj zzdjVar = (zzdj) obj;
+        return this.zza == zzdjVar.zza() && this.zzb.equals(zzdjVar.zzb());
+    }
+
+    @Override
+    public final int hashCode() {
+        return (this.zza ^ 14552422) + (this.zzb.hashCode() ^ 2041407134);
+    }
+
+    @Override
+    public final String toString() {
+        return "@com.google.firebase.encoders.proto.Protobuf(tag=" + this.zza + "intEncoding=" + this.zzb + ')';
+    }
+
+    @Override
+    public final int zza() {
+        return this.zza;
+    }
+
+    @Override
+    public final zzdi zzb() {
+        return this.zzb;
+    }
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/camera_container" android:background="@android:color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/preview_container" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentTop="true" android:layout_alignParentStart="true">
+        <androidx.camera.view.PreviewView android:id="@id/camera_preview" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+        <ImageSwitcher android:id="@id/btn_flash" android:visibility="visible" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_margin="8.0dip" android:layout_alignParentEnd="true" app:srcCompat="@drawable/ic_flash_off" />
+        <ImageView android:id="@id/btn_close" android:visibility="visible" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_margin="8.0dip" android:layout_alignParentTop="true" android:contentDescription="@string/dismiss" android:layout_alignParentStart="true" app:srcCompat="@drawable/ic_close_white" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/recording_container" android:background="@drawable/recording_bg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="36.0dip" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:layout_centerHorizontal="true" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip">
+        <ImageView android:id="@id/recording_icon" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_centerVertical="true" android:contentDescription="@string/record" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip" app:srcCompat="@drawable/ic_cam_click" />
+        <Chronometer android:textSize="13.0sp" android:textColor="@color/white_color" android:id="@id/recording_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:fontFamily="@string/font_regular" android:layout_marginEnd="10.0dip" android:layout_toEndOf="@id/recording_icon" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/camera_ui_container" android:background="#331d2124" android:paddingTop="7.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <RelativeLayout android:padding="6.0dip" android:clipChildren="false" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true">
+            <ImageView android:layout_gravity="center" android:id="@id/btn_capture" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" android:contentDescription="@string/lbl_capture" app:srcCompat="@drawable/ic_cam_click" />
+            <ImageView android:id="@id/camera_switch" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_centerVertical="true" android:contentDescription="@string/switch_camera" android:layout_marginEnd="50.0dip" android:layout_alignParentEnd="true" app:srcCompat="@drawable/ic_camera_rear_48dp" />
+        </RelativeLayout>
+        <TextView android:textColor="@color/white_color" android:layout_gravity="bottom|center" android:id="@id/hint" android:paddingBottom="6.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_hold_for_video" android:fontFamily="@string/font_regular" />
+    </LinearLayout>
+</RelativeLayout>

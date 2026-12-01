@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_messages_selection_menu_copy" android:id="@id/messages_selection_action_copy" android:title="@string/copy" android:contentDescription="@string/copy" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_messages_selection_menu_forward" android:id="@id/messages_selection_action_forward" android:title="@string/lbl_event_forward" android:contentDescription="@string/lbl_event_forward" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_messages_selection_menu_delete" android:id="@id/messages_selection_action_delete" android:title="@string/delete" android:contentDescription="@string/delete" app:showAsAction="always" />
+    <item android:id="@id/messages_selection_action_info" android:title="@string/message_info" android:contentDescription="@string/message_info" app:showAsAction="never" />
+    <item android:id="@id/messages_selection_action_resend" android:title="@string/resend" android:contentDescription="@string/resend" app:showAsAction="never" />
+    <item android:id="@id/messages_selection_action_send_off_net_message" android:title="@string/send_offnet_message" android:contentDescription="@string/send_offnet_message" app:showAsAction="never" />
+    <item android:id="@id/messages_selection_action_prevent_auto_delete" android:title="@string/prevent_auto_delete" android:contentDescription="@string/prevent_auto_delete" app:showAsAction="never" />
+    <item android:id="@id/messages_selection_action_enable_auto_delete" android:title="@string/enable_auto_delete" android:contentDescription="@string/enable_auto_delete" app:showAsAction="never" />
+    <item android:id="@id/messages_selection_action_share" android:title="@string/share" android:contentDescription="@string/share" app:showAsAction="never" />
+    <item android:id="@id/messages_selection_action_download" android:title="@string/lbl_download" android:contentDescription="@string/lbl_download" app:showAsAction="never" />
+    <item android:id="@id/messages_selection_action_delete_attachment" android:title="@string/lbl_event_attachment_delete" android:contentDescription="@string/share" app:showAsAction="never" />
+</menu>

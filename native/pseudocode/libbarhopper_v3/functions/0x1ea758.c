@@ -1,0 +1,425 @@
+// rea decompile_all
+// name: FUN_001ea758
+// address: 0x1ea758
+// body: available
+// range: 0x1ea758-0x1ea8a7 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: ca6f78cc75e28f49a934682883bdab024ac8447c90dfce5ebea0f7e08530eb46
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void FUN_001ea758(undefined1 *param_1,undefined8 param_2,undefined1 *param_3,int param_4)
+
+{
+  uint uVar1;
+  uint uVar2;
+  undefined1 *puVar3;
+  undefined1 *puVar4;
+  int iVar5;
+  ulong uVar6;
+  long lVar7;
+  ulong uVar8;
+  ulong uVar9;
+  undefined1 uVar10;
+  undefined1 uVar11;
+  undefined1 uVar12;
+  undefined1 uVar13;
+  undefined1 uVar14;
+  undefined1 uVar15;
+  undefined1 uVar16;
+  undefined1 uVar17;
+  undefined1 uVar18;
+  undefined1 uVar19;
+  undefined1 uVar20;
+  undefined1 uVar21;
+  undefined1 uVar22;
+  undefined1 uVar23;
+  undefined1 uVar24;
+  undefined1 uVar25;
+  undefined1 uVar26;
+  undefined1 uVar27;
+  undefined1 uVar28;
+  undefined1 uVar29;
+  undefined1 uVar30;
+  undefined1 uVar31;
+  undefined1 uVar32;
+  undefined1 uVar33;
+  undefined1 uVar34;
+  undefined1 uVar35;
+  undefined1 uVar36;
+  undefined1 uVar37;
+  undefined1 uVar38;
+  undefined1 uVar39;
+  undefined1 uVar40;
+  undefined1 uVar41;
+  undefined1 uVar42;
+  undefined1 uVar43;
+  undefined1 uVar44;
+  undefined1 uVar45;
+  undefined1 uVar46;
+  undefined1 uVar47;
+  undefined1 uVar48;
+  undefined1 uVar49;
+  undefined1 uVar50;
+  undefined1 uVar51;
+  undefined1 uVar52;
+  undefined1 uVar53;
+  undefined1 uVar54;
+  undefined1 uVar55;
+  undefined1 uVar56;
+  undefined1 uVar57;
+  undefined1 uVar58;
+  undefined1 uVar59;
+  undefined1 uVar60;
+  undefined1 uVar61;
+  undefined1 uVar62;
+  undefined1 uVar63;
+  undefined1 uVar64;
+  undefined1 uVar65;
+  undefined1 uVar66;
+  undefined1 uVar67;
+  undefined1 uVar68;
+  undefined1 uVar69;
+  undefined1 uVar70;
+  undefined1 uVar71;
+  undefined1 uVar72;
+  undefined1 uVar73;
+  undefined1 uVar74;
+  undefined1 uVar75;
+  undefined1 uVar76;
+  undefined1 uVar77;
+  undefined1 uVar78;
+  undefined1 uVar79;
+  undefined1 uVar80;
+  undefined1 uVar81;
+  undefined1 uVar82;
+  undefined1 uVar83;
+  undefined1 uVar84;
+  undefined1 uVar85;
+  undefined1 uVar86;
+  undefined1 uVar87;
+  undefined1 uVar88;
+  undefined1 uVar89;
+  undefined1 uVar90;
+  undefined1 uVar91;
+  undefined1 uVar92;
+  undefined1 uVar93;
+  undefined1 uVar94;
+  undefined1 uVar95;
+  undefined1 uVar96;
+  undefined1 uVar97;
+  undefined1 uVar98;
+  undefined1 uVar99;
+  undefined1 uVar100;
+  undefined1 uVar101;
+  undefined1 uVar102;
+  undefined1 uVar103;
+  undefined1 uVar104;
+  
+  uVar2 = param_4 - 1;
+  if (param_4 < 1) {
+    return;
+  }
+  if (uVar2 < 0x15) {
+    iVar5 = 0;
+  }
+  else if ((param_3 < param_1 + ((ulong)uVar2 / 3) * 4 + 4) &&
+          (param_1 < param_3 + ((ulong)uVar2 / 3) * 3 + 3)) {
+    iVar5 = 0;
+  }
+  else {
+    if (uVar2 < 0x5d) {
+      uVar6 = 0;
+    }
+    else {
+      uVar1 = uVar2 / 3 + 1;
+      uVar6 = (ulong)uVar1 & 0x7fffffe0;
+      puVar3 = param_1 + 0x40;
+      uVar8 = uVar6;
+      puVar4 = param_3;
+      do {
+        uVar73 = puVar3[-0x3f];
+        uVar89 = puVar3[-0x3d];
+        uVar58 = puVar3[-0x3c];
+        uVar74 = puVar3[-0x3b];
+        uVar90 = puVar3[-0x39];
+        uVar59 = puVar3[-0x38];
+        uVar75 = puVar3[-0x37];
+        uVar91 = puVar3[-0x35];
+        uVar60 = puVar3[-0x34];
+        uVar76 = puVar3[-0x33];
+        uVar92 = puVar3[-0x31];
+        uVar61 = puVar3[-0x30];
+        uVar77 = puVar3[-0x2f];
+        uVar93 = puVar3[-0x2d];
+        uVar62 = puVar3[-0x2c];
+        uVar78 = puVar3[-0x2b];
+        uVar94 = puVar3[-0x29];
+        uVar63 = puVar3[-0x28];
+        uVar79 = puVar3[-0x27];
+        uVar95 = puVar3[-0x25];
+        uVar64 = puVar3[-0x24];
+        uVar80 = puVar3[-0x23];
+        uVar96 = puVar3[-0x21];
+        uVar65 = puVar3[-0x20];
+        uVar81 = puVar3[-0x1f];
+        uVar97 = puVar3[-0x1d];
+        uVar66 = puVar3[-0x1c];
+        uVar82 = puVar3[-0x1b];
+        uVar98 = puVar3[-0x19];
+        uVar67 = puVar3[-0x18];
+        uVar83 = puVar3[-0x17];
+        uVar99 = puVar3[-0x15];
+        uVar68 = puVar3[-0x14];
+        uVar84 = puVar3[-0x13];
+        uVar100 = puVar3[-0x11];
+        uVar69 = puVar3[-0x10];
+        uVar85 = puVar3[-0xf];
+        uVar101 = puVar3[-0xd];
+        uVar70 = puVar3[-0xc];
+        uVar86 = puVar3[-0xb];
+        uVar102 = puVar3[-9];
+        uVar71 = puVar3[-8];
+        uVar87 = puVar3[-7];
+        uVar103 = puVar3[-5];
+        uVar72 = puVar3[-4];
+        uVar88 = puVar3[-3];
+        uVar104 = puVar3[-1];
+        uVar10 = *puVar3;
+        uVar35 = puVar3[1];
+        uVar34 = puVar3[3];
+        uVar11 = puVar3[4];
+        uVar37 = puVar3[5];
+        uVar36 = puVar3[7];
+        uVar12 = puVar3[8];
+        uVar39 = puVar3[9];
+        uVar38 = puVar3[0xb];
+        uVar13 = puVar3[0xc];
+        uVar41 = puVar3[0xd];
+        uVar40 = puVar3[0xf];
+        uVar14 = puVar3[0x10];
+        uVar43 = puVar3[0x11];
+        uVar42 = puVar3[0x13];
+        uVar15 = puVar3[0x14];
+        uVar45 = puVar3[0x15];
+        uVar44 = puVar3[0x17];
+        uVar16 = puVar3[0x18];
+        uVar47 = puVar3[0x19];
+        uVar46 = puVar3[0x1b];
+        uVar17 = puVar3[0x1c];
+        uVar49 = puVar3[0x1d];
+        uVar48 = puVar3[0x1f];
+        uVar18 = puVar3[0x20];
+        uVar26 = puVar3[0x21];
+        uVar50 = puVar3[0x23];
+        uVar19 = puVar3[0x24];
+        uVar27 = puVar3[0x25];
+        uVar51 = puVar3[0x27];
+        uVar20 = puVar3[0x28];
+        uVar28 = puVar3[0x29];
+        uVar52 = puVar3[0x2b];
+        uVar21 = puVar3[0x2c];
+        uVar29 = puVar3[0x2d];
+        uVar53 = puVar3[0x2f];
+        uVar22 = puVar3[0x30];
+        uVar30 = puVar3[0x31];
+        uVar54 = puVar3[0x33];
+        uVar23 = puVar3[0x34];
+        uVar31 = puVar3[0x35];
+        uVar55 = puVar3[0x37];
+        uVar24 = puVar3[0x38];
+        uVar32 = puVar3[0x39];
+        uVar56 = puVar3[0x3b];
+        uVar25 = puVar3[0x3c];
+        uVar33 = puVar3[0x3d];
+        uVar57 = puVar3[0x3f];
+        uVar8 = uVar8 - 0x20;
+        *puVar4 = puVar3[-0x40];
+        puVar4[1] = uVar73;
+        puVar4[2] = uVar89;
+        puVar4[3] = uVar58;
+        puVar4[4] = uVar74;
+        puVar4[5] = uVar90;
+        puVar4[6] = uVar59;
+        puVar4[7] = uVar75;
+        puVar4[8] = uVar91;
+        puVar4[9] = uVar60;
+        puVar4[10] = uVar76;
+        puVar4[0xb] = uVar92;
+        puVar4[0xc] = uVar61;
+        puVar4[0xd] = uVar77;
+        puVar4[0xe] = uVar93;
+        puVar4[0xf] = uVar62;
+        puVar4[0x10] = uVar78;
+        puVar4[0x11] = uVar94;
+        puVar4[0x12] = uVar63;
+        puVar4[0x13] = uVar79;
+        puVar4[0x14] = uVar95;
+        puVar4[0x15] = uVar64;
+        puVar4[0x16] = uVar80;
+        puVar4[0x17] = uVar96;
+        puVar4[0x18] = uVar65;
+        puVar4[0x19] = uVar81;
+        puVar4[0x1a] = uVar97;
+        puVar4[0x1b] = uVar66;
+        puVar4[0x1c] = uVar82;
+        puVar4[0x1d] = uVar98;
+        puVar4[0x1e] = uVar67;
+        puVar4[0x1f] = uVar83;
+        puVar4[0x20] = uVar99;
+        puVar4[0x21] = uVar68;
+        puVar4[0x22] = uVar84;
+        puVar4[0x23] = uVar100;
+        puVar4[0x24] = uVar69;
+        puVar4[0x25] = uVar85;
+        puVar4[0x26] = uVar101;
+        puVar4[0x27] = uVar70;
+        puVar4[0x28] = uVar86;
+        puVar4[0x29] = uVar102;
+        puVar4[0x2a] = uVar71;
+        puVar4[0x2b] = uVar87;
+        puVar4[0x2c] = uVar103;
+        puVar4[0x2d] = uVar72;
+        puVar4[0x2e] = uVar88;
+        puVar4[0x2f] = uVar104;
+        puVar4[0x30] = uVar10;
+        puVar4[0x31] = uVar35;
+        puVar4[0x32] = uVar34;
+        puVar4[0x33] = uVar11;
+        puVar4[0x34] = uVar37;
+        puVar4[0x35] = uVar36;
+        puVar4[0x36] = uVar12;
+        puVar4[0x37] = uVar39;
+        puVar4[0x38] = uVar38;
+        puVar4[0x39] = uVar13;
+        puVar4[0x3a] = uVar41;
+        puVar4[0x3b] = uVar40;
+        puVar4[0x3c] = uVar14;
+        puVar4[0x3d] = uVar43;
+        puVar4[0x3e] = uVar42;
+        puVar4[0x3f] = uVar15;
+        puVar4[0x40] = uVar45;
+        puVar4[0x41] = uVar44;
+        puVar4[0x42] = uVar16;
+        puVar4[0x43] = uVar47;
+        puVar4[0x44] = uVar46;
+        puVar4[0x45] = uVar17;
+        puVar4[0x46] = uVar49;
+        puVar4[0x47] = uVar48;
+        puVar4[0x48] = uVar18;
+        puVar4[0x49] = uVar26;
+        puVar4[0x4a] = uVar50;
+        puVar4[0x4b] = uVar19;
+        puVar4[0x4c] = uVar27;
+        puVar4[0x4d] = uVar51;
+        puVar4[0x4e] = uVar20;
+        puVar4[0x4f] = uVar28;
+        puVar4[0x50] = uVar52;
+        puVar4[0x51] = uVar21;
+        puVar4[0x52] = uVar29;
+        puVar4[0x53] = uVar53;
+        puVar4[0x54] = uVar22;
+        puVar4[0x55] = uVar30;
+        puVar4[0x56] = uVar54;
+        puVar4[0x57] = uVar23;
+        puVar4[0x58] = uVar31;
+        puVar4[0x59] = uVar55;
+        puVar4[0x5a] = uVar24;
+        puVar4[0x5b] = uVar32;
+        puVar4[0x5c] = uVar56;
+        puVar4[0x5d] = uVar25;
+        puVar4[0x5e] = uVar33;
+        puVar4[0x5f] = uVar57;
+        puVar3 = puVar3 + 0x80;
+        puVar4 = puVar4 + 0x60;
+      } while (uVar8 != 0);
+      if (uVar6 == uVar1) {
+        return;
+      }
+      if ((uVar1 & 0x18) == 0) {
+        param_1 = param_1 + uVar6 * 4;
+        param_3 = param_3 + uVar6 * 3;
+        iVar5 = (int)uVar6 * 3;
+        goto LAB_001ea878;
+      }
+    }
+    uVar8 = (ulong)(uVar2 / 3 + 1);
+    uVar9 = uVar8 & 0x7ffffff8;
+    puVar3 = param_1 + uVar6 * 4;
+    puVar4 = param_3 + uVar6 * 3;
+    iVar5 = (int)uVar9 * 3;
+    param_1 = param_1 + uVar9 * 4;
+    param_3 = param_3 + uVar9 * 3;
+    lVar7 = uVar6 - uVar9;
+    do {
+      uVar10 = *puVar3;
+      uVar18 = puVar3[1];
+      uVar35 = puVar3[3];
+      uVar11 = puVar3[4];
+      uVar19 = puVar3[5];
+      uVar37 = puVar3[7];
+      uVar12 = puVar3[8];
+      uVar20 = puVar3[9];
+      uVar39 = puVar3[0xb];
+      uVar13 = puVar3[0xc];
+      uVar21 = puVar3[0xd];
+      uVar41 = puVar3[0xf];
+      uVar14 = puVar3[0x10];
+      uVar22 = puVar3[0x11];
+      uVar43 = puVar3[0x13];
+      uVar15 = puVar3[0x14];
+      uVar23 = puVar3[0x15];
+      uVar45 = puVar3[0x17];
+      uVar16 = puVar3[0x18];
+      uVar24 = puVar3[0x19];
+      uVar47 = puVar3[0x1b];
+      uVar17 = puVar3[0x1c];
+      uVar25 = puVar3[0x1d];
+      uVar49 = puVar3[0x1f];
+      puVar3 = puVar3 + 0x20;
+      lVar7 = lVar7 + 8;
+      *puVar4 = uVar10;
+      puVar4[1] = uVar18;
+      puVar4[2] = uVar35;
+      puVar4[3] = uVar11;
+      puVar4[4] = uVar19;
+      puVar4[5] = uVar37;
+      puVar4[6] = uVar12;
+      puVar4[7] = uVar20;
+      puVar4[8] = uVar39;
+      puVar4[9] = uVar13;
+      puVar4[10] = uVar21;
+      puVar4[0xb] = uVar41;
+      puVar4[0xc] = uVar14;
+      puVar4[0xd] = uVar22;
+      puVar4[0xe] = uVar43;
+      puVar4[0xf] = uVar15;
+      puVar4[0x10] = uVar23;
+      puVar4[0x11] = uVar45;
+      puVar4[0x12] = uVar16;
+      puVar4[0x13] = uVar24;
+      puVar4[0x14] = uVar47;
+      puVar4[0x15] = uVar17;
+      puVar4[0x16] = uVar25;
+      puVar4[0x17] = uVar49;
+      puVar4 = puVar4 + 0x18;
+    } while (lVar7 != 0);
+    if (uVar9 == uVar8) {
+      return;
+    }
+  }
+LAB_001ea878:
+  do {
+    iVar5 = iVar5 + 3;
+    *param_3 = *param_1;
+    param_3[1] = param_1[1];
+    puVar3 = param_1 + 3;
+    param_1 = param_1 + 4;
+    param_3[2] = *puVar3;
+    param_3 = param_3 + 3;
+  } while (iVar5 < param_4);
+  return;
+}
+

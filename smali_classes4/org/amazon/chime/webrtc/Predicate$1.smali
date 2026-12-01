@@ -1,0 +1,118 @@
+.class Lorg/amazon/chime/webrtc/Predicate$1;
+.super Ljava/lang/Object;
+.source "Predicate.java"
+
+# interfaces
+.implements Lorg/amazon/chime/webrtc/Predicate;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lorg/amazon/chime/webrtc/Predicate$-CC;->$default$or(Lorg/amazon/chime/webrtc/Predicate;Lorg/amazon/chime/webrtc/Predicate;)Lorg/amazon/chime/webrtc/Predicate;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lorg/amazon/chime/webrtc/Predicate<",
+        "TT;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lorg/amazon/chime/webrtc/Predicate;
+
+.field final synthetic val$other:Lorg/amazon/chime/webrtc/Predicate;
+
+
+# direct methods
+.method constructor <init>(Lorg/amazon/chime/webrtc/Predicate;Lorg/amazon/chime/webrtc/Predicate;)V
+    .locals 0
+
+    .line 35
+    iput-object p1, p0, Lorg/amazon/chime/webrtc/Predicate$1;->this$0:Lorg/amazon/chime/webrtc/Predicate;
+
+    iput-object p2, p0, Lorg/amazon/chime/webrtc/Predicate$1;->val$other:Lorg/amazon/chime/webrtc/Predicate;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public synthetic and(Lorg/amazon/chime/webrtc/Predicate;)Lorg/amazon/chime/webrtc/Predicate;
+    .locals 0
+
+    invoke-static {p0, p1}, Lorg/amazon/chime/webrtc/Predicate$-CC;->$default$and(Lorg/amazon/chime/webrtc/Predicate;Lorg/amazon/chime/webrtc/Predicate;)Lorg/amazon/chime/webrtc/Predicate;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public synthetic negate()Lorg/amazon/chime/webrtc/Predicate;
+    .locals 1
+
+    invoke-static {p0}, Lorg/amazon/chime/webrtc/Predicate$-CC;->$default$negate(Lorg/amazon/chime/webrtc/Predicate;)Lorg/amazon/chime/webrtc/Predicate;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public synthetic or(Lorg/amazon/chime/webrtc/Predicate;)Lorg/amazon/chime/webrtc/Predicate;
+    .locals 0
+
+    invoke-static {p0, p1}, Lorg/amazon/chime/webrtc/Predicate$-CC;->$default$or(Lorg/amazon/chime/webrtc/Predicate;Lorg/amazon/chime/webrtc/Predicate;)Lorg/amazon/chime/webrtc/Predicate;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public test(Ljava/lang/Object;)Z
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)Z"
+        }
+    .end annotation
+
+    .line 38
+    iget-object v0, p0, Lorg/amazon/chime/webrtc/Predicate$1;->this$0:Lorg/amazon/chime/webrtc/Predicate;
+
+    invoke-interface {v0, p1}, Lorg/amazon/chime/webrtc/Predicate;->test(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    iget-object v0, p0, Lorg/amazon/chime/webrtc/Predicate$1;->val$other:Lorg/amazon/chime/webrtc/Predicate;
+
+    invoke-interface {v0, p1}, Lorg/amazon/chime/webrtc/Predicate;->test(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p1, 0x0
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    const/4 p1, 0x1
+
+    :goto_1
+    return p1
+.end method

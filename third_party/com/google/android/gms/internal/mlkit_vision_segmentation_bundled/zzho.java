@@ -1,0 +1,123 @@
+package com.google.android.gms.internal.mlkit_vision_segmentation_bundled;
+
+import com.google.firebase.encoders.config.Configurator;
+import com.google.firebase.encoders.config.EncoderConfig;
+
+public final class zzho implements Configurator {
+    public static final Configurator zza = new zzho();
+
+    private zzho() {
+    }
+
+    @Override
+    public final void configure(EncoderConfig encoderConfig) {
+        encoderConfig.registerEncoder(zzjh.class, zzfr.zza);
+        encoderConfig.registerEncoder(zzkx.class, zzhg.zza);
+        encoderConfig.registerEncoder(zzji.class, zzfs.zza);
+        encoderConfig.registerEncoder(zzjl.class, zzfu.zza);
+        encoderConfig.registerEncoder(zzjj.class, zzft.zza);
+        encoderConfig.registerEncoder(zzjk.class, zzfv.zza);
+        encoderConfig.registerEncoder(zzii.class, zzfa.zza);
+        encoderConfig.registerEncoder(zzih.class, zzez.zza);
+        encoderConfig.registerEncoder(zziw.class, zzfk.zza);
+        encoderConfig.registerEncoder(zzkt.class, zzha.zza);
+        encoderConfig.registerEncoder(zzig.class, zzey.zza);
+        encoderConfig.registerEncoder(zzif.class, zzex.zza);
+        encoderConfig.registerEncoder(zzjr.class, zzgd.zza);
+        encoderConfig.registerEncoder(zzlp.class, zzfg.zza);
+        encoderConfig.registerEncoder(zzis.class, zzfi.zza);
+        encoderConfig.registerEncoder(zzio.class, zzff.zza);
+        encoderConfig.registerEncoder(zzjs.class, zzge.zza);
+        encoderConfig.registerEncoder(zzkq.class, zzgx.zza);
+        encoderConfig.registerEncoder(zzkr.class, zzgy.zza);
+        encoderConfig.registerEncoder(zzjp.class, zzgb.zza);
+        encoderConfig.registerEncoder(zzlo.class, zzeh.zza);
+        encoderConfig.registerEncoder(zzjq.class, zzgc.zza);
+        encoderConfig.registerEncoder(zzjt.class, zzgf.zza);
+        encoderConfig.registerEncoder(zzjw.class, zzgi.zza);
+        encoderConfig.registerEncoder(zzjv.class, zzgh.zza);
+        encoderConfig.registerEncoder(zzju.class, zzgg.zza);
+        encoderConfig.registerEncoder(zzkb.class, zzgn.zza);
+        encoderConfig.registerEncoder(zzkc.class, zzgo.zza);
+        encoderConfig.registerEncoder(zzke.class, zzgq.zza);
+        encoderConfig.registerEncoder(zzkd.class, zzgp.zza);
+        encoderConfig.registerEncoder(zzjo.class, zzga.zza);
+        encoderConfig.registerEncoder(zzkf.class, zzgr.zza);
+        encoderConfig.registerEncoder(zzkg.class, zzgs.zza);
+        encoderConfig.registerEncoder(zzkj.class, zzgt.zza);
+        encoderConfig.registerEncoder(zzkn.class, zzgu.zza);
+        encoderConfig.registerEncoder(zzkp.class, zzgv.zza);
+        encoderConfig.registerEncoder(zzko.class, zzgw.zza);
+        encoderConfig.registerEncoder(zzka.class, zzgj.zza);
+        encoderConfig.registerEncoder(zzja.class, zzfp.zza);
+        encoderConfig.registerEncoder(zzjy.class, zzgl.zza);
+        encoderConfig.registerEncoder(zzjx.class, zzgk.zza);
+        encoderConfig.registerEncoder(zzjz.class, zzgm.zza);
+        encoderConfig.registerEncoder(zzks.class, zzgz.zza);
+        encoderConfig.registerEncoder(zzlb.class, zzhk.zza);
+        encoderConfig.registerEncoder(zzhu.class, zzem.zza);
+        encoderConfig.registerEncoder(zzhs.class, zzek.zza);
+        encoderConfig.registerEncoder(zzhr.class, zzej.zza);
+        encoderConfig.registerEncoder(zzht.class, zzel.zza);
+        encoderConfig.registerEncoder(zzhw.class, zzeo.zza);
+        encoderConfig.registerEncoder(zzhv.class, zzen.zza);
+        encoderConfig.registerEncoder(zzhx.class, zzep.zza);
+        encoderConfig.registerEncoder(zzhy.class, zzeq.zza);
+        encoderConfig.registerEncoder(zzhz.class, zzer.zza);
+        encoderConfig.registerEncoder(zzia.class, zzes.zza);
+        encoderConfig.registerEncoder(zzib.class, zzet.zza);
+        encoderConfig.registerEncoder(zzdh.class, zzed.zza);
+        encoderConfig.registerEncoder(zzdj.class, zzef.zza);
+        encoderConfig.registerEncoder(zzdi.class, zzee.zza);
+        encoderConfig.registerEncoder(zziy.class, zzfn.zza);
+        encoderConfig.registerEncoder(zzij.class, zzfb.zza);
+        encoderConfig.registerEncoder(zzcm.class, zzdl.zza);
+        encoderConfig.registerEncoder(zzcl.class, zzdm.zza);
+        encoderConfig.registerEncoder(zzim.class, zzfd.zza);
+        encoderConfig.registerEncoder(zzco.class, zzdn.zza);
+        encoderConfig.registerEncoder(zzcn.class, zzdo.zza);
+        encoderConfig.registerEncoder(zzcs.class, zzdr.zza);
+        encoderConfig.registerEncoder(zzcr.class, zzds.zza);
+        encoderConfig.registerEncoder(zzcq.class, zzdp.zza);
+        encoderConfig.registerEncoder(zzcp.class, zzdq.zza);
+        encoderConfig.registerEncoder(zzcu.class, zzdt.zza);
+        encoderConfig.registerEncoder(zzct.class, zzdu.zza);
+        encoderConfig.registerEncoder(zzcw.class, zzdv.zza);
+        encoderConfig.registerEncoder(zzcv.class, zzdw.zza);
+        encoderConfig.registerEncoder(zzdg.class, zzeb.zza);
+        encoderConfig.registerEncoder(zzdf.class, zzec.zza);
+        encoderConfig.registerEncoder(zzcy.class, zzdx.zza);
+        encoderConfig.registerEncoder(zzcx.class, zzdy.zza);
+        encoderConfig.registerEncoder(zzde.class, zzdz.zza);
+        encoderConfig.registerEncoder(zzdc.class, zzea.zza);
+        encoderConfig.registerEncoder(zzlj.class, zzhd.zza);
+        encoderConfig.registerEncoder(zzlc.class, zzfc.zza);
+        encoderConfig.registerEncoder(zzlg.class, zzfz.zza);
+        encoderConfig.registerEncoder(zzlf.class, zzfy.zza);
+        encoderConfig.registerEncoder(zzld.class, zzfh.zza);
+        encoderConfig.registerEncoder(zzli.class, zzhc.zza);
+        encoderConfig.registerEncoder(zzlh.class, zzhb.zza);
+        encoderConfig.registerEncoder(zzlk.class, zzhe.zza);
+        encoderConfig.registerEncoder(zzle.class, zzfl.zza);
+        encoderConfig.registerEncoder(zzln.class, zzhm.zza);
+        encoderConfig.registerEncoder(zzlm.class, zzhn.zza);
+        encoderConfig.registerEncoder(zzll.class, zzhl.zza);
+        encoderConfig.registerEncoder(zzku.class, zzhf.zza);
+        encoderConfig.registerEncoder(zzix.class, zzfm.zza);
+        encoderConfig.registerEncoder(zzjb.class, zzfq.zza);
+        encoderConfig.registerEncoder(zzhq.class, zzei.zza);
+        encoderConfig.registerEncoder(zzit.class, zzfj.zza);
+        encoderConfig.registerEncoder(zziz.class, zzfo.zza);
+        encoderConfig.registerEncoder(zzin.class, zzfe.zza);
+        encoderConfig.registerEncoder(zzjn.class, zzfx.zza);
+        encoderConfig.registerEncoder(zzjm.class, zzfw.zza);
+        encoderConfig.registerEncoder(zzck.class, zzdk.zza);
+        encoderConfig.registerEncoder(zzky.class, zzhh.zza);
+        encoderConfig.registerEncoder(zzla.class, zzhj.zza);
+        encoderConfig.registerEncoder(zzkz.class, zzhi.zza);
+        encoderConfig.registerEncoder(zzhp.class, zzeg.zza);
+        encoderConfig.registerEncoder(zzie.class, zzew.zza);
+        encoderConfig.registerEncoder(zzid.class, zzev.zza);
+        encoderConfig.registerEncoder(zzic.class, zzeu.zza);
+    }
+}

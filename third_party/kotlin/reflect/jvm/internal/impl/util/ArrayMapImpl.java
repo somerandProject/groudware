@@ -1,0 +1,103 @@
+package kotlin.reflect.jvm.internal.impl.util;
+
+import java.util.Arrays;
+import java.util.Iterator;
+import kotlin.collections.AbstractIterator;
+import kotlin.collections.ArraysKt;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+
+public final class ArrayMapImpl<T> extends ArrayMap<T> {
+    public static final Companion Companion = new Companion(null);
+    private Object[] data;
+    private int size;
+
+    public static final class Companion {
+        public Companion(DefaultConstructorMarker defaultConstructorMarker) {
+            this();
+        }
+
+        private Companion() {
+        }
+    }
+
+    private ArrayMapImpl(Object[] objArr, int i) {
+        super(null);
+        this.data = objArr;
+        this.size = i;
+    }
+
+    public ArrayMapImpl() {
+        this(new Object[20], 0);
+    }
+
+    @Override
+    public int getSize() {
+        return this.size;
+    }
+
+    private final void ensureCapacity(int i) {
+        Object[] objArr = this.data;
+        if (objArr.length <= i) {
+            Object[] copyOf = Arrays.copyOf(objArr, objArr.length * 2);
+            Intrinsics.checkNotNullExpressionValue(copyOf, "copyOf(this, newSize)");
+            this.data = copyOf;
+        }
+    }
+
+    @Override
+    public void set(int i, T value) {
+        Intrinsics.checkNotNullParameter(value, "value");
+        ensureCapacity(i);
+        if (this.data[i] == null) {
+            this.size = getSize() + 1;
+        }
+        this.data[i] = value;
+    }
+
+    @Override
+    public T get(int i) {
+        return (T) ArraysKt.getOrNull(this.data, i);
+    }
+
+    @Override
+    public Iterator<T> iterator() {
+        return new AbstractIterator<T>(this) {
+            private int index = -1;
+            final ArrayMapImpl<T> this$0;
+
+            {
+                this.this$0 = this;
+            }
+
+            /* JADX WARN: Multi-variable type inference failed */
+            @Override
+            protected void computeNext() {
+                Object[] objArr;
+                Object[] objArr2;
+                Object[] objArr3;
+                Object[] objArr4;
+                do {
+                    int i = this.index + 1;
+                    this.index = i;
+                    objArr = ((ArrayMapImpl) this.this$0).data;
+                    if (i >= objArr.length) {
+                        break;
+                    } else {
+                        objArr4 = ((ArrayMapImpl) this.this$0).data;
+                    }
+                } while (objArr4[this.index] == null);
+                int i2 = this.index;
+                objArr2 = ((ArrayMapImpl) this.this$0).data;
+                if (i2 < objArr2.length) {
+                    objArr3 = ((ArrayMapImpl) this.this$0).data;
+                    Object obj = objArr3[this.index];
+                    Intrinsics.checkNotNull(obj, "null cannot be cast to non-null type T of org.jetbrains.kotlin.util.ArrayMapImpl");
+                    setNext(obj);
+                    return;
+                }
+                done();
+            }
+        };
+    }
+}

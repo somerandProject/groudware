@@ -1,0 +1,150 @@
+[
+    {
+        "@" : "label",
+        "title" : "@advanced_sound_warning"
+    },
+    {
+        "@" : "select",
+        "title" : "@sampling_rate",
+        "description" : "@sampling_rate_descr",
+        "key" : "samplingRateOverride",
+        "options" : [
+            {
+                "title" : "@default_lbl",
+                "value" : 0
+            },
+            {
+                "title" : "8000 Hz",
+                "value" : 8000
+            },
+            {
+                "title" : "16000 Hz",
+                "value" : 16000
+            },
+            {
+                "title" : "32000 Hz",
+                "value" : 32000
+            },
+            {
+                "title" : "48000 Hz",
+                "value" : 48000
+            }
+        ]
+    },
+    {
+        "@" : "select",
+        "title" : "@playback_block",
+        "key" : "playBlockMs",
+        "options" : [
+            {
+                "title" : "4ms",
+                "value" : 4
+            },
+            {
+                "title" : "8ms",
+                "value" : 8
+            },
+            {
+                "title" : "20ms",
+                "value" : 20
+            },
+            {
+                "title" : "30ms",
+                "value" : 30
+            },
+            {
+                "title" : "50ms",
+                "value" : 50
+            }
+        ]
+    },
+    {
+        "@" : "select",
+        "key" : "playBuffering",
+        "title" : "@playback_buffering_enable",
+        "description" : "@playback_buffering_enable_descr",
+        "options" : [
+            {
+                "title" : "@auto",
+                "value" : ""
+            },
+            {
+                "title" : "@always",
+                "value" : "always"
+            },
+            {
+                "title" : "@never",
+                "value" : "never"
+            }
+        ]
+    },
+    {
+        "@" : "select",
+        "key" : "playBufInMs",
+        "title" : "@playback_buffer_size",
+        "options" : [
+            {
+                "title" : "20ms",
+                "value" : 20
+            },
+            {
+                "title" : "40ms",
+                "value" : 40
+            },
+            {
+                "title" : "60ms",
+                "value" : 60
+            },
+            {
+                "title" : "80ms",
+                "value" : 80
+            },
+            {
+                "title" : "100ms",
+                "value" : 100
+            },
+            {
+                "title" : "160ms",
+                "value" : 160
+            },
+            {
+                "title" : "320ms",
+                "value" : 320
+            }
+        ]
+    },
+    {
+        "@" : "select",
+        "key" : "playBufLowWaterPct",
+        "title" : "@playback_buffer_low_water_mark",
+        "options" : [
+            {
+                "title" : "30%",
+                "value" : 30
+            },
+            {
+                "title" : "60%",
+                "value" : 60
+            },
+            {
+                "title" : "80%",
+                "value" : 80
+            },
+            {
+                "title" : "90%",
+                "value" : 90
+            }
+        ]
+    },
+    {
+        "@" : "switch",
+        "title" : "@agc_title",
+        "description" : "@agc_description",
+        "key" : "agc"
+    },
+    {
+        "@" : "button",
+        "title" : "@restore_defaults",
+        "action" : "reset"
+    }
+]

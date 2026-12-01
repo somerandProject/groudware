@@ -1,0 +1,27 @@
+[
+    {
+        "@" : "switch",
+        "title" : "@enabled",
+	    "description" : "@enables_forwarding",
+	    "key" : "forwardingEnabled"
+    },
+    {
+        "@" : "input",
+        "title" : "@forward_to",
+        "description" : "@the_number_to_forward",
+        "key" : "forwardingNumber",
+	    "condition" : {
+            "@" : "match",
+            "key" : "forwardingEnabled",
+            "value" : true
+        },
+        "onConditionChange" : "save",
+        "validator" : "required"
+    },
+    {
+        "@": "switch",
+        "title": "@forward_button",
+        "description": "@enable_to_allow",
+        "key": "adhocForwarding"
+    }
+]

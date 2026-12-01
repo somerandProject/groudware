@@ -1,0 +1,27 @@
+[
+  {
+    "@" : "input",
+    "title" : "@audio_tos_byte",
+    "description" : "@audio_tos_byte_descr",
+    "key" : "rtpTosByte"
+  },
+  {
+    "@" : "input",
+    "title" : "@video_tos_byte",
+    "description" : "@video_tos_byte_descr",
+    "key" : "videoRtpTosByte"
+  },
+  {
+    "@" : "input",
+    "title" : "@rtcp_tos_byte",
+    "description" : "@rtcp_tos_byte_descr",
+    "key" : "rtcpTosByte"
+  },
+  {
+    "@" : "input",
+    "title" : "@sip_tos_byte",
+    "description" : "@sip_tos_byte_descr",
+    "key" : "sipTosByte"
+  }
+
+]

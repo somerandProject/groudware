@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/message_info_layout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/toolbar" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="16.0dip">
+        <RelativeLayout android:id="@id/text_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true">
+            <cz.acrobits.softphone.message.ProgressTextView android:id="@id/message_view" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <ImageView android:id="@id/status_icon" android:layout_width="14.0dip" android:layout_height="14.0dip" android:layout_below="@id/message_view" android:contentDescription="@string/delivery_status" android:layout_marginEnd="10.0dip" android:layout_alignEnd="@id/message_view" app:srcCompat="@drawable/ic_done_black_18px" />
+            <TextView android:id="@id/sent_time_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/message_view" android:layout_marginEnd="6.0dip" android:layout_toStartOf="@id/status_icon" style="@style/RecentsTimeAndTypeStyle" />
+        </RelativeLayout>
+        <androidx.cardview.widget.CardView android:id="@id/msg_info_contanier" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_below="@id/text_container" app:cardElevation="4.0dip">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="10.0dip" android:paddingEnd="10.0dip">
+                <cz.acrobits.softphone.message.MessageInfoItemView android:id="@id/read_view" android:layout_width="fill_parent" android:layout_height="wrap_content" app:showDivider1="true" />
+                <cz.acrobits.softphone.message.MessageInfoItemView android:id="@id/delivered_view" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/status_info_list" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@android:color/transparent" android:cacheColorHint="@android:color/transparent" android:divider="@null" android:layout_below="@id/text_container" />
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="84.19dip" android:width="59.53dip" android:viewportWidth="595.3" android:viewportHeight="841.9"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/signal_strength_indicator_stroke_color" android:pathData="M 106.8 484.2 L 157.8 484.2 L 157.8 508.5 L 170.5 508.5 L 170.5 472.6 L 95.2 472.6 L 95.2 508.5 L 106.8 508.5 Z M 95.2 508.5 L 170.5 508.5 L 170.5 520 L 95.2 520" />
+    <path android:fillColor="@color/signal_strength_indicator_color" android:pathData="M 106.8 484.2 H 157.8 V 508.5 H 106.8 V 484.2 Z" />
+    <path android:fillColor="@color/white_color" android:pathData="M 431.7 508.5 L 482.7 508.5 L 482.7 508.5 Z" />
+    <path android:fillColor="@color/white_color" android:pathData="M 252.9 352.2 C 285.540028715 352.2 312 378.659971285 312 411.3 C 312 443.940028715 285.540028715 470.4 252.9 470.4 C 220.259971285 470.4 193.8 443.940028715 193.8 411.3 C 193.8 378.659971285 220.259971285 352.2 252.9 352.2 Z" />
+    <path android:fillColor="@color/signal_strength_indicator_weak_color" android:pathData="M253,427.2L253,427.2c-5.4,0-10.7-4.3-10.7-10.7v-38.6c0-5.4,4.3-10.7,10.7-10.7l0,0 c5.4,0,10.7,4.3,10.7,10.7v38.6C262.6,421.9,258.4,427.2,253,427.2z" />
+    <path android:fillColor="@color/signal_strength_indicator_weak_color" android:pathData="M253,453L253,453c-5.4,0-10.7-4.3-10.7-10.7l0,0c0-5.4,4.3-10.7,10.7-10.7l0,0c5.4,0,10.7,4.3,10.7,10.7 l0,0C262.6,448.7,258.4,453,253,453z" />
+    <path android:fillColor="@color/signal_strength_indicator_weak_color" android:pathData="M253,344.7c-36.4,0-66.5,30-66.5,66.5s30,66.5,66.5,66.5s66.5-30,66.5-66.5S289.4,344.7,253,344.7z M252.9,463.9c-29,0-53.6-23.6-53.6-53.6s23.6-53.6,53.6-53.6s53.6,23.6,53.6,53.6S281.8,463.9,252.9,463.9z" />
+</vector>

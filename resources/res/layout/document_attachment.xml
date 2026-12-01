@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:gui="http://schemas.android.com/apk/res-auto">
+    <cz.acrobits.softphone.widget.PlaybackControlsView android:id="@id/recording_playback_controls" android:paddingTop="6.0dip" android:paddingBottom="6.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" gui:hideMoreIcon="true" />
+    <FrameLayout android:layout_gravity="center_vertical" android:id="@id/ext_container" android:visibility="gone" android:layout_width="@dimen/attachment_doc_ext_size" android:layout_height="@dimen/attachment_doc_ext_size">
+        <TextView android:textSize="9.0sp" android:textColor="@color/white_color" android:layout_gravity="center" android:id="@id/ext_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLength="4" android:fontFamily="@string/font_regular" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/message_text_size" android:textColor="@color/user_message_color" android:gravity="center_vertical" android:id="@id/doc_name" android:padding="@dimen/conversation_item_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@string/font_regular" />
+</LinearLayout>

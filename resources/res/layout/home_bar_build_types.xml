@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center|top" android:id="@id/build_types_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:elevation="10.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textStyle="bold" android:textColor="@color/topbar_bg_color" android:id="@id/debug_label" android:background="@drawable/build_type_background" android:padding="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" android:text="@string/debug_build" android:layout_marginHorizontal="4.0dip" />
+    <TextView android:textStyle="bold" android:textColor="@color/topbar_bg_color" android:id="@id/editable_label" android:background="@drawable/build_type_background" android:padding="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_marginRight="4.0dip" android:text="@string/editable_build" android:layout_marginHorizontal="4.0dip" />
+</LinearLayout>

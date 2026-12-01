@@ -1,0 +1,44 @@
+{
+    "@fragment" : "cz.acrobits.softphone.keypad.KeypadFragment",
+    "rules" : [
+        {
+            "@id" : "number_bar",
+            "background" : "@keypad_number_bar_background"
+        },
+        {
+            "@id" : "number",
+            "color" : "@keypad_number"
+        },
+        {
+            "@id" : "contact",
+            "color" : "@keypad_contact"
+        },
+        {
+            "@id" : "rate",
+            "color" : "@keypad_contact"
+        },
+        {
+            "@id" : "delete",
+            "image" : "@keypad_delete"
+        },
+        {
+            "@id" : "call",
+            "image" : "@keypad_call",
+            "background" : "@keypad_call_background"
+        },
+        {
+            "@id" : "gsm",
+            "image" : "@keypad_gsm",
+            "background" : "@keypad_gsm_background"
+        },
+        {
+            "@id" : "voicemail",
+            "image" : "@keypad_voicemail",
+            "background" : "@keypad_voicemail_background"
+        },
+        {
+            "@id" : "country_name",
+            "color" : "@keypad_number"
+        }
+    ]
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <cz.acrobits.widget.NoThemeAppCompatTextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@android:color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/txt_dnd" android:background="@color/dnd_background" android:padding="2.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dnd" android:singleLine="true" android:contentDescription="@string/dnd" android:fontFamily="@string/font_regular" />
+    <cz.acrobits.widget.NoThemeAppCompatTextView android:textSize="10.0sp" android:textStyle="bold" android:textColor="@color/auto_text" android:gravity="center" android:layout_gravity="center" android:id="@id/txt_auto" android:background="@color/auto_background" android:padding="2.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/auto" android:singleLine="true" android:contentDescription="@string/dnd" android:textAllCaps="true" android:fontFamily="@string/font_regular" />
+</LinearLayout>

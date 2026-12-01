@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <cz.acrobits.softphone.chime.widget.ChatDateView android:id="@id/chat_date_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="15.0dip" android:layout_marginTop="5.0dip" android:layout_centerHorizontal="true" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/attendee_avatar" android:layout_width="@dimen/message_item_icon_dim" android:layout_height="@dimen/message_item_icon_dim" android:layout_marginTop="5.0dip" android:layout_marginBottom="20.0dip" android:layout_below="@id/chat_date_view" android:layout_marginEnd="20.0dip" />
+    <FrameLayout android:id="@id/right_container_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_below="@id/chat_date_view" android:layout_alignParentEnd="true">
+        <TextView android:id="@id/time_view" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/ChimeMeetingConversationAttendeeNameTextStyle" />
+        <ProgressBar android:id="@id/progressbar" android:layout_width="24.0dip" android:layout_height="24.0dip" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/failed_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/message_status_tb" app:srcCompat="@drawable/ic_error_black_24px" app:tint="#ffff0000" />
+    </FrameLayout>
+    <TextView android:id="@id/name_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_below="@id/chat_date_view" android:layout_toStartOf="@id/right_container_view" android:layout_toEndOf="@id/attendee_avatar" style="@style/ChimeMeetingConversationAttendeeNameTextStyle" />
+    <TextView android:id="@id/message_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_below="@id/name_view" android:layout_toEndOf="@id/attendee_avatar" style="@style/ChimeMeetingConversationMessageTextStyle" />
+</RelativeLayout>

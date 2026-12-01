@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="wrap_content" app:cardElevation="4.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <cz.acrobits.softphone.message.MessageInfoItemView android:id="@id/msg_info_view" android:layout_width="fill_parent" android:layout_height="wrap_content" app:showDivider2="true" app:showIcon="true" />
+</androidx.cardview.widget.CardView>

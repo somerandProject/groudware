@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.SplashScreen" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+    </style>
+    <style name="Base.Theme.SplashScreen.Light" parent="@style/Base.Theme.SplashScreen" />
+    <style name="DisableDarkMode">
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="Theme" parent="@style/Theme.AppCompat.Light.NoActionBar">
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="SettingsColoredViewStyle">@style/SettingsColoredView</item>
+        <item name="SettingsResetButtonStyle">@style/SettingsResetButton</item>
+        <item name="actionModeCloseButtonStyle">@style/ActionModeCloseButton</item>
+        <item name="actionModeStyle">@style/ActionModeStyle</item>
+        <item name="colorControlNormal">@android:color/white</item>
+        <item name="searchViewStyle">@style/AcrobitsSearchViewStyle</item>
+        <item name="settingsDescriptionTextStyle">@style/SettingsSecondaryText</item>
+        <item name="settingsDividerStyle">@style/SettingsDivider</item>
+        <item name="settingsEditTextStyle">@style/SettingsEditText</item>
+        <item name="settingsGroupNameText">@style/GroupNameText</item>
+        <item name="settingsHeaderTextStyle">@style/SettingsHeaderText</item>
+        <item name="settingsIconStyle">@style/SettingsIconStyle</item>
+        <item name="settingsParentLayoutStyle">@style/SettingsParentLayoutStyle</item>
+        <item name="settingsPermissionButtonStyle">@style/SettingsPermissionGrantButton</item>
+        <item name="settingsPermissionTitleTextStyle">@style/SettingsPermissionMainText</item>
+        <item name="settingsScrollViewStyle">@style/SettingsScrollViewStyle</item>
+        <item name="settingsSelectStyle">@style/SettingsSelect</item>
+        <item name="settingsSliderTextStyle">@style/SettingsSliderText</item>
+        <item name="settingsSwitchStyle">@style/SettingsSwitchCompat</item>
+        <item name="settingsTitleTextStyle">@style/SettingsMainText</item>
+        <item name="windowActionModeOverlay">true</item>
+    </style>
+</resources>

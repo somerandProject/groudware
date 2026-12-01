@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/import_ringtone_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="8.0dip">
+        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@id/import_ringtone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/ringtone_add" android:textAlignment="center" app:srcCompat="@drawable/ic_add_white_24dp" style="?android:buttonBarButtonStyle" />
+        <TextView android:textSize="@dimen/subheading_txt_size" android:textColor="@color/group_name_text_color" android:gravity="start" android:id="@id/import_ringtone_message" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/ringtone_add" android:layout_weight="1.0" android:fontFamily="@string/font_medium" android:textAlignment="viewStart" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/permission_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="8.0dip" android:paddingStart="12.0dip" android:paddingEnd="12.0dip">
+        <TextView android:textSize="@dimen/subheading_txt_size" android:textColor="@android:color/white" android:gravity="start|center" android:id="@id/custom_message" android:paddingTop="4.0dip" android:paddingBottom="6.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="4.0dip" android:text="@string/ringtone_storage_permission_message" android:layout_weight="1.0" android:textAlignment="gravity" android:paddingStart="6.0dip" android:paddingEnd="6.0dip" />
+        <Button android:textSize="14.0sp" android:textColor="@android:color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/permission_switch" android:background="@android:color/transparent" android:layout_width="60.0dip" android:layout_height="30.0dip" android:layout_margin="4.0dip" android:text="@string/grant" android:textAlignment="center" style="?android:buttonBarButtonStyle" />
+    </LinearLayout>
+</LinearLayout>

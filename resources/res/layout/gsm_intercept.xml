@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/settings_background_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:gui="http://schemas.android.com/apk/res-auto">
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/toolbar" />
+    <cz.acrobits.widget.SettingsItem android:id="@id/play_message" android:layout_width="fill_parent" android:layout_height="wrap_content" gui:usageTitle="@string/play_current_message" />
+    <cz.acrobits.widget.SettingsItem android:id="@id/record_message" android:layout_width="fill_parent" android:layout_height="wrap_content" gui:usageTitle="@string/record_new" />
+    <cz.acrobits.widget.SettingsItem android:id="@id/default_message" android:layout_width="fill_parent" android:layout_height="wrap_content" gui:usageTitle="@string/use_default_message" />
+</LinearLayout>

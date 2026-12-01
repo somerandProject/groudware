@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:tag="toolbar" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="fill_parent" android:layout_height="?actionBarSize">
+            <androidx.appcompat.widget.Toolbar android:theme="@style/ToolbarPopup" android:id="@id/toolbar" android:layout_width="fill_parent" android:layout_height="fill_parent" app:popupTheme="@style/ToolbarPopup">
+                <RelativeLayout android:id="@id/toolbar_controls" android:layout_width="fill_parent" android:layout_height="fill_parent" android:animateLayoutChanges="true">
+                    <include layout="@layout/home_bar_account" />
+                    <FrameLayout android:id="@id/filter_container" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignWithParentIfMissing="true" android:layout_toStartOf="@id/search_icon">
+                        <cz.acrobits.widget.AutoAdjustFontTextView android:layout_gravity="end" android:id="@id/button_contact_filter" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/contact_filter" android:maxLines="1" android:contentDescription="@string/contact_filter" app:maxTextSize="@dimen/account_max_text_size" style="@style/homebarTextView" />
+                        <cz.acrobits.widget.AutoAdjustFontTextView android:layout_gravity="end" android:id="@id/button_history_filter" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/all_calls" android:maxLines="1" app:maxTextSize="@dimen/account_max_text_size" style="@style/homebarTextView" />
+                    </FrameLayout>
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/search_icon" android:padding="@dimen/search_icon_padding" android:visibility="gone" android:layout_width="@dimen/search_icon_size" android:layout_height="@dimen/search_icon_size" android:layout_centerVertical="true" android:layout_alignWithParentIfMissing="true" android:contentDescription="@string/search_hint" android:paddingStart="5.0dip" android:layout_toStartOf="@id/browser_btn" app:srcCompat="@drawable/ic_search_white_24px" />
+                    <ImageView android:id="@id/browser_btn" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_centerVertical="true" android:contentDescription="@string/browser" android:paddingStart="5.0dip" android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+            </androidx.appcompat.widget.Toolbar>
+        </FrameLayout>
+        <cz.acrobits.softphone.widget.BackToCallView android:layout_gravity="center|top" android:orientation="horizontal" android:id="@id/back_to_call" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="?actionBarSize" />
+        <FrameLayout android:layout_gravity="top" android:layout_width="fill_parent" android:layout_height="56.0dip">
+            <cz.acrobits.softphone.widget.ViewPagerTabs android:orientation="horizontal" android:id="@id/tabs" android:saveEnabled="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <cz.acrobits.softphone.widget.EditModeBar android:id="@id/edit_bar" android:background="#ffffffff" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

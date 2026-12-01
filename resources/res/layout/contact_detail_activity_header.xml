@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/avatar_container" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/contact_avatar_circle" android:visibility="gone" android:layout_width="100.0dip" android:layout_height="100.0dip" android:layout_marginTop="40.0dip" android:scaleType="centerCrop" android:contentDescription="@string/qd_photo" />
+    <ImageView android:id="@id/contact_avatar_rec" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/detail_activity_avatar_height" android:foreground="@drawable/contact_detail_tab_gradient" android:scaleType="centerCrop" android:contentDescription="@string/qd_photo" />
+    <include layout="@layout/detail_activity_header_avatar_info" />
+</LinearLayout>

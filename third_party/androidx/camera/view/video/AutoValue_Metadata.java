@@ -1,0 +1,56 @@
+package androidx.camera.view.video;
+
+import android.location.Location;
+import androidx.camera.view.video.Metadata;
+
+final class AutoValue_Metadata extends Metadata {
+    private final Location location;
+
+    private AutoValue_Metadata(Location location) {
+        this.location = location;
+    }
+
+    @Override
+    public Location getLocation() {
+        return this.location;
+    }
+
+    public String toString() {
+        return "Metadata{location=" + this.location + "}";
+    }
+
+    public boolean equals(Object o) {
+        if (o == this) {
+            return true;
+        }
+        if (!(o instanceof Metadata)) {
+            return false;
+        }
+        Location location = this.location;
+        Location location2 = ((Metadata) o).getLocation();
+        return location == null ? location2 == null : location.equals(location2);
+    }
+
+    public int hashCode() {
+        Location location = this.location;
+        return (location == null ? 0 : location.hashCode()) ^ 1000003;
+    }
+
+    static final class Builder extends Metadata.Builder {
+        private Location location;
+
+        Builder() {
+        }
+
+        @Override
+        public Metadata.Builder setLocation(Location location) {
+            this.location = location;
+            return this;
+        }
+
+        @Override
+        public Metadata build() {
+            return new AutoValue_Metadata(this.location);
+        }
+    }
+}

@@ -1,0 +1,162 @@
+[
+    {
+        "@" : "select",
+        "title" : "@media",
+        "key" : "natTraversal",
+        "description" : "@media_description",
+        "options" : [
+            {
+                "title" : "@auto",
+                "value" : "auto"
+            },
+            {
+                "title" : "@off",
+                "value" : "off"
+            },
+            {
+                "title" : "@stun",
+                "value" : "stun"
+            },
+            {
+                "title" : "@turn_always",
+                "value" : "turnAlways"
+            },
+            {
+                "title" : "@ice",
+                "value" : "ice"
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@ice",
+        "items" : [
+            {
+                "@" : "select",
+                "title" : "@default_ice_candidate",
+                "key" : "iceDefaultCandidateOrder",
+                "condition" : {
+                    "@" : "match",
+                    "key" : "natTraversal",
+                    "value" : "ice"
+                },
+                "options" : [
+                    {
+                        "title" : "@relayed",
+                        "value" : "relay,srflx,host"
+                    },
+                    {
+                        "title" : "@server_reflexive",
+                        "value" : "srflx,host,relay"
+                    },
+                    {
+                        "title" : "@host",
+                        "value" : "host,srflx,relay"
+                    }
+                ]
+            },
+            {
+                "@" : "switch",
+                "title" : "@send_audio_back",
+                "description" : "@ensure_media_stream",
+                "key" : "sendAudioBack"
+            },
+            {
+                "@" : "input",
+                "title" : "@stun_server",
+                "key" : "STUN"
+            },
+            {
+                "@" : "input",
+                "title" : "@turn_username",
+                "key" : "STUNUsername"
+            },
+            {
+                "@" : "input",
+                "title" : "@turn_password",
+                "type" : "password",
+                "key" : "STUNPassword"
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@symmetric_nat_group",
+        "items" : [
+            {
+                "@" : "switch",
+                "title" : "@ignore_symmetric_nat",
+                "key" : "ignoreSymmetricNat"
+            },
+            {
+                "@" : "switch",
+                "title" : "@force_private_ip",
+                "key" : "symmetricNatSubstituteAddress",
+                "values":  ["","10.20.30.40"]
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@signaling",
+        "items" : [
+            {
+                "@" : "select",
+                "title" : "@discover_global_ip",
+                "description" : "@discover_global_ip_footer",
+                "key" : "contactIP",
+                "options" : [
+                    {
+                        "title" : "@external",
+                        "value" : "external"
+                    },
+                    {
+                        "title" : "@internal",
+                        "value" : "internal"
+                    },
+                    {
+                        "title" : "@static_global_ip",
+                        "value" : "static"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "",
+        "items" : [
+            {
+                "@" : "switch",
+                "title" : "@send_keepalives",
+                "key" : "keepAlive"
+            },
+            {
+                "@" : "input",
+                "title" : "@keepalive_period",
+                "description" : "@send_keepalive_packets",
+                "key" : "keepAlivePeriod",
+                "type" : "number",
+                "validator" : {
+                    "@" : "range",
+                    "min" : "5"
+                }
+            }
+        ]
+    },
+    {
+        "@" : "label",
+        "title" : "@outbound_proxy",
+        "description" : "@optionally_proxy_set",
+        "action" : {
+            "@" : "form",
+            "name" : "outboundproxy"
+        }
+    },
+    {
+        "@" : "switch",
+        "title" : "@use_ipv6_address_sdp_when_available",
+        "key" : "addressSubstitute.ipv4",
+        "values":  ["10.20.30.40","0.0.0.0"]
+    }
+]

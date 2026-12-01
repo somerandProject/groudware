@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="account_max_text_size">14.0sp</dimen>
+    <dimen name="account_oval_margin_end">10.0dip</dimen>
+    <dimen name="account_oval_size">150.0dip</dimen>
+    <dimen name="account_text_size">13.0sp</dimen>
+    <dimen name="bottom_sheet_button_height">50.0dip</dimen>
+    <dimen name="bottom_sheet_control_padding">20.0dip</dimen>
+    <dimen name="call_control_item_dim">130.0dip</dimen>
+    <dimen name="end_call_button_dim">72.0dip</dimen>
+    <dimen name="filter_text_size">14.0sp</dimen>
+    <dimen name="search_icon_size">30.0dip</dimen>
+</resources>

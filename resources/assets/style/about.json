@@ -1,0 +1,14 @@
+{
+    "@activity" : "cz.acrobits.forms.activity.AboutActivity",
+    "rules" : [
+        {
+            "@id" : "logo",
+            "image" : "@about_logo",
+            "background" : "@about_background"
+        },
+        {
+            "@tag" : "line",
+            "color" : "@about_panel_text_color"
+        }
+    ]
+}

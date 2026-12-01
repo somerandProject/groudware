@@ -1,0 +1,24 @@
+package com.google.android.gms.internal.location;
+
+import android.app.PendingIntent;
+import android.os.RemoteException;
+import com.google.android.gms.common.api.Api;
+import com.google.android.gms.common.api.GoogleApiClient;
+import com.google.android.gms.location.GeofencingRequest;
+
+final class zzbr extends zzbu {
+    final GeofencingRequest zza;
+    final PendingIntent zzb;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    zzbr(zzbv zzbvVar, GoogleApiClient googleApiClient, GeofencingRequest geofencingRequest, PendingIntent pendingIntent) {
+        super(googleApiClient);
+        this.zza = geofencingRequest;
+        this.zzb = pendingIntent;
+    }
+
+    @Override
+    protected final void doExecute(Api.AnyClient anyClient) throws RemoteException {
+        ((zzda) anyClient).zzq(this.zza, this.zzb, zzbv.zza(this));
+    }
+}

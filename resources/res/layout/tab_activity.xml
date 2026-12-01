@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.appbar.AppBarLayout android:orientation="vertical" android:tag="toolbar" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/ToolbarPopup" android:id="@id/toolbar" android:tag="toolbar" android:layout_width="fill_parent" android:layout_height="wrap_content" app:popupTheme="@style/ToolbarPopup" style="@style/Toolbar" xmlns:app="http://schemas.android.com/apk/res-auto" />
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <TextView android:textSize="14.0sp" android:textColor="#ffeceff1" android:gravity="center_vertical" android:id="@id/button_contact_filter" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignWithParentIfMissing="true" android:contentDescription="@string/contact_filter" android:fontFamily="@string/font_medium" android:paddingStart="5.0dip" android:paddingEnd="3.0dip" android:layout_toStartOf="@id/button_history_filter" />
+            <TextView android:textSize="14.0sp" android:textColor="#ffeceff1" android:layout_gravity="end" android:id="@id/button_history_filter" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/all_calls" android:layout_centerVertical="true" android:layout_alignWithParentIfMissing="true" android:fontFamily="@string/font_medium" android:paddingStart="5.0dip" android:paddingEnd="3.0dip" android:layout_toStartOf="@id/search" />
+            <cz.acrobits.softphone.widget.SearchView android:theme="@style/SearchViewTheme" android:layout_gravity="bottom" android:id="@id/search" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:contentDescription="@string/search_hint" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <cz.acrobits.softphone.widget.EditModeBar android:id="@id/edit_bar" android:background="#ffffffff" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="?actionBarSize" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <FrameLayout android:id="@id/fragment_container" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+</LinearLayout>

@@ -1,0 +1,69 @@
+[
+    {
+        "@" : "group",
+        "title" : "@lbl_general",
+        "items" : [
+            {
+                "@" : "label",
+                "title" : "@lbl_notification_settings",
+                "value" : true,
+                "condition" : {
+                    "@" : "api",
+                    "min" : "26"
+                },
+                "action" : {
+                    "@" : "notificationSettings",
+                    "channel":"message"
+                }
+            },
+            {
+                "@" : "switch",
+                "key" : "notify",
+                "value" : true,
+                "title" : "@notifications",
+                "condition" : {
+                    "@" : "api",
+                    "max" : "25"
+                }
+            },
+            {
+                "@" : "group",
+                "items" : [
+                    {
+                        "@" : "switch",
+                        "key" : "vibrate",
+                        "value" : true,
+                        "title" : "@lbl_vibrate",
+                        "condition" : {
+                            "@" : "api",
+                            "max" : "25"
+                        }
+                    },
+                    {
+                        "@" : "notification",
+                        "key" : "notification",
+                        "title" : "@notifications"
+                    }
+                ],
+                "condition" : {
+                    "@" : "match",
+                    "key" : "notify",
+                    "value" : true
+                },
+                "condition" : {
+                    "@" : "api",
+                    "max" : "25"
+                }
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@lbl_people_in_conversation",
+        "items" : [
+            {
+                "@" : "people"
+            }
+        ]
+    }
+]

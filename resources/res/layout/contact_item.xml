@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="bottom" android:orientation="vertical" android:background="@color/item_normal_bg_color" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/divider_diff_contact" android:background="@color/item_divider_color" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginStart="56.0dip" />
+    <View android:id="@id/divider_same_contact" android:background="@android:color/transparent" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginStart="56.0dip" />
+    <cz.acrobits.softphone.widget.DontPressWithParentTextView android:textSize="14.0sp" android:textColor="@color/cc_header_text_color" android:layout_gravity="start" android:id="@id/contact_header_view" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:textAlignment="viewStart" android:layout_marginStart="72.0dip" android:layout_marginEnd="50.0dip" />
+    <LinearLayout android:orientation="vertical" android:id="@id/contact_item" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+        <RelativeLayout android:id="@id/header" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/contact_icon_header" android:background="@android:color/transparent" android:layout_width="@dimen/dimen_stream_icon" android:layout_height="@dimen/dimen_stream_icon" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:contentDescription="@string/qd_photo" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/contact_text_color" android:ellipsize="end" android:gravity="start" android:id="@id/contact_name_header" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" android:layout_centerVertical="true" android:textAlignment="viewStart" android:layout_marginStart="16.0dip" android:layout_marginEnd="34.0dip" android:layout_toEndOf="@id/contact_icon_header" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/contact_icon" android:layout_width="@dimen/dimen_stream_icon" android:layout_height="@dimen/dimen_stream_icon" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:contentDescription="@string/qd_photo" />
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_marginEnd="3.0dip" android:layout_toStartOf="@id/country_flag" android:layout_toEndOf="@id/contact_icon">
+                <TextView android:textSize="16.0sp" android:textColor="@color/contact_text_color" android:ellipsize="end" android:layout_gravity="start" android:id="@id/contact_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" android:textAlignment="viewStart" />
+                <TextView android:textSize="10.0sp" android:textColor="#ff999999" android:ellipsize="end" android:id="@id/contact_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:maxLines="1" android:lines="1" android:textDirection="ltr" />
+            </LinearLayout>
+            <ImageView android:id="@id/country_flag" android:layout_width="24.0dip" android:layout_height="24.0dip" android:layout_centerVertical="true" android:contentDescription="@string/flag" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

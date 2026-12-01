@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_chime_home" android:id="@id/home" android:title="@null" app:showAsAction="ifRoom" />
+    <item android:icon="@drawable/ic_chime_meetings" android:id="@id/meetings" android:title="@null" app:showAsAction="ifRoom" />
+    <item android:icon="@drawable/ic_chime_history" android:id="@id/history" android:title="@null" app:showAsAction="ifRoom" />
+    <item android:icon="@drawable/ic_chime_recordings" android:id="@id/recordings" android:title="@null" app:showAsAction="ifRoom" />
+    <item android:icon="@drawable/ic_chime_create_meeting_setup" android:id="@id/settings" android:title="@null" app:showAsAction="ifRoom" />
+</menu>

@@ -1,0 +1,91 @@
+[
+    {
+        "@" : "group",
+        "title" : "@ssids",
+        "description" : "@ssids_description",
+        "condition" : {
+            "@": "manifestPermission",
+            "permission": "android.permission.ACCESS_FINE_LOCATION"
+        },
+        "items" : [
+            {
+                "@" : "permission",
+                "title" : "@location_permission_needed",
+                "description" : "@location_permission_needed_description",
+                "permission" : "android.permission.ACCESS_FINE_LOCATION"
+            },
+            {
+                "@" : "input",
+                "title" : "@allowed_ssid",
+                "description" : "@ssid_text_des",
+                "key" : "allowedWiFiSSIDs",
+                "condition" : {
+                    "@": "permission",
+                    "permission": "android.permission.ACCESS_FINE_LOCATION"
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@disallowed_ssid",
+                "key" : "disallowedWifiSsids",
+                "condition" : {
+                    "@": "permission",
+                    "permission": "android.permission.ACCESS_FINE_LOCATION"
+                }
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "items" : [
+            {
+                "@" : "select",
+                "title" : "@rtp_network_priorities",
+                "key" : "wo",
+                "description": "@rtp_network_priorities_des",
+                "options" : [
+                    {
+                        "title" : "@prefer_wifi",
+                        "value" : "off"
+                    },
+                    {
+                        "title" : "@prefer_mobile",
+                        "value" : "prefer3G"
+                    }
+                ]
+            },
+            {
+                "@" : "select",
+                "title" : "@network_change_strategy",
+                "description" : "@network_change_strategy_des",
+                "key" : "networkChangeResetStrategy",
+                "options" : [
+                    {
+                        "title" : "@if_needed",
+                        "value" : "if_needed"
+                    },
+                    {
+                        "title" : "@if_different",
+                        "value" : "if_different"
+                    },
+                    {
+                        "title" : "@always",
+                        "value" : "always"
+                    }
+                ]
+            },
+            {
+                "@" : "switch",
+                "title" : "@keep_cellular_active",
+                "key" : "keepCellularNetworkActive",
+                "description" : "@keep_cellular_active_des"
+            },
+            {
+                "@" : "switch",
+                "title" : "@wifi_lock",
+                "key" : "lockConnection",
+                "description" : "@wifi_lock_description"
+            }
+        ]
+    }
+]

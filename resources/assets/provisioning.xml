@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<provisioning>
+    <prefKeys>
+        <prop default="1" name="isBusiness"/>
+        <prop name="vmcheck" default="1"/>
+        <prop name="readyForRelease" default="1"/>
+        <prop name="maxNumberOfConcurrentCalls" default="5"/>
+        <prop name="enableBlf" default="1"/>
+        <prop name="showWifiFinder" default="1"/>
+        <prop name="callIntegrationInWizard" default="1"/>
+    </prefKeys>
+    <account>
+        <core>
+            <icm>auto</icm>
+            <genericMediaUploaderUrl>https://mmmsg.acrobits.net</genericMediaUploaderUrl>
+        </core>
+    </account>
+</provisioning>

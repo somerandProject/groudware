@@ -1,0 +1,83 @@
+[
+  {
+    "@" : "group",
+    "title" : "@dtls_version",
+    "items" : [
+      {
+        "@" : "select",
+        "title" : "@minimum",
+        "key" : "minDtlsVersion",
+        "options" : [
+          "1.0",
+          "1.1",
+          "1.2"
+        ]
+      },
+      {
+        "@" : "select",
+        "title" : "@maximum",
+        "key" : "maxDtlsVersion",
+        "options" : [
+          "1.0",
+          "1.1",
+          "1.2"
+        ]
+      }
+    ]
+  },
+  {
+    "@" : "group",
+    "title" : "@dtls_rsa_modulus",
+    "items" : [
+      {
+        "@" : "select",
+        "title" : "@minimum_size",
+        "key" : "minRsaKeySize",
+        "options" : [
+          2048,
+          1024,
+          768,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "@" : "group",
+    "title" : "@dtls_dhs_modulus",
+    "items" : [
+      {
+        "@" : "select",
+        "title" : "@minimum_size",
+        "key" : "minDhKeySize",
+        "options" : [
+          2048,
+          1024,
+          768,
+          512
+        ]
+      }
+    ]
+  },
+  {
+    "@" : "securityOption",
+    "minCount" : "1",
+    "titleEnabled" : "@title_enabled_cipher",
+    "titleDisabled" : "@title_disabled_cipher",
+    "description" : "@drag_drop_between",
+    "protocol"  : "dtls",
+    "type"  : "cipher",
+    "key" : "dtlsEnabledCipherSuites"
+  },
+  "separator",
+  {
+    "@" : "securityOption",
+    "minCount" : "0",
+    "titleEnabled" : "@title_enabled_curves",
+    "titleDisabled" : "@title_disabled_curves",
+    "description" : "@drag_drop_between",
+    "protocol"  : "dtls",
+    "type"  : "elliptic",
+    "key" : "dtlsEnabledNamedEllipticCurves"
+  }
+]

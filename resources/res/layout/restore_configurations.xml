@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/content" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/toolbar" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" style="@style/RestoreConfigurationLayoutStyle">
+        <com.google.android.material.textfield.TextInputLayout android:gravity="start" android:id="@id/restore_input_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+            <com.google.android.material.textfield.TextInputEditText android:gravity="start" android:id="@id/restore_path" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/restore_file_hint" android:maxLines="1" android:inputType="textNoSuggestions" style="?settingsEditTextStyle" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/restore_file_path_desc" android:layout_below="@id/restore_input_layout" style="?settingsDescriptionTextStyle" />
+    </RelativeLayout>
+</LinearLayout>

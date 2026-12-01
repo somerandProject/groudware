@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/swipe_bg" android:background="@color/item_selected_bg_color" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+        <ImageView android:layout_gravity="start|center" android:id="@id/acount_swipe_l_icon" android:visibility="invisible" android:layout_width="24.0dip" android:layout_height="24.0dip" android:contentDescription="@string/delete" app:srcCompat="@drawable/ic_delete_black" />
+        <ImageView android:layout_gravity="end|center" android:id="@id/acount_swipe_r_icon" android:visibility="invisible" android:layout_width="24.0dip" android:layout_height="24.0dip" android:contentDescription="@string/delete" app:srcCompat="@drawable/ic_delete_black" />
+    </FrameLayout>
+    <RelativeLayout android:id="@id/control_container" android:paddingTop="8.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="1.0dip" android:layout_marginBottom="1.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+        <FrameLayout android:id="@id/account_type_cont" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentStart="true">
+            <ImageView android:layout_gravity="center" android:id="@id/left_image" android:padding="8.0dip" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="40.0dip" android:contentDescription="@string/forms_activity_accounts_type" app:srcCompat="@drawable/phone_outgoing" />
+        </FrameLayout>
+        <LinearLayout android:layout_gravity="center_vertical" android:id="@id/edit_account_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toStartOf="@id/handle" android:layout_toEndOf="@id/account_type_cont">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/subheading_txt_size" android:textColor="#ff000000" android:ellipsize="end" android:id="@id/title" android:paddingBottom="0.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:paddingStart="16.0dip" style="?settingsTitleTextStyle" />
+                <TextView android:ellipsize="end" android:id="@id/description" android:paddingTop="0.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:paddingStart="16.0dip" style="?settingsDescriptionTextStyle" />
+            </LinearLayout>
+            <ImageView android:layout_gravity="center" android:id="@id/account_icm" android:padding="8.0dip" android:visibility="gone" android:layout_width="40.0dip" android:layout_height="40.0dip" android:contentDescription="@string/forms_activity_accounts_icm" app:srcCompat="@drawable/ico_incoming_push" />
+        </LinearLayout>
+        <FrameLayout android:id="@id/handle" android:layout_width="48.0dip" android:layout_height="fill_parent" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+            <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/rearrange" app:srcCompat="@drawable/ic_drag_handle_black_24dp" />
+        </FrameLayout>
+    </RelativeLayout>
+</FrameLayout>

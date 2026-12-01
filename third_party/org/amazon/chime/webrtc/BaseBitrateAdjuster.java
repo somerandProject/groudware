@@ -1,0 +1,29 @@
+package org.amazon.chime.webrtc;
+
+class BaseBitrateAdjuster implements BitrateAdjuster {
+    protected int targetBitrateBps;
+    protected int targetFps;
+
+    @Override
+    public void reportEncodedFrame(int i) {
+    }
+
+    BaseBitrateAdjuster() {
+    }
+
+    @Override
+    public void setTargets(int i, int i2) {
+        this.targetBitrateBps = i;
+        this.targetFps = i2;
+    }
+
+    @Override
+    public int getAdjustedBitrateBps() {
+        return this.targetBitrateBps;
+    }
+
+    @Override
+    public int getCodecConfigFramerate() {
+        return this.targetFps;
+    }
+}

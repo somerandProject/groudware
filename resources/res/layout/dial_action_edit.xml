@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/content" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/toolbar" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="8.0dip">
+        <com.google.android.material.textfield.TextInputLayout android:gravity="start" android:id="@id/cloud_id_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
+            <com.google.android.material.textfield.TextInputEditText android:theme="@style/SettingsEditText" android:gravity="start|bottom|center" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/title" android:maxLines="1" android:inputType="textNoSuggestions" android:labelFor="@id/title" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView android:id="@id/number_rewriting" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/number_rewriting" style="@style/SettingsMainText" />
+    </LinearLayout>
+</LinearLayout>

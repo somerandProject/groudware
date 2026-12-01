@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:gui="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="13.0sp" android:textColor="@color/qd_delete_bg_color" android:id="@id/upload_error" android:paddingBottom="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:fontFamily="@string/font_regular" android:layout_marginStart="10.0dip" />
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/upload_error">
+        <cz.acrobits.softphone.message.DocumentAttachmentView android:id="@id/document_attachment" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <cz.acrobits.softphone.message.GraphicAttachment android:id="@id/graphic_attachment" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/attachment_margin" />
+    </FrameLayout>
+    <RelativeLayout android:id="@id/download_overlay" android:background="@drawable/thumb_overlay" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <FrameLayout android:background="@drawable/download_icon_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <ImageView android:layout_gravity="center" android:id="@id/download_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/icon" gui:srcCompat="@drawable/ic_file_download" />
+        </FrameLayout>
+    </RelativeLayout>
+    <ProgressBar android:id="@id/circular_progress_bar" android:visibility="gone" android:layout_width="@dimen/attachment_progress_size" android:layout_height="@dimen/attachment_progress_size" android:max="100" android:progress="0" android:secondaryProgress="100" android:indeterminate="false" android:progressDrawable="@drawable/circle_progress_bar" android:min="0" style="?android:progressBarStyleHorizontal" />
+</RelativeLayout>

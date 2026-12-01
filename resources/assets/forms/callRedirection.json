@@ -1,0 +1,145 @@
+[
+    {
+        "@" : "switch",
+        "title" : "@place_outgoing_call_via_app",
+        "description": "@place_outgoing_call_des",
+        "key" : "catchNewNativeOutgoingCall",
+        "condition" : {
+            "@" : "and",
+            "operands" :
+            [
+                {
+                    "@" : "permission",
+                    "permission" : "permission.draw_overlay"
+                },
+                {
+                    "@" : "permission",
+                    "permission" : "permission.call_redirection"
+                }
+            ]
+        },
+        "values" : [
+            "disabled",
+            "enabled"
+        ]
+    },
+    {
+        "@" : "select",
+        "title" : "@handle_outgoing_native_calls_action",
+        "key" : "catchNewNativeOutgoingCallAction",
+        "condition" : {
+            "@" : "and",
+            "operands" :
+            [
+                {
+                    "@" : "permission",
+                    "permission" : "permission.draw_overlay"
+                },
+                {
+                    "@" : "permission",
+                    "permission" : "permission.call_redirection"
+                },
+                {
+                    "@" : "match",
+                    "key" : "catchNewNativeOutgoingCall",
+                    "value" : "enabled"
+                }
+            ]
+        },
+        "options" : [
+            {
+                "title" : "@acrobits_dial_action_auto_call",
+                "value" : "autoCall"
+            },
+            {
+                "title" : "@acrobits_dial_action_voice_call",
+                "value" : "voiceCall"
+            },
+            {
+                "title" : "@acrobits_dial_action_video_call",
+                "value" : "videoCall"
+            },
+            {
+                "title" : "@acrobits_dial_action_gsm_call",
+                "value" : "gsmCall"
+            },
+            {
+                "title" : "@acrobits_dial_action_web_callback",
+                "value" : "webCallback"
+            },
+            {
+                "title" : "@acrobits_dial_action_call_through",
+                "value" : "callThrough"
+            },
+            {
+                "title" : "@acrobits_dial_action_text",
+                "value" : "text"
+            },
+            {
+                "title" : "@acrobits_dial_action_options",
+                "value" : "options"
+            },
+            {
+                "title" : "@acrobits_dial_action_off",
+                "value" : "off"
+            }
+        ]
+    },
+    {
+        "@" : "select",
+        "title" : "@outgoing_call_behavior",
+        "key" : "outgoingCallBehavior",
+        "options" : [
+            {
+                "title" : "@outgoing_call_behavior_ask",
+                "value" : "ask"
+            },
+            {
+                "title" : "@outgoing_call_behavior_always",
+                "value" : "always"
+            }
+        ],
+        "condition" : {
+            "@" : "and",
+            "operands" :
+            [
+                {
+                    "@" : "permission",
+                    "permission" : "permission.draw_overlay"
+                },
+                {
+                    "@" : "permission",
+                    "permission" : "permission.call_redirection"
+                },
+                {
+                    "@" : "match",
+                    "key" : "catchNewNativeOutgoingCall",
+                    "value" : "enabled"
+                }
+            ]
+        }
+    },
+    {
+        "@":"permission",
+        "title":"@show_bubble_overlay",
+        "description":"@show_bubble_overlay_call_redirection_desc",
+        "permission":"permission.draw_overlay"
+    },
+    {
+        "@":"permissionOem",
+        "title":"@show_bubble_overlay",
+        "description":"@show_bubble_overlay_call_redirection_desc_xiaomi",
+        "permission":"permission.draw_overlay_xiaomi",
+        "showIfGranted": true,
+        "condition":{
+            "@": "oem",
+            "oem": "xiaomi"
+        }
+    },
+    {
+        "@":"permission",
+        "title":"@show_call_redirection",
+        "description":"@show_call_redirection_desc",
+        "permission":"permission.call_redirection"
+    }
+]

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/user_photo" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:contentDescription="@string/contact_image" />
+    <LinearLayout android:orientation="vertical" android:id="@id/topControlLayout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <cz.acrobits.softphone.call.widget.CallInfoView android:id="@id/callInfo" android:layout_width="fill_parent" android:layout_height="@dimen/call_info_height" />
+        <cz.acrobits.softphone.call.widget.CallActionsView android:id="@id/call_actions" android:layout_width="fill_parent" android:layout_height="@dimen/call_action_view_height" />
+    </LinearLayout>
+</merge>

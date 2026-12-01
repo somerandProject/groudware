@@ -1,0 +1,20 @@
+package com.google.android.gms.internal.measurement;
+
+import java.io.Serializable;
+
+public abstract class zzif implements Serializable {
+    zzif() {
+    }
+
+    public static zzif zzc() {
+        return zzid.zza;
+    }
+
+    public static zzif zzd(Object obj) {
+        return new zzig(obj);
+    }
+
+    public abstract Object zza();
+
+    public abstract boolean zzb();
+}

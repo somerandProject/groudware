@@ -1,0 +1,126 @@
+// rea decompile_all
+// name: FUN_00377444
+// address: 0x377444
+// body: available
+// range: 0x377444-0x3776e3 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: ca6f78cc75e28f49a934682883bdab024ac8447c90dfce5ebea0f7e08530eb46
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Ghidra Listing reports a terminal call at 0x3776dc to 0x491ab0 <EXTERNAL>::abort (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.; Ghidra Listing reports a terminal call at 0x3776e0 to 0x491af0 <EXTERNAL>::__stack_chk_fail (external=false, thunk=true, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. This records Ghidra's FunctionManager flag, not an independent verification that the callee cannot return.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+/* WARNING: Removing unreachable block (ram,0x00377564) */
+/* WARNING: Removing unreachable block (ram,0x00377578) */
+/* WARNING: Removing unreachable block (ram,0x00377590) */
+/* WARNING: Removing unreachable block (ram,0x00377540) */
+/* WARNING: Removing unreachable block (ram,0x0037762c) */
+/* WARNING: Removing unreachable block (ram,0x003776a4) */
+/* WARNING: Removing unreachable block (ram,0x003776ac) */
+
+void FUN_00377444(long *param_1,undefined1 *param_2,int param_3,uint param_4,int *param_5,
+                 void *param_6)
+
+{
+  int iVar1;
+  long lVar2;
+  uint uVar3;
+  ulong uVar4;
+  long lVar5;
+  ulong uVar6;
+  undefined4 *puVar7;
+  long *plVar8;
+  ulong uVar9;
+  int *piVar10;
+  undefined8 local_70;
+  int iStack_68;
+  int iStack_64;
+  long alStack_60 [2];
+  
+  lVar2 = tpidr_el0;
+  alStack_60[1] = *(long *)(lVar2 + 0x28);
+  iVar1 = *param_5;
+  if (4 < iVar1) {
+                    /* WARNING: Subroutine does not return */
+    abort();
+  }
+  uVar3 = 4 - iVar1;
+  if (0 < (int)uVar3) {
+    uVar4 = (ulong)uVar3;
+    if (uVar3 < 8) {
+      uVar6 = 0;
+    }
+    else {
+      uVar6 = uVar4 & 0xfffffff8;
+      plVar8 = alStack_60;
+      uVar9 = uVar6;
+      do {
+        plVar8[-1] = 0x100000001;
+        plVar8[-2] = 0x100000001;
+        plVar8[1] = 0x100000001;
+        *plVar8 = 0x100000001;
+        uVar9 = uVar9 - 8;
+        plVar8 = plVar8 + 4;
+      } while (uVar9 != 0);
+      if (uVar6 == uVar4) goto LAB_003774fc;
+    }
+    lVar5 = uVar4 - uVar6;
+    puVar7 = (undefined4 *)((long)&local_70 + uVar6 * 4);
+    do {
+      lVar5 = lVar5 + -1;
+      *puVar7 = 1;
+      puVar7 = puVar7 + 1;
+    } while (lVar5 != 0);
+  }
+LAB_003774fc:
+  piVar10 = *(int **)(param_5 + 2);
+  if (iVar1 < 6) {
+    piVar10 = param_5 + 2;
+  }
+  memcpy((int *)((long)&local_70 + (long)(int)uVar3 * 4),piVar10,(long)iVar1 << 2);
+  uVar4 = (param_1[1] - *param_1 >> 3) * -0x5555555555555555;
+  uVar3 = 1;
+  lVar5 = 4;
+  piVar10 = (int *)&local_70;
+  do {
+    lVar5 = lVar5 + -1;
+    uVar3 = *piVar10 * uVar3;
+    piVar10 = piVar10 + 1;
+  } while (lVar5 != 0);
+  if (0 < (int)uVar3) {
+    memset(param_6,param_3,(ulong)uVar3);
+  }
+  if ((param_4 & 1) == 0) {
+    if (0 < (int)uVar4) {
+      lVar5 = 0;
+      do {
+        piVar10 = *(int **)(*param_1 + lVar5);
+        lVar5 = lVar5 + 0x18;
+        *(undefined1 *)
+         ((long)param_6 +
+         (long)(piVar10[6] +
+               (piVar10[4] + (piVar10[2] + local_70._4_4_ * *piVar10) * iStack_68) * iStack_64)) =
+             *param_2;
+        param_2 = param_2 + 1;
+      } while (((uVar4 & 0xffffffff) + (uVar4 & 0xffffffff) * 2) * 8 != lVar5);
+    }
+  }
+  else if (0 < (int)uVar4) {
+    lVar5 = 0;
+    do {
+      piVar10 = *(int **)(*param_1 + lVar5);
+      lVar5 = lVar5 + 0x18;
+      *(undefined1 *)
+       ((long)param_6 +
+       (long)(piVar10[6] +
+             (piVar10[4] + (piVar10[2] + local_70._4_4_ * *piVar10) * iStack_68) * iStack_64)) =
+           *param_2;
+    } while (((uVar4 & 0xffffffff) + (uVar4 & 0xffffffff) * 2) * 8 != lVar5);
+  }
+  if (*(long *)(lVar2 + 0x28) != alStack_60[1]) {
+                    /* WARNING: Subroutine does not return */
+    __stack_chk_fail();
+  }
+  return;
+}
+

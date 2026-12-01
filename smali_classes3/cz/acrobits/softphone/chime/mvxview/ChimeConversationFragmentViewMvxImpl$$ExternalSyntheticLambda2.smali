@@ -1,0 +1,34 @@
+.class public final synthetic Lcz/acrobits/softphone/chime/mvxview/ChimeConversationFragmentViewMvxImpl$$ExternalSyntheticLambda2;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;
+
+
+# instance fields
+.field public final synthetic f$0:Lcz/acrobits/softphone/chime/mvxview/ChimeConversationFragmentViewMvxImpl;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcz/acrobits/softphone/chime/mvxview/ChimeConversationFragmentViewMvxImpl;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcz/acrobits/softphone/chime/mvxview/ChimeConversationFragmentViewMvxImpl$$ExternalSyntheticLambda2;->f$0:Lcz/acrobits/softphone/chime/mvxview/ChimeConversationFragmentViewMvxImpl;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onGlobalLayout()V
+    .locals 1
+
+    iget-object v0, p0, Lcz/acrobits/softphone/chime/mvxview/ChimeConversationFragmentViewMvxImpl$$ExternalSyntheticLambda2;->f$0:Lcz/acrobits/softphone/chime/mvxview/ChimeConversationFragmentViewMvxImpl;
+
+    invoke-static {v0}, Lcz/acrobits/softphone/chime/mvxview/ChimeConversationFragmentViewMvxImpl;->$r8$lambda$4pb5sP1Kc-d4NMG-vl5LCvSyt1g(Lcz/acrobits/softphone/chime/mvxview/ChimeConversationFragmentViewMvxImpl;)V
+
+    return-void
+.end method

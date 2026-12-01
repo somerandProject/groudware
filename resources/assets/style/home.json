@@ -1,0 +1,21 @@
+{
+    "@activity" : "cz.acrobits.softphone.app.HomeActivity",
+    "rules" : [
+        {
+            "@id" : "container",
+            "background" : "@background"
+        },
+        {
+            "@id" : "browser_btn",
+            "image" : "@tab_browser"
+        },
+        {
+            "@id" : "wifi_map_btn",
+            "image" : "@wifi_hotspot"
+        },
+        {
+            "@id" : "action_button",
+            "background" : "@action_button_background"
+        }
+    ]
+}

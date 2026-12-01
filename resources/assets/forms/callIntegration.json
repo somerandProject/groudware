@@ -1,0 +1,176 @@
+[
+  {
+    "@": "label",
+    "description": "@call_integration_disabled_desc",
+    "condition": {
+      "@": "canSupportCallIntegration",
+      "negate": true
+    }
+  },
+  {
+    "@": "group",
+    "condition": {
+      "@": "canSupportCallIntegration"
+    },
+    "items": [
+      {
+        "@" : "switch",
+        "title" : "@call_integration_user_confirmed_title",
+        "description": "@call_integration_user_confirmed_desc",
+        "key" : "callIntegrationUserConfirmed",
+        "condition" : {
+          "@": "oemCallIntegration",
+          "support": "confirmation"
+        }
+      },
+      {
+        "@": "group",
+        "condition": {
+          "@": "or",
+          "operands": [
+            {
+              "@": "oemCallIntegration",
+              "support": "supported"
+            },
+            {
+              "@": "match",
+              "key": "callIntegrationUserConfirmed",
+              "value": true
+            }
+          ]
+        },
+        "items": [
+          {
+            "@" : "icon",
+            "icon" : "@native_ringer_anim",
+            "condition": {
+              "@": "match",
+              "key": "callIntegrationMode",
+              "value": "managed"
+            }
+          },
+          {
+            "@" : "icon",
+            "icon" : "@our_ringer_anim",
+            "condition": {
+              "@": "match",
+              "key": "callIntegrationMode",
+              "value": "managed",
+              "negate": true
+            }
+          },
+          {
+            "@": "radio",
+            "key": "callIntegrationMode",
+            "options": [
+              {
+                "@": "radioOption",
+                "title": "@default_lbl",
+                "description": "@call_integration_default_desc",
+                "value": "bestEffort"
+              },
+              {
+                "@": "radioOption",
+                "title": "@call_integration_system",
+                "description": "@call_integration_system_desc",
+                "value": "managed",
+                "action": {
+                  "@" : "form",
+                  "name" : "callIntegrationManaged",
+                  "title": "@call_integration_title"
+                }
+              },
+              {
+                "@": "radioOption",
+                "title": "@disabled",
+                "value": "off"
+              }
+            ]
+          },
+          {
+            "@":"permission",
+            "title":"@write_to_native_history",
+            "description":"@native_history_permission_description",
+            "permission":
+            [
+              "android.permission.WRITE_CALL_LOG",
+              "android.permission.READ_CALL_LOG"
+            ],
+            "condition" : {
+              "@" : "and",
+              "operands" :[
+                {
+                  "@": "match",
+                  "key": "callIntegrationMode",
+                  "value": "managed",
+                  "negate": true
+                },
+                {
+                  "@" : "manifestPermission",
+                  "permission": "android.permission.WRITE_CALL_LOG"
+                },
+                {
+                  "@" : "manifestPermission",
+                  "permission": "android.permission.READ_CALL_LOG"
+                }
+              ]
+            }
+          },
+          {
+            "@" : "switch",
+            "title" : "@write_to_native_history",
+            "description":"@native_history_setting_description",
+            "key" : "writeToNativeHistory",
+            "condition" : {
+              "@" : "and",
+              "operands" : [
+                {
+                  "@" : "permission",
+                  "permission" : [
+                    "android.permission.WRITE_CALL_LOG",
+                    "android.permission.READ_CALL_LOG"
+                  ]
+                },
+                {
+                  "@": "match",
+                  "key": "callIntegrationMode",
+                  "value": "managed",
+                  "negate": true
+                }
+              ]
+            }
+          },
+          {
+            "@": "label",
+            "title": "@outgoing_call_redirection",
+            "action": {
+              "@" : "form",
+              "name" : "callRedirection"
+            },
+            "condition": {
+            "@": "and",
+              "operands": [
+                {
+                  "@": "api",
+                  "min": 29
+                },
+                {
+                  "@": "match",
+                  "key": "callIntegrationMode",
+                  "value": "off",
+                  "negate": true
+                }
+              ]
+            }
+          },
+          {
+            "@": "switch",
+            "title": "@strict_route_priority_list",
+            "description": "@strict_route_priority_list_desc",
+            "key": "strictAudioRoutePriorityLists"
+          }
+        ]
+      }
+    ]
+  }
+]

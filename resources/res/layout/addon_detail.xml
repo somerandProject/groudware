@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/toolbar" />
+    <LinearLayout android:orientation="vertical" android:id="@id/content" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/status_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:contentDescription="@string/locked" android:layout_marginStart="@dimen/main_content_lr_padding" android:layout_marginEnd="@dimen/main_content_lr_padding" android:layout_alignParentEnd="true" app:srcCompat="@drawable/locked" />
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toStartOf="@id/status_view" android:layout_alignParentStart="true">
+                <TextView android:id="@id/title_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip" android:text="@string/codecs" style="?settingsGroupNameText" />
+            </LinearLayout>
+        </RelativeLayout>
+        <include android:layout_width="fill_parent" android:layout_height="1.0dip" layout="@layout/divider" />
+        <TextView android:id="@id/description_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_restore_desc" style="?settingsDescriptionTextStyle" />
+        <include android:id="@id/divider_view" android:layout_width="fill_parent" android:layout_height="1.0dip" layout="@layout/divider" />
+        <LinearLayout android:layout_gravity="end" android:orientation="vertical" android:paddingTop="16.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingEnd="16.0dip">
+            <Button android:id="@id/buy_addon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_buy_addon" android:onClick="onBuyClicked" style="?settingsTitleTextStyle" />
+            <TextView android:layout_gravity="center_horizontal" android:id="@id/price_view" android:paddingTop="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@string/font_regular" android:paddingStart="8.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

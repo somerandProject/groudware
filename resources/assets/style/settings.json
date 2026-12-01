@@ -1,0 +1,17 @@
+{
+  "@activity" : "cz.acrobits.forms.activity.Activity",
+  "rules" : [
+      {
+        "@id" : "container",
+        "background" : "@background"
+      },
+      {
+        "@id" : "content",
+        "background" : "@content_background"
+      },
+      {
+        "@id" : "switch_bar",
+        "background" : "#90A4AE"
+      }
+  ]
+}

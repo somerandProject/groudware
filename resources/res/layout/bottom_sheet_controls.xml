@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/bottom_sheet_controls" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/bottom_sheet_margin_lr" android:paddingEnd="@dimen/bottom_sheet_margin_lr">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip">
+            <TextView android:textSize="20.0sp" android:textColor="@android:color/white" android:gravity="center" android:id="@id/message_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fontFamily="@string/font_regular" />
+            <TextView android:textColor="@android:color/white" android:gravity="center" android:id="@id/message_caller_id" android:padding="1.0pt" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fontFamily="@string/font_regular" />
+            <TextView android:textColor="@android:color/white" android:gravity="center" android:id="@id/message_text" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fontFamily="@string/font_regular" />
+        </LinearLayout>
+        <cz.acrobits.softphone.widget.ActionButton android:id="@id/verified_btn" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/bottom_sheet_button_height" android:layout_marginTop="@dimen/bottom_sheet_button_top_margin" android:contentDescription="@string/verified" app:type="verified" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bottom_sheet_button_top_margin">
+            <cz.acrobits.softphone.widget.ActionButton android:id="@id/distrust_btn" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="@dimen/bottom_sheet_button_height" android:layout_weight="0.5" android:contentDescription="@string/pbx_untrusted" app:type="untrust" />
+            <cz.acrobits.softphone.widget.ActionButton android:id="@id/trust_btn" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="@dimen/bottom_sheet_button_height" android:layout_marginTop="@dimen/bottom_sheet_button_top_margin" android:layout_weight="0.5" android:contentDescription="@string/trust_pbx" app:type="trust" />
+            <cz.acrobits.softphone.widget.ActionButton android:id="@id/dismiss_btn" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="@dimen/bottom_sheet_button_height" android:layout_weight="0.5" android:contentDescription="@string/dismiss" app:dismissType="call" app:type="dismiss" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <cz.acrobits.softphone.widget.ActionButton android:id="@id/answer_video_btn" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/bottom_sheet_button_height" android:layout_marginTop="@dimen/bottom_sheet_button_top_margin" android:layout_weight="1.0" android:contentDescription="@string/lbl_answer_video" app:type="answer_video_call" />
+            <cz.acrobits.softphone.widget.ActionButton android:id="@id/answer_btn" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/bottom_sheet_button_height" android:layout_marginTop="@dimen/bottom_sheet_button_top_margin" android:layout_weight="1.0" android:contentDescription="@string/answer_call" app:type="answer_call" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <cz.acrobits.softphone.widget.ActionButton android:id="@id/ignore_btn" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/bottom_sheet_button_height" android:layout_marginTop="@dimen/bottom_sheet_button_top_margin" android:layout_weight="1.0" android:contentDescription="@string/ignore" app:type="ignore_call" />
+            <cz.acrobits.softphone.widget.ActionButton android:id="@id/forward_btn" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/bottom_sheet_button_height" android:layout_marginTop="@dimen/bottom_sheet_button_top_margin" android:layout_weight="1.0" android:contentDescription="@string/lbl_forward_call" app:type="forward_call" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <cz.acrobits.softphone.widget.ActionButton android:id="@id/reject_btn" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="@dimen/bottom_sheet_button_height" android:layout_marginTop="@dimen/bottom_sheet_button_top_margin" android:layout_weight="0.5" android:contentDescription="@string/lbl_reject" app:type="reject_call" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/hangup_container" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <cz.acrobits.softphone.widget.ActionButton android:id="@id/hangup_btn" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/bottom_sheet_button_height" android:layout_marginTop="@dimen/bottom_sheet_button_top_margin" android:layout_weight="1.0" android:contentDescription="@string/lbl_end_call_cd" app:type="end_call" />
+            <cz.acrobits.softphone.widget.ActionButton android:id="@id/switch_btn" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/bottom_sheet_button_height" android:layout_marginTop="@dimen/bottom_sheet_button_top_margin" android:layout_weight="1.0" android:contentDescription="@string/lbl_switch_call" app:type="switch_call" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <cz.acrobits.softphone.widget.ActionButton android:id="@id/retry_btn" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="@dimen/bottom_sheet_button_height" android:layout_marginTop="@dimen/bottom_sheet_button_top_margin" android:layout_weight="0.5" android:contentDescription="@string/lbl_retry_call" app:type="retry_call" />
+            <cz.acrobits.softphone.widget.ActionButton android:id="@id/close_btn" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="@dimen/bottom_sheet_button_height" android:layout_marginTop="@dimen/bottom_sheet_button_top_margin" android:layout_weight="0.5" android:contentDescription="@string/lbl_close_call" app:type="close_call" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <cz.acrobits.softphone.widget.ActionButton android:id="@id/att_transfer_btn" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="@dimen/bottom_sheet_button_height" android:layout_marginTop="@dimen/bottom_sheet_button_top_margin" android:layout_weight="0.5" android:contentDescription="@string/lbl_transfer" app:type="transfer" />
+            <cz.acrobits.softphone.widget.ActionButton android:id="@id/cancel_transfer_btn" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="@dimen/bottom_sheet_button_height" android:layout_marginTop="@dimen/bottom_sheet_button_top_margin" android:layout_weight="0.5" android:contentDescription="@android:string/cancel" app:type="cancel_transfer" />
+        </LinearLayout>
+    </LinearLayout>
+</merge>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.cardview.widget.CardView android:id="@id/floating_speaker_root" android:layout_width="fill_parent" android:layout_height="fill_parent" app:cardCornerRadius="@dimen/chime_meeting_tile_radius" app:cardElevation="15.0dip">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentBottom="true">
+                <FrameLayout android:background="@color/chime_active_speaker_view_bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <ImageView android:layout_gravity="center" android:layout_width="45.0dip" android:layout_height="45.0dip" android:src="@drawable/ic_mic_unmute_chime" />
+                </FrameLayout>
+                <cz.acrobits.softphone.chime.data.VideoStreamView android:id="@id/floating_speaker_video_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <FrameLayout android:id="@id/floating_speaker_video_shadow" android:background="@drawable/chime_tile_bottom_shadow_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="-5.0dip" android:layout_alignTop="@id/floating_speaker_name_view" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintVertical_bias="1.0" />
+                <TextView android:textSize="@dimen/chime_meeting_medium_tile_text_size" android:ellipsize="end" android:id="@id/floating_speaker_name_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="15.0dip" android:maxLines="1" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:layout_marginStart="20.0dip" android:layout_marginEnd="20.0dip" style="@style/ChimeDefaultItemTxtStyle" />
+            </RelativeLayout>
+            <FrameLayout android:background="@drawable/chime_tile_highlight_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </androidx.cardview.widget.CardView>
+    </FrameLayout>
+</merge>

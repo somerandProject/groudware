@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/photo_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" android:contentDescription="@string/qd_photo" />
+    <RelativeLayout android:id="@id/infoConainer" android:padding="@dimen/back_to_call_padding" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="@dimen/back_to_call_text_size" android:textColor="@color/white_color" android:id="@id/text_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:textAllCaps="true" android:fontFamily="@string/font_regular" android:layout_alignParentEnd="true" />
+        <FrameLayout android:id="@id/callTimeContainer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="@dimen/back_to_call_timer_margin" android:layout_marginEnd="@dimen/back_to_call_timer_margin" android:layout_toStartOf="@id/text_view">
+            <Chronometer android:textSize="@dimen/back_to_call_text_size" android:textColor="@color/white_color" android:id="@id/call_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@string/font_regular" />
+            <TextView android:textSize="@dimen/back_to_call_text_size" android:textColor="@color/white_color" android:id="@id/hold_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@string/font_regular" />
+        </FrameLayout>
+        <TextView android:textSize="@dimen/back_to_call_text_size" android:textColor="@color/white_color" android:ellipsize="end" android:id="@id/name_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:layout_centerVertical="true" android:fontFamily="@string/font_regular" android:textAlignment="viewStart" android:layout_toStartOf="@id/callTimeContainer" />
+    </RelativeLayout>
+</FrameLayout>

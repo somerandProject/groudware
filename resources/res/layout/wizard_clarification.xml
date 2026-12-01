@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" style="@style/WizardColors"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/title" android:text="" style="@style/WizardPermTitle" />
+    <TextView android:id="@id/description" android:layout_height="0.0dip" android:text="" android:layout_weight="1.0" style="@style/WizardPermText" />
+    <LinearLayout android:orientation="horizontal" android:background="@color/white_color" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/left" android:background="@color/white_color" android:text="@string/wizard_continue" android:layout_weight="1.0" style="@style/WizardPermButton" />
+        <Button android:id="@id/right" android:background="@color/white_color" android:text="@string/retry" android:layout_weight="1.0" style="@style/WizardPermButton" />
+    </LinearLayout>
+</LinearLayout>

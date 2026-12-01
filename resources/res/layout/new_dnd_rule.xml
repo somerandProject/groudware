@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:background="#ffefeff5" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="#ffefeff5" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/ToolbarPopup" android:id="@id/toolbar" android:tag="toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="?android:actionBarSize" android:elevation="4.0dip" app:popupTheme="@style/ToolbarPopup">
+            <TextView android:layout_gravity="end" android:id="@id/txt_add_rule" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/add" android:layout_marginEnd="10.0dip" android:layout_alignParentEnd="true" style="@style/SettingsSliderText" />
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end" android:id="@id/delete_items" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:onClick="onDeleteContactsClicked" android:layout_marginEnd="20.0dip" android:layout_alignParentEnd="true" app:srcCompat="@drawable/ic_delete_24dp" />
+        </androidx.appcompat.widget.Toolbar>
+        <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <RelativeLayout android:background="@color/settings_background_color" android:paddingTop="15.0dip" android:paddingBottom="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip">
+                    <TextView android:textColor="@color/secondary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/enabled" android:layout_alignParentStart="true" style="@style/SettingsSliderText" />
+                    <androidx.appcompat.widget.SwitchCompat android:layout_gravity="end" android:id="@id/dnd_rule_enabled_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="10.0dip" android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+                <LinearLayout android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+                    <TextView android:textColor="#ff6d6d72" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/time" style="@style/SettingsSliderText" />
+                </LinearLayout>
+                <RelativeLayout android:id="@id/add_dnd_interval_container" android:background="@color/settings_background_color" android:paddingTop="15.0dip" android:paddingBottom="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip">
+                    <TextView android:textColor="@color/secondary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/interval" android:layout_alignParentStart="true" style="@style/SettingsSliderText" />
+                    <TextView android:textColor="@color/secondary_text_color" android:layout_gravity="end" android:id="@id/interval_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/all_day" android:layout_marginEnd="10.0dip" android:layout_alignParentEnd="true" style="@style/SettingsSliderText" />
+                </RelativeLayout>
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+                    <TextView android:textColor="#ff6d6d72" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/weekdays" android:layout_marginEnd="10.0dip" style="@style/SettingsSliderText" />
+                </LinearLayout>
+                <cz.acrobits.widget.DaysSelectorLayout android:id="@id/days_selector" android:background="@color/settings_background_color" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+                    <TextView android:textColor="#ff6d6d72" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/unknown_contacts" style="@style/SettingsSliderText" />
+                </LinearLayout>
+                <RelativeLayout android:background="@color/settings_background_color" android:paddingTop="15.0dip" android:paddingBottom="15.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip">
+                    <TextView android:textColor="@color/secondary_text_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/unknown_contacts" android:layout_alignParentStart="true" style="@style/SettingsSliderText" />
+                    <androidx.appcompat.widget.SwitchCompat android:layout_gravity="end" android:id="@id/unknown_contact_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="10.0dip" android:layout_alignParentEnd="true" />
+                </RelativeLayout>
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+                    <TextView android:textColor="#ff6d6d72" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/contacts" style="@style/SettingsSliderText" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:background="@color/settings_background_color" android:paddingTop="15.0dip" android:paddingBottom="0.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip">
+                    <TextView android:textColor="@android:color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/add_new" android:onClick="onAddNewPhoneNumberClicked" style="@style/SettingsSliderText" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/contacts_listview" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+                    <TextView android:textColor="#ff6d6d72" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/comment" style="@style/SettingsSliderText" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:background="@color/settings_background_color" android:paddingTop="15.0dip" android:paddingBottom="0.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip">
+                    <EditText android:textColor="@android:color/black" android:id="@id/edittext_comment" android:nextFocusLeft="@id/edittext_comment" android:nextFocusUp="@id/edittext_comment" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/add_comment_for_this_rule" android:maxLines="1" android:lines="1" android:inputType="text" style="@style/SettingsSliderText" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

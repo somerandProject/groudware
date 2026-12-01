@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/media_container" android:background="@android:color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:gui="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/video_container" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <VideoView android:layout_gravity="center" android:id="@id/video_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:layout_gravity="center" android:id="@id/play_view" android:background="@drawable/play_video_btn_bg" android:layout_width="56.0dip" android:layout_height="56.0dip" android:contentDescription="@string/play" gui:srcCompat="@drawable/ic_play_arrow_24px" />
+    </FrameLayout>
+    <cz.acrobits.softphone.widget.CropableImageView android:id="@id/image_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true" android:contentDescription="@string/contact_image" />
+</merge>

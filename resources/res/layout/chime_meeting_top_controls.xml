@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/meeting_group_layout" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/group_button" android:layout_width="@dimen/chime_meeting_top_btn_bg_width" android:layout_height="@dimen/chime_meeting_top_btn_bg_height" app:backgroundTint="@color/chime_meeting_top_btn_selected_color" app:theme="@style/ChimeMeetingTopButtonTheme" style="@style/ChimeMeetingTopButtonStyle" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/meeting_grid_layout" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/grid_button" android:layout_width="@dimen/chime_meeting_top_btn_bg_width" android:layout_height="@dimen/chime_meeting_top_btn_bg_height" app:backgroundTint="@color/chime_meeting_top_btn_selected_color" app:theme="@style/ChimeMeetingTopButtonTheme" style="@style/ChimeMeetingTopButtonStyle" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/speaker_view_layout" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/speaker_view_button" android:layout_width="@dimen/chime_meeting_top_btn_bg_width" android:layout_height="@dimen/chime_meeting_top_btn_bg_height" app:backgroundTint="@color/chime_meeting_top_btn_selected_color" app:theme="@style/ChimeMeetingTopButtonTheme" style="@style/ChimeMeetingTopButtonStyle" />
+    </FrameLayout>
+    <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/chat_layout" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/chat_button" android:layout_width="@dimen/chime_meeting_top_btn_bg_width" android:layout_height="@dimen/chime_meeting_top_btn_bg_height" app:backgroundTint="@color/chime_meeting_top_btn_selected_color" app:theme="@style/ChimeMeetingTopButtonTheme" style="@style/ChimeMeetingTopButtonStyle" />
+    </FrameLayout>
+</LinearLayout>

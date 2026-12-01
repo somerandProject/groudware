@@ -1,0 +1,39 @@
+package com.google.common.util.concurrent;
+
+import java.util.concurrent.AbstractExecutorService;
+import java.util.concurrent.Callable;
+import java.util.concurrent.Future;
+import java.util.concurrent.RunnableFuture;
+
+@ElementTypesAreNonnullByDefault
+public abstract class AbstractListeningExecutorService extends AbstractExecutorService implements ListeningExecutorService {
+    @Override
+    public Future submit(Runnable runnable, @ParametricNullness Object obj) {
+        return submit(runnable, (Runnable) obj);
+    }
+
+    @Override
+    protected final <T> RunnableFuture<T> newTaskFor(Runnable runnable, @ParametricNullness T t) {
+        return TrustedListenableFutureTask.create(runnable, t);
+    }
+
+    @Override
+    protected final <T> RunnableFuture<T> newTaskFor(Callable<T> callable) {
+        return TrustedListenableFutureTask.create(callable);
+    }
+
+    @Override
+    public ListenableFuture<?> submit(Runnable runnable) {
+        return (ListenableFuture) super.submit(runnable);
+    }
+
+    @Override
+    public <T> ListenableFuture<T> submit(Runnable runnable, @ParametricNullness T t) {
+        return (ListenableFuture) super.submit(runnable, (Runnable) t);
+    }
+
+    @Override
+    public <T> ListenableFuture<T> submit(Callable<T> callable) {
+        return (ListenableFuture) super.submit((Callable) callable);
+    }
+}

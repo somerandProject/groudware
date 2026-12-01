@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/cancel_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="20.0dip" app:srcCompat="@drawable/ic_chime_cancel" />
+    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <TextView android:id="@id/name_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="22.0dip" android:layout_marginBottom="18.0dip" style="@style/ChimeMeetingInfoNameStyle" />
+            <cz.acrobits.softphone.chime.widget.ChimeInfoView android:id="@id/meeting_id_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="6.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:infoViewBgTint="@color/chime_meeting_info_item_bg_color" app:secondaryText="@string/meeting_id" />
+            <cz.acrobits.softphone.chime.widget.ChimeInfoView android:id="@id/password_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" app:infoViewBgTint="@color/chime_meeting_info_item_bg_color" app:secondaryText="@string/password" />
+            <RelativeLayout android:id="@id/pstn_numbers_layout" android:background="@drawable/chime_edit_text_bg" android:padding="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" android:backgroundTint="@color/chime_meeting_info_item_bg_color">
+                <TextView android:id="@id/title_pstn_numbers_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/chime_meeting_setup_dial_in_numbers" android:layout_marginStart="3.0dip" style="@style/ChimeMeetingAuthorizedParticipantTextStyle" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/pstn_numbers_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dip" android:layout_below="@id/title_pstn_numbers_view" />
+            </RelativeLayout>
+            <cz.acrobits.softphone.chime.widget.ChimeInfoView android:id="@id/pstn_pin_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="16.0dip" android:layout_marginBottom="8.0dip" app:infoViewBgTint="@color/chime_meeting_info_item_bg_color" app:secondaryText="@string/chime_meeting_setup_dial_in_pin" />
+            <cz.acrobits.softphone.chime.widget.ChimeInfoView android:id="@id/pstn_password_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="16.0dip" android:layout_marginTop="8.0dip" app:infoViewBgTint="@color/chime_meeting_info_item_bg_color" app:secondaryText="@string/chime_meeting_setup_dial_in_password" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

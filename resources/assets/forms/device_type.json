@@ -1,0 +1,59 @@
+[
+    {
+        "@": "label",
+        "title": "@tablet_mode_description"
+    },
+    {
+        "@": "radio",
+        "key": "deviceType",
+        "options": [
+            {
+                "@": "radioOption",
+                "title": "@tablet",
+                "value": "Tablet"
+            },
+            {
+                "@": "radioOption",
+                "title": "@phone",
+                "value": "Phone"
+            }
+        ]
+    },
+    "separator",
+    {
+        "@": "group",
+        "items": [
+            {
+                "@" : "label",
+                "title" : "@tablet_mode_settings",
+                "icon": "@ic_tablet"
+            },
+            {
+                "@" : "switch",
+                "title" : "@speaker_on_tablet",
+                "description" : "@speaker_on_tablet_long",
+                "key" : "autoSpeakerOnTablet"
+            }
+        ],
+        "condition": {
+            "@": "match",
+            "key": "deviceType",
+            "value": "Tablet"
+        }
+    },
+    {
+        "@": "group",
+        "items": [
+            {
+                "@": "label",
+                "title": "@phone_mode_settings",
+                "icon": "@ic_phone"
+            }
+        ],
+        "condition": {
+            "@": "match",
+            "key": "deviceType",
+            "value": "Phone"
+        }
+    }
+]

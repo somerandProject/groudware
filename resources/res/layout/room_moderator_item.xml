@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/remove_moderator" android:layout_width="@dimen/chime_meeting_add_moderator_btn_size" android:layout_height="@dimen/chime_meeting_add_moderator_btn_size" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true" app:backgroundTint="@android:color/transparent" app:icon="@drawable/ic_chime_remove" app:theme="@style/ChimeMeetingRemoveModeratorButtonTheme" style="@style/ChimeMeetingRemoveModeratorButtonTheme" />
+    <TextView android:id="@id/name_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="16.0dip" android:layout_marginEnd="10.0dip" android:layout_toStartOf="@id/remove_moderator" style="@style/ChimeMeetingModeratorItemTextStyle" />
+</RelativeLayout>

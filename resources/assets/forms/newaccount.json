@@ -1,0 +1,35 @@
+[
+    {
+        "@" : "input",
+        "title" : "@form_account_title",
+        "key" : "title",
+         "validator" : "required"
+    },
+    {
+        "@" : "input",
+        "title" : "@form_account_username",
+        "key" : "username",
+        "validator" : "required"
+    },
+    {
+        "@" : "input",
+        "title" : "@form_account_password",
+        "type" : "password",
+        "key" : "password"
+    },
+    {
+        "@" : "input",
+        "title" : "@form_account_domain",
+        "type" : "url",
+        "key" : "host",
+        "validator" : "required"
+    },
+    {
+        "@" : "label",
+        "title" : "@form_account_advanced",
+        "action" : {
+            "@" : "form",
+            "name" : "advanced"
+        }
+    }
+]

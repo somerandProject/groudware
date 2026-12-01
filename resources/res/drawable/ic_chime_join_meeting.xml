@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="32.0dip" android:width="32.0dip" android:viewportWidth="32.0" android:viewportHeight="32.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/chime_start_meeting_stroke_color" android:pathData="M16,5.3333C10.1116,5.3333 5.3333,10.1116 5.3333,16C5.3333,21.8884 10.1116,26.6667 16,26.6667C21.8883,26.6667 26.6666,21.8884 26.6666,16C26.6666,10.1116 21.8883,5.3333 16,5.3333ZM2.6666,16C2.6666,8.6389 8.6389,2.6667 16,2.6667C23.3611,2.6667 29.3333,8.6389 29.3333,16C29.3333,23.3611 23.3611,29.3333 16,29.3333C8.6389,29.3333 2.6666,23.3611 2.6666,16Z" android:fillType="evenOdd" />
+    <path android:fillColor="@color/chime_start_meeting_stroke_color" android:pathData="M20.3556,16.7333L14.9667,20.7722C14.3611,21.2277 13.5,20.7944 13.5,20.0388V11.961C13.5,11.2055 14.3611,10.7722 14.9667,11.2277L20.3556,15.2666C20.8444,15.6333 20.8444,16.3666 20.3556,16.7333Z" android:fillType="evenOdd" />
+</vector>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:ellipsize="end" android:id="@id/account_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" app:layout_constrainedWidth="true" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/SettingsHeaderText" />
+    <Button android:id="@id/test_immediate_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:text="@string/form_push_test_immediate" app:layout_constraintEnd_toStartOf="@id/test_delayed_button" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/account_name" style="@style/SettingsButton" />
+    <Button android:id="@id/test_delayed_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:text="@string/form_push_test_delayed" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/test_immediate_button" app:layout_constraintTop_toBottomOf="@id/account_name" style="@style/SettingsButton" />
+</androidx.constraintlayout.widget.ConstraintLayout>

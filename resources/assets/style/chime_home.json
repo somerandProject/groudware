@@ -1,0 +1,13 @@
+{
+  "@fragment" : "cz.acrobits.softphone.chime.fragment.ChimeFragment",
+  "rules" : [
+    {
+      "@id" : "home_main_view",
+      "background" : "@background_a"
+    },
+    {
+      "@id" : "video_conference",
+      "color" : "@foreground_highlited_a"
+    }
+  ]
+}

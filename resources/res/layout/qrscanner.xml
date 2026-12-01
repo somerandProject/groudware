@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/qr_scanner_root" android:background="@android:color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/qrcode_preview_container" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <ImageView android:layout_gravity="end" android:id="@id/btn_gallery" android:layout_width="36.0dip" android:layout_height="36.0dip" android:layout_marginTop="8.0dip" android:contentDescription="@string/gallery" android:layout_marginEnd="62.0dip" app:srcCompat="@drawable/attachment_gallery" />
+    <FrameLayout android:layout_gravity="center" android:id="@id/qr_scanner_indicator" android:background="#50d32f2f" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <View android:background="#ffd32f2f" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_margin="2.0dip" />
+    </FrameLayout>
+</FrameLayout>

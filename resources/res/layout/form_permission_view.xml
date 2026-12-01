@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/permission_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="auto" />
+    <TextView android:id="@id/permission_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="20.0dip" android:layout_toStartOf="@id/permission_switch" android:layout_toEndOf="@id/permission_icon" style="@style/PermissionMainText" />
+    <Button android:id="@id/permission_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="0.0dip" android:minHeight="0.0dip" android:text="@string/grant" android:contentDescription="@string/grant" android:layout_alignParentEnd="true" style="@style/PermissionGrantButton" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/permission_granted" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" app:srcCompat="@drawable/ic_done_black_24px" />
+    <TextView android:id="@id/permission_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/permission_title" android:layout_marginStart="20.0dip" android:layout_toStartOf="@id/permission_switch" android:layout_toEndOf="@id/permission_icon" style="@style/PermissionSecondaryText" />
+</RelativeLayout>

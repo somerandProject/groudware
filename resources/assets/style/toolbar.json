@@ -1,0 +1,14 @@
+[
+    {
+        "@tag" : "toolbar",
+        "background" : "@toolbar_background"
+    },
+    {
+        "@id" : "toolbar",
+        "rules" : {
+            "#" : "This applies the color to all subviews",
+            "color" : "@toolbar",
+            "tint" : "@toolbar"
+        }
+    }
+]

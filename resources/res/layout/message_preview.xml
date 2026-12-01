@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardElevation="1.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/preview_layout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ProgressBar android:layout_gravity="center_vertical" android:id="@id/message_preview_progress" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_margin="10.0dip" />
+        <TextView android:ellipsize="end" android:layout_gravity="center_vertical" android:id="@id/message_preview_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="100.0dip" android:maxLines="1" />
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <androidx.cardview.widget.CardView android:tag="message_preview_attachment_container3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/attachment_preview_margin" android:layout_marginBottom="@dimen/attachment_preview_margin" android:layout_marginStart="40.0dip" android:layout_marginEnd="@dimen/attachment_preview_margin" app:cardElevation="2.0dip">
+                <ImageView android:id="@id/message_preview_attachment3" android:tag="message_preview_attachment3" android:layout_width="@dimen/attachment_preview_size" android:layout_height="@dimen/attachment_preview_size" android:scaleType="centerCrop" />
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:tag="message_preview_attachment_container2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/attachment_preview_margin" android:layout_marginBottom="@dimen/attachment_preview_margin" android:layout_marginStart="30.0dip" android:layout_marginEnd="@dimen/attachment_preview_margin" app:cardElevation="2.0dip">
+                <ImageView android:id="@id/message_preview_attachment2" android:tag="message_preview_attachment2" android:layout_width="@dimen/attachment_preview_size" android:layout_height="@dimen/attachment_preview_size" android:scaleType="centerCrop" />
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:tag="message_preview_attachment_container1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/attachment_preview_margin" android:layout_marginBottom="@dimen/attachment_preview_margin" android:layout_marginStart="20.0dip" android:layout_marginEnd="@dimen/attachment_preview_margin" app:cardElevation="3.0dip">
+                <ImageView android:id="@id/message_preview_attachment1" android:tag="message_preview_attachment1" android:layout_width="@dimen/attachment_preview_size" android:layout_height="@dimen/attachment_preview_size" android:scaleType="centerCrop" />
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:tag="message_preview_attachment_container0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/attachment_preview_margin" app:cardElevation="4.0dip">
+                <ImageView android:id="@id/message_preview_attachment0" android:tag="message_preview_attachment0" android:layout_width="@dimen/attachment_preview_size" android:layout_height="@dimen/attachment_preview_size" android:scaleType="centerCrop" />
+            </androidx.cardview.widget.CardView>
+        </FrameLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

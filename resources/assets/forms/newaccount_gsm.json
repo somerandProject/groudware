@@ -1,0 +1,33 @@
+[
+  {
+    "@": "input",
+    "title": "@form_account_title",
+    "key": "title"
+  },
+  {
+    "@": "label",
+    "title": "@number_rewriting",
+    "action": {
+      "@": "form",
+      "type": "numberRewriting"
+    }
+  },
+  {
+    "@": "label",
+    "title": "@web_callback",
+    "description": "@web_callback_des",
+    "action" : {
+      "@" : "form",
+      "name" : "web_callback"
+    }
+  },
+  {
+    "@": "label",
+    "title": "@call_through",
+    "description": "@call_through_des",
+    "action" : {
+      "@" : "form",
+      "name" : "call_through"
+    }
+  }
+]

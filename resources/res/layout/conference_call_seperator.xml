@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/list_item_divider_color" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <cz.acrobits.softphone.widget.DontPressWithParentTextView android:id="@id/conference_seperator" android:background="@color/call_screen_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

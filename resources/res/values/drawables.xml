@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="drawable" name="about_background">@drawable/about_background_layerlist</item>
+    <item type="drawable" name="about_logo">@drawable/splash_logo</item>
+    <item type="drawable" name="call_dialog_btn_background">#11000000</item>
+    <item type="drawable" name="call_keypad_0">@drawable/key_0</item>
+    <item type="drawable" name="call_keypad_1">@drawable/key_1</item>
+    <item type="drawable" name="call_keypad_2">@drawable/key_2</item>
+    <item type="drawable" name="call_keypad_3">@drawable/key_3</item>
+    <item type="drawable" name="call_keypad_4">@drawable/key_4</item>
+    <item type="drawable" name="call_keypad_5">@drawable/key_5</item>
+    <item type="drawable" name="call_keypad_6">@drawable/key_6</item>
+    <item type="drawable" name="call_keypad_7">@drawable/key_7</item>
+    <item type="drawable" name="call_keypad_8">@drawable/key_8</item>
+    <item type="drawable" name="call_keypad_9">@drawable/key_9</item>
+    <item type="drawable" name="call_keypad_hash">@drawable/key_hash</item>
+    <item type="drawable" name="call_keypad_star">@drawable/key_star</item>
+    <item type="drawable" name="contact_edit">@drawable/ic_mode_edit_white_24px</item>
+    <item type="drawable" name="flag_bes">@drawable/flag_ned</item>
+    <item type="drawable" name="icon_notification">@mipmap/icon</item>
+    <item type="drawable" name="material_ic_keyboard_arrow_next_black_24dp">@drawable/material_ic_keyboard_arrow_right_black_24dp</item>
+    <item type="drawable" name="material_ic_keyboard_arrow_previous_black_24dp">@drawable/material_ic_keyboard_arrow_left_black_24dp</item>
+    <item type="drawable" name="notification_template_icon_bg">#3333b5e5</item>
+    <item type="drawable" name="notification_template_icon_low_bg">#0cffffff</item>
+</resources>

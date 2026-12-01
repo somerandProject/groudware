@@ -1,0 +1,9 @@
+{
+    "background" : "#ECEFF1",
+    "main_text" : "#000000",
+    "status_registered":"@status_registered_color",
+    "status_error":"@status_error_color",
+    "status_idle":"@status_idle_color",
+    "status_forwarding" :"@status_forwarding_color",
+    "action_button_background":"#009788"
+}

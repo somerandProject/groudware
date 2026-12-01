@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dip" android:width="24.0dip" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="@color/chime_meeting_recording_indicator_color" android:pathData="M12.0024 6.76172C14.8965 6.76172 17.243 9.10746 17.243 12.0024C17.243 14.8965 14.8973 17.243 12.0024 17.243C9.10827 17.243 6.76172 14.8973 6.76172 12.0024C6.76172 9.10827 9.10746 6.76172 12.0024 6.76172Z" />
+</vector>

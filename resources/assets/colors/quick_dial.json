@@ -1,0 +1,8 @@
+{
+    "quick_dial_title" : "@main_text",
+    "busy_lamp_busy":"#5aad4b",
+    "busy_lamp_available":"#788caa",
+    "busy_lamp_ringing":"#ffa220",
+    "busy_lamp_error":"#ff343d",
+    "busy_lamp_background":"none"
+}

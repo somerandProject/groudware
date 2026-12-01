@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/home_main_view" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:id="@id/content_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.google.android.material.bottomappbar.BottomAppBar android:layout_gravity="bottom" android:id="@id/bottom_appbar" android:layout_width="fill_parent" android:layout_height="@dimen/chime_bottom_app_bar_height" app:backgroundTint="@color/chime_meeting_home_bottom_bar_color" app:hideOnScroll="false" app:layout_scrollFlags="scroll|enterAlways" app:theme="@style/BottomBarTheme">
+            <com.google.android.material.bottomnavigation.BottomNavigationView android:layout_gravity="bottom" android:id="@id/navigation_view" android:background="@drawable/ic_chime_home_navigation_bg" android:layout_width="fill_parent" android:layout_height="@dimen/chime_navigation_bar_height" android:paddingEnd="16.0dip" app:itemIconSize="20.0dip" app:itemIconTint="@drawable/ic_chime_home_item_color_selector" app:labelVisibilityMode="auto" app:menu="@menu/chime_home_menu" />
+        </com.google.android.material.bottomappbar.BottomAppBar>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <FrameLayout android:id="@id/fragment_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

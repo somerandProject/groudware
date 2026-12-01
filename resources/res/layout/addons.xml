@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/toolbar" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:id="@id/content" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/security" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/security" style="?settingsGroupNameText" />
+                <TextView android:id="@id/zrtp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/zrtp_for_outgoing_calls" android:onClick="onZrtpClicked" style="?settingsTitleTextStyle" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/restore" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <include android:layout_width="fill_parent" android:layout_height="1.0dip" layout="@layout/divider" />
+                <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/lbl_restore_addon" android:contentDescription="@string/lbl_restore_addon" style="?settingsGroupNameText" />
+                <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/lbl_restore_via_google" android:onClick="onRestoreGoogleClicked" android:contentDescription="@string/lbl_restore_via_google" style="?settingsTitleTextStyle" />
+                <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/lbl_restore_desc" android:contentDescription="@string/lbl_restore_desc" style="?settingsDescriptionTextStyle" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

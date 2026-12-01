@@ -1,0 +1,27 @@
+package androidx.camera.core.internal;
+
+import androidx.camera.core.UseCase;
+import androidx.camera.core.impl.Config;
+import androidx.camera.core.impl.ReadableConfig;
+
+public interface UseCaseEventConfig extends ReadableConfig {
+    public static final Config.Option<UseCase.EventCallback> OPTION_USE_CASE_EVENT_CALLBACK = Config.Option.create("camerax.core.useCaseEventCallback", UseCase.EventCallback.class);
+
+    public interface Builder<B> {
+        B setUseCaseEventCallback(UseCase.EventCallback eventCallback);
+    }
+
+    UseCase.EventCallback getUseCaseEventCallback();
+
+    UseCase.EventCallback getUseCaseEventCallback(UseCase.EventCallback valueIfMissing);
+
+    public final class CC {
+        public static UseCase.EventCallback $default$getUseCaseEventCallback(UseCaseEventConfig _this, UseCase.EventCallback valueIfMissing) {
+            return (UseCase.EventCallback) _this.retrieveOption(UseCaseEventConfig.OPTION_USE_CASE_EVENT_CALLBACK, valueIfMissing);
+        }
+
+        public static UseCase.EventCallback $default$getUseCaseEventCallback(UseCaseEventConfig _this) {
+            return (UseCase.EventCallback) _this.retrieveOption(UseCaseEventConfig.OPTION_USE_CASE_EVENT_CALLBACK);
+        }
+    }
+}

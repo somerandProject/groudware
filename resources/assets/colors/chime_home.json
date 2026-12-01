@@ -1,0 +1,5 @@
+{
+  "background_a" : "@chime_home_bg",
+  "input_background_a" : "@chime_meetingid_bg_color",
+  "foreground_highlited_a":"@chime_video_conf_txt_color"
+}

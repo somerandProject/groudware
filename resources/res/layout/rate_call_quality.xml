@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/toolbar" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="16.0dip" android:text="@string/call_quality_rate_text" style="@style/CallRateTextStyle" />
+    <RatingBar android:layout_gravity="center_horizontal" android:id="@id/call_rating_bar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="16.0dip" android:numStars="5" android:rating="0.0" android:stepSize="1.0" style="@style/CallRatingBar" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="16.0dip" android:text="@string/comment_and_suggestion" style="@style/CallRateTextStyle" />
+    <EditText android:textSize="15.0sp" android:gravity="top" android:id="@id/call_rating_text_msg" android:background="@drawable/rate_call_text_bg" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/feedback_suggestions_hint" android:lines="6" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" style="@style/CallRateTextStyle" />
+</LinearLayout>

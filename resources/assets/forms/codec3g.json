@@ -1,0 +1,299 @@
+[
+    {
+        "@" : "codec",
+        "minCount" : "1",
+        "titleEnabled" : "@enabled_codecs",
+        "titleDisabled" : "@disabled_codecs",
+        "description" : "@drag_drop_between",
+	    "key" : "codecOrder3G"
+    },
+    {
+        "@" : "select",
+        "title" : "@packet_time",
+        "key" : "ptime3G",
+        "options" : [
+            {
+                "title" : "10ms",
+                "value" : "10"
+            },
+            {
+                "title" : "20ms",
+                "value" : "20"
+            },
+            {
+                "title" : "30ms",
+                "value" : "30"
+            },
+            {
+                "title" : "40ms",
+                "value" : "40"
+            },
+            {
+                "title" : "50ms",
+                "value" : "50"
+            },
+            {
+                "title" : "60ms",
+                "value" : "60"
+            },
+            {
+                "title" : "80ms",
+                "value" : "80"
+            }
+        ,
+            {
+                "title" : "100ms",
+                "value" : "100"
+            }
+        ]
+    },
+    {
+        "@" : "switch",
+        "title" : "@force_packet_time",
+        "description" : "@higher_packet_times",
+        "key" : "forcePtime3G"
+    },
+    {
+        "@" : "switch",
+        "title" : "@honor_remote_codecs",
+        "description" : "@honor_remote_codecs_long",
+        "key" : "honorTheirCodecList3G"
+    },
+    {
+        "@": "group",
+        "title": "@opus_options",
+        "condition" : {
+            "@" : "match",
+            "key" : "codecOrder3G",
+            "method" : {
+                "@" : "contains",
+                "value" : "103"
+            }
+        },
+        "description": "@opus_option_footer",
+        "items": [
+            {
+                "@" : "select",
+                "title" : "@opus_class",
+                "key" : "opusOptions3G.class",
+                "options" : [
+                    {
+                        "title" : "Fullband",
+                        "value" : "fb"
+                    },
+                    {
+                        "title" : "Wideband",
+                        "value" : "wb"
+                    },
+                    {
+                        "title" : "Narrowband",
+                        "value" : "nb"
+                    },
+                    {
+                        "title" : "Custom",
+                        "value" : "custom"
+                    }
+                ]
+            },
+            {
+                "@" : "select",
+                "title" : "@bandwidth",
+                "key" : "opusOptions3G.bandwidth",
+                "condition" : {
+                    "@" : "match",
+                    "key" : "opusOptions3G.class",
+                    "value" : "custom"
+                },
+                "options" : [
+                    {
+                        "title" : "Fullband",
+                        "value" : "fb"
+                    },
+                    {
+                        "title" : "Wideband",
+                        "value" : "wb"
+                    },
+                    {
+                        "title" : "Narrowband",
+                        "value" : "nb"
+                    }
+                ]
+            },
+            {
+                "@" : "select",
+                "title" : "@complexity",
+                "key" : "opusOptions3G.complexity",
+                "condition" : {
+                    "@" : "match",
+                    "key" : "opusOptions3G.class",
+                    "value" : "custom"
+                },
+                "options" : [
+                    {
+                        "title" : "Default",
+                        "value" : ""
+                    },
+                    {
+                        "title" : "0 (lowest)",
+                        "value" : "0"
+                    },
+                    {
+                        "title" : "1",
+                        "value" : "1"
+                    },
+                    {
+                        "title" : "2",
+                        "value" : "2"
+                    },
+                    {
+                        "title" : "3",
+                        "value" : "3"
+                    },
+                    {
+                        "title" : "4",
+                        "value" : "4"
+                    },
+                    {
+                        "title" : "5",
+                        "value" : "5"
+                    },
+                    {
+                        "title" : "6",
+                        "value" : "6"
+                    },
+                    {
+                        "title" : "7",
+                        "value" : "7"
+                    },
+                    {
+                        "title" : "8",
+                        "value" : "8"
+                    },
+                    {
+                        "title" : "9",
+                        "value" : "9"
+                    },
+                    {
+                        "title" : "10",
+                        "value" : "10"
+                    }
+                ]
+            },
+            {
+                "@" : "input",
+                "title" : "@bitrate",
+                "type" : "number",
+                "condition" : {
+                    "@" : "match",
+                    "key" : "opusOptions3G.class",
+                    "value" : "custom"
+                },
+                "key" : "opusOptions3G.bitrate"
+            },
+            {
+                "@" : "switch",
+                "title" : "@dtx",
+                "condition" : {
+                    "@" : "match",
+                    "key" : "opusOptions3G.class",
+                    "value" : "custom"
+                },
+                "key" : "opusOptions3G.dtx"
+            },
+            {
+                "@" : "switch",
+                "title" : "@vbr",
+                "condition" : {
+                    "@" : "match",
+                    "key" : "opusOptions3G.class",
+                    "value" : "custom"
+                },
+                "key" : "opusOptions3G.vbr"
+            },
+            {
+                "@" : "switch",
+                "title" : "@fec",
+                "condition" : {
+                    "@" : "match",
+                    "key" : "opusOptions3G.class",
+                    "value" : "custom"
+                },
+                "key" : "opusOptions3G.fec"
+            },
+            {
+                "@" : "input",
+                "title" : "@expected_packet_loss",
+                "type" : "number",
+                "key" : "opusOptions3G.expectedPacketLoss",
+                "condition" : {
+                    "@" : "and",
+                    "operands" : [
+                        {
+                            "@": "match",
+                            "key": "opusOptions3G.class",
+                            "value": "custom"
+                        },
+                        {
+                            "@": "match",
+                            "key": "opusOptions3G.fec",
+                            "value": "1"
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@g722_options",
+        "condition" : {
+            "@" : "match",
+            "key" : "codecOrder3G",
+            "method" : {
+                "@" : "contains",
+                "value" : "9"
+            }
+        },
+        "description": "@g722_option_footer",
+        "items": [
+            {
+                "@" : "select",
+                "title" : "@g722_implementation",
+                "key" : "g722Options3G.implementation",
+                "options" : [
+                    {
+                        "title" : "Modernized reference",
+                        "value" : "ReferenceModernized"
+                    },
+                    {
+                        "title" : "Reference",
+                        "value" : "Reference"
+                    },
+                    {
+                        "title" : "Original",
+                        "value" : "Original"
+                    }
+                ]
+            },
+            {
+                "@" : "select",
+                "title" : "@g722_shift_value",
+                "key" : "g722Options3G.shiftValue",
+                "options" : [
+                    {
+                        "title" : "16bit (codec technical maximum)",
+                        "value" : 0
+                    },
+                    {
+                        "title" : "15bit (older app version compatible)",
+                        "value" : 1
+                    },
+                    {
+                        "title" : "14bit (official codec range)",
+                        "value" : 2
+                    }
+                ]
+            }
+        ]
+    }
+]

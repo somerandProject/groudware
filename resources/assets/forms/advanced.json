@@ -1,0 +1,519 @@
+[
+    {
+        "@" : "select",
+        "title" : "@incoming_calls",
+        "key" : "icm",
+        "condition" : {
+            "@" : "supportGooglePlay",
+            "negate" : false
+        },
+        "options" : [
+            {
+                "title" : "@icm_use_global",
+                "value" : "auto"
+            },
+            {
+                "title" : "@icm_push",
+                "value" : "push"
+            },
+            {
+                "title" : "@icm_standard",
+                "value" : "keepAwake"
+            },
+            {
+                "title" : "@icm_off",
+                "value" : "off"
+            }
+        ]
+    },
+    {
+        "@" : "select",
+        "title" : "@incoming_calls",
+        "icon" : "@ic_incoming_calls",
+        "key" : "icm",
+        "condition" : {
+            "@" : "supportGooglePlay",
+            "negate" : true
+        },
+        "options" : [
+            {
+                "title" : "@icm_use_global",
+                "value" : "auto"
+            },
+            {
+                "title" : "@icm_standard",
+                "value" : "keepAwake"
+            },
+            {
+                "title" : "@icm_off",
+                "value" : "off"
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "items" : [
+            {
+                "@" : "label",
+                "title" : "@nat_traversal",
+                "action" : {
+                    "@" : "form",
+                    "name" : "nat_traversal"
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@proxy",
+                "key" : "proxy"
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "items" : [
+            {
+                "@" : "switch",
+                "title" : "@account_advanced_video",
+                "key" : "allowVideo"
+            },
+            {
+                "@" : "switch",
+                "title" : "@account_advanced_early_session",
+                "key" : "allowEarlySessionForIncomingCalls"
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@audio_codecs",
+        "items" : [
+            {
+                "@" : "label",
+                "title" : "@codecs_for_wifi",
+                "action" : {
+                    "@" : "form",
+                    "name" : "codec"
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@codecs_for_3g",
+                "condition" : {
+                    "@" : "hasCellularNetwork",
+                    "negate" : true
+                },
+                "action" : {
+                    "@" : "form",
+                    "name" : "codec3g"
+                }
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "condition" : {
+            "@": "match",
+            "key": "allowVideo",
+            "value": true
+        },
+        "title" : "@video_codecs",
+        "items" : [
+            {
+                "@" : "label",
+                "title" : "@video_codecs_for_wifi",
+                "action" : {
+                    "@" : "form",
+                    "name" : "video_codec"
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@video_codecs_for_3g",
+                "condition" : {
+                    "@" : "hasCellularNetwork",
+                    "negate" : true
+                },
+                "action" : {
+                    "@" : "form",
+                    "name" : "video_codec3g"
+                }
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@voice_mail_settings",
+        "condition": "businessApp",
+        "items" : [
+            {
+                "@" : "input",
+                "title" : "@vm_number",
+                "key" : "voiceMailNumber"
+            }
+        ]
+    },
+
+    {
+        "@" : "group",
+        "items" : [
+            {
+                "@" : "switch",
+                "title" : "@override_global_ssid_list",
+                "key" : "overrideGlobalSsidLists"
+            },
+            {
+                "@" : "permission",
+                "title" : "@location_permission_needed",
+                "description" : "@location_permission_needed_description",
+                "permission" : "android.permission.ACCESS_FINE_LOCATION",
+                "condition" : {
+                    "@": "match",
+                    "key": "overrideGlobalSsidLists",
+                    "value": true
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@allowed_ssid",
+                "key" : "allowedWifiSsids",
+                "condition" : {
+                    "@" : "match",
+                    "key" : "overrideGlobalSsidLists",
+                    "value" : true
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@disallowed_ssid",
+                "key" : "disallowedWifiSsids",
+                "condition" : {
+                    "@" : "match",
+                    "key" : "overrideGlobalSsidLists",
+                    "value" : true
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@auth_username",
+                "key" : "authUsername"
+            },
+            {
+                "@" : "input",
+                "title" : "@form_account_display_name",
+                "key" : "userDisplayName",
+                "type" : "name"
+            },
+            {
+                "@" : "switch",
+                "title" : "@outgoing_calls_registration",
+                "key" : "requiresRegistrationForOutgoingCalls"
+            },
+            {
+                "@" : "switch",
+                "title" : "@call_waiting",
+                "key" : "callWaiting",
+                "condition": "businessApp"
+            },
+            {
+                "@" : "select",
+                "title" : "@transport_protocol",
+                "key" : "transport",
+                "options" : [
+                    {
+                        "title" : "udp",
+                        "value" : "udp"
+                    },
+                    {
+                        "title" : "tcp",
+                        "value" : "tcp"
+                    },
+                    {
+                        "title" : "tls (sips)",
+                        "value" : "tls"
+                    },
+                    {
+                        "title" : "tls (sip)",
+                        "value" : "tls+sip:"
+                    }
+                ]
+            },
+
+            {
+                "@" : "label",
+                "title" : "@push_options",
+                "condition" : {
+                    "@" : "or",
+                    "operands" :
+                            [
+                                {
+                                    "@": "match",
+                                    "key": "icm",
+                                    "value": "push"
+                                },
+                                {
+                                    "@" : "and",
+                                    "operands" :
+                                            [
+                                                {
+                                                    "@": "match",
+                                                    "key": "icm",
+                                                    "value": "auto"
+                                                },
+                                                {
+                                                    "@": "prefKey",
+                                                    "key": "icm",
+                                                    "value": "push"
+                                                }
+                                            ]
+                                }
+                            ]
+                },
+                "action" : {
+                    "@" : "form",
+                    "name" : "push"
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@dtmf_mode",
+                "action" : {
+                    "@" : "form",
+                    "name" : "dtmf"
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@secure_calls",
+                "action" : {
+                    "@" : "form",
+                    "name" : "srtp"
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@number_rewriting",
+                "description": "@account_specific_rewriting_footer",
+                "action" : {
+                    "@" : "form",
+                    "type" : "numberRewriting"
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@call_forwarding",
+                "description": "@account_specific_forwarding_footer",
+                "action" : {
+                    "@" : "form",
+                    "name" : "callforwardingaccount"
+                },
+                "condition": "businessApp"
+            },
+            {
+                "@" : "label",
+                "title" : "@do_not_disturb",
+                "action" : {
+                    "@" : "form",
+                    "type" : "dndRules"
+                },
+                "condition": "businessApp"
+            },
+            {
+                "@" : "ringtone",
+                "title" : "@ringtone",
+                "description": "@account_specific_ringtones_footer",
+                "key" : "ringtones",
+                "condition": {
+                    "@": "callIntegration",
+                    "mode": "managed",
+                    "negate": true
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@ringtone",
+                "description": "@call_integration_enabled",
+                "condition": {
+                    "@": "callIntegration",
+                    "mode": "managed",
+                    "negate": false
+                }
+            },
+            {
+                "@" : "notification",
+                "title" : "@notifications",
+                "description": "@account_specific_texttones_footer",
+                "key" : "notificationTone"
+            },
+            {
+                "@" : "input",
+                "title" : "@expires",
+                "description": "@registration_period",
+                "key" : "expires",
+                "type" : "number"
+            },
+            {
+                "@" : "input",
+                "title" : "@subscription_expires",
+                "description": "@subscription_period",
+                "key" : "subscriptionExpires",
+                "type" : "number"
+            },
+            {
+                "@" : "input",
+                "title" : "@account_caller_id",
+                "key" : "userCallerId"
+            },
+            {
+                "@" : "select",
+                "title" : "@account_caller_id_method",
+                "description": "@account_caller_id_description",
+                "key" : "userCallerIdMethod",
+                "options" : [
+                    {
+                        "title": "@account_caller_id_from",
+                        "value": "from"
+                    },
+                    {
+                        "title": "@account_caller_id_ppi",
+                        "value": "ppi"
+                    },
+                    {
+                        "title": "@account_caller_id_pai",
+                        "value": "pai"
+                    },
+                    {
+                        "title": "@account_caller_id_rpid",
+                        "value": "rpid"
+                    }
+                ]
+            },
+            {
+                "@" : "label",
+                "title" : "@account_remote_contact",
+                "description": "@account_remote_contact_description",
+                "action" : {
+                    "@" : "form",
+                    "name" : "remote_contact"
+                }
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@dfks_group_name",
+        "items": [
+            {
+                "@" : "switch",
+                "title" : "@enabled",
+                "key" : "dfks"
+            }
+        ],
+        "condition": "businessApp"
+    },
+    {
+        "@": "group",
+        "title": "@account_message",
+        "condition": "businessApp",
+        "items": [
+            {
+                "@" : "switch",
+                "title" : "@account_message_simple",
+                "description" : "@account_message_simple_description",
+                "key" : "allowMessage"
+            },
+            {
+                "@" : "switch",
+                "title" : "@account_message_composing",
+                "description" : "@account_message_composing_description",
+                "key" : "isComposingRefreshInterval",
+                "values" : [ "0", "10" ],
+                "condition" : {
+                    "@": "match",
+                    "key": "allowMessage",
+                    "value": true
+                }
+            },
+            {
+                "@" : "switch",
+                "title" : "@account_disposition_notification",
+                "description" : "@account_disposition_notification_description",
+                "key" : "enableDispositionNotifications",
+                "condition" : {
+                    "@": "match",
+                    "key": "allowMessage",
+                    "value": true
+                }
+            }
+        ]
+    },
+    {
+        "@" : "switch",
+        "title" : "@account_advanced_display_calls_elsewhere",
+        "description" : "@account_advanced_display_calls_elsewhere_description",
+        "key" : "saveAndNotifyCallsAnsweredElseWhere",
+        "condition": "businessApp"
+    },
+    {
+        "@": "group",
+        "title": "@custom_web_services",
+        "items": [
+            {
+                "@" : "label",
+                "title" : "@web_services",
+                "description": "@allows_you_to_use",
+                "action" : {
+                    "@" : "form",
+                    "name" : "webServices"
+                }
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "@web_callback",
+        "condition" : {
+            "@" : "match",
+            "key" : "isWebCallbackPossible",
+            "value" : true
+        },
+        "items": [
+            {
+                "@" : "input",
+                "title" : "@callback_number",
+                "description": "@web_callback_footer",
+                "key" : "callbackNumber"
+            }
+        ]
+    },
+    {
+        "@": "group",
+        "title": "",
+        "items": [
+            {
+                "@" : "label",
+                "title" : "@auto_answer",
+                "description": "@auto_answer_footer",
+                "action" : {
+                    "@" : "form",
+                    "name" : "autoanswer"
+                },
+                "condition": "businessApp"
+            },
+            {
+                "@" : "label",
+                "title" : "@hacks",
+                "action" : {
+                    "@" : "form",
+                    "name" : "hacks"
+                }
+            },
+            {
+                "@" : "switch",
+                "title" : "@account_advanced_conferencing_logging_title",
+                "description" : "@account_advanced_conferencing_logging_description",
+                "key" : "chimeConferencingServicesLogging",
+                "condition": "chimeConferencing"
+            }
+        ]
+    }
+]

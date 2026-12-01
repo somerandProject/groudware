@@ -1,0 +1,28 @@
+[
+    {
+        "@" : "label",
+        "title" : "@share_on_facebook",
+        "condition" : {
+            "@" : "FacebookInstalled"
+        },
+        "action" : {
+            "@" : "share",
+            "via" : "facebook"
+        }
+    },
+    {
+        "@" : "label",
+        "title" : "@write_review",
+        "action" : {
+        "@" : "market"
+    }
+    },
+    {
+        "@" : "label",
+        "title" : "@email",
+        "action" : {
+            "@" : "share",
+            "via" : "email"
+        }
+    }
+]

@@ -1,0 +1,36 @@
+[
+    {
+        "@": "group",
+        "title": "@start_softphone_boot",
+        "items": [
+            {
+                "@" : "switch",
+                "title" : "@start_softphone_boot",
+                "description" : "@start_softphone_boot_des",
+                "key" : "rebootStart",
+                "condition": {
+                    "@": "implication",
+                    "if": {
+                        "@": "api",
+                        "min": 31
+                    },
+                    "then": {
+                        "@": "permission",
+                        "permission": "permission.ignore_battery_optimization"
+                    }
+                }
+            },
+            {
+                "@": "permission",
+                "title": "@wizard_battery_optimization_title",
+                "description": "@form_permissions_ignore_battery_optimizations",
+                "permission": "permission.ignore_battery_optimization",
+                "showIfGranted": false,
+                "condition": {
+                    "@": "api",
+                    "min": 31
+                }
+            }
+        ]
+    }
+]

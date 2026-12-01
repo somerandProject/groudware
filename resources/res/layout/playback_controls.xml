@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/button_play_recording" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_centerVertical="true" android:contentDescription="@string/play" android:layout_marginStart="8.0dip" android:layout_alignParentStart="true" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignWithParentIfMissing="true" android:layout_marginStart="5.0dip" android:layout_marginEnd="5.0dip" android:layout_toStartOf="@id/ic_more" android:layout_toEndOf="@id/button_play_recording">
+        <TextView android:gravity="start" android:layout_gravity="center_vertical" android:id="@id/playback_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@string/font_regular" />
+        <SeekBar android:layout_gravity="center_vertical" android:id="@id/seek_playback" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="1.0dip" />
+        <TextView android:gravity="end" android:layout_gravity="center_vertical" android:id="@id/playback_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@string/font_regular" android:layout_marginStart="1.0dip" />
+    </LinearLayout>
+    <ImageView android:id="@id/ic_more" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:contentDescription="@string/more" android:layout_alignParentEnd="true" />
+</RelativeLayout>

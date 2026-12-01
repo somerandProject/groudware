@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/content" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/toolbar" />
+    <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" style="?settingsScrollViewStyle">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?settingsParentLayoutStyle">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/backup_file" style="?settingsGroupNameText" />
+            <com.google.android.material.textfield.TextInputLayout android:gravity="start" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.google.android.material.textfield.TextInputEditText android:gravity="start" android:id="@id/backup_path" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/backup_file_name" android:maxLines="1" android:inputType="textNoSuggestions" style="?settingsEditTextStyle" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <RelativeLayout android:paddingTop="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/application_configurations" android:layout_centerVertical="true" android:labelFor="@id/dnd_switch" style="?settingsTitleTextStyle" />
+                <androidx.appcompat.widget.SwitchCompat android:id="@id/app_config_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:layout_alignParentEnd="true" style="?settingsSwitchStyle" />
+            </RelativeLayout>
+            <RelativeLayout android:paddingTop="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/quick_dial" android:layout_centerVertical="true" android:labelFor="@id/qd_config_switch" style="?settingsTitleTextStyle" />
+                <androidx.appcompat.widget.SwitchCompat android:id="@id/qd_config_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:layout_alignParentEnd="true" style="?settingsSwitchStyle" />
+            </RelativeLayout>
+            <RelativeLayout android:paddingTop="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/call_history" android:layout_centerVertical="true" android:labelFor="@id/history_config_switch" style="?settingsTitleTextStyle" />
+                <androidx.appcompat.widget.SwitchCompat android:id="@id/history_config_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:layout_alignParentEnd="true" style="?settingsSwitchStyle" />
+            </RelativeLayout>
+            <com.google.android.material.textfield.TextInputLayout android:gravity="start" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+                <com.google.android.material.textfield.TextInputEditText android:gravity="start" android:id="@id/password" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/password" android:maxLines="1" android:inputType="textPassword" style="?settingsEditTextStyle" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:gravity="start" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.google.android.material.textfield.TextInputEditText android:gravity="start" android:id="@id/confirm_password" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/confirm_password" android:maxLines="1" android:inputType="textPassword" style="?settingsEditTextStyle" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <Button android:textSize="@dimen/subheading_txt_size" android:textColor="@color/white_color" android:id="@id/backup" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="@string/backup" android:onClick="onBackupClicked" android:fontFamily="@string/font_regular" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

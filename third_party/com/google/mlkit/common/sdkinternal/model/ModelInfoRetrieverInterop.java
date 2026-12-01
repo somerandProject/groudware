@@ -1,0 +1,9 @@
+package com.google.mlkit.common.sdkinternal.model;
+
+import com.google.mlkit.common.MlKitException;
+import com.google.mlkit.common.model.RemoteModel;
+import com.google.mlkit.common.sdkinternal.ModelInfo;
+
+public interface ModelInfoRetrieverInterop {
+    ModelInfo retrieveRemoteModelInfo(RemoteModel remoteModel) throws MlKitException;
+}

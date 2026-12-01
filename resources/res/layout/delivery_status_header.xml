@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" app:cardElevation="4.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:id="@id/header_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:layout_marginStart="16.0dip" style="@style/MsgDeliveryStyle" />
+        <ImageView android:id="@id/status_icon" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_centerVertical="true" android:contentDescription="@string/delivery_status" android:layout_marginEnd="16.0dip" android:layout_alignParentEnd="true" />
+        <View android:id="@id/divider" android:background="@color/delivery_status_divider" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_below="@id/header_view" />
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

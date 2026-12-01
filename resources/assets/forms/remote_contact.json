@@ -1,0 +1,24 @@
+[
+    {
+        "@": "remoteContact",
+        "key": "remoteContact",
+        "options": [
+            {
+                "title": "@account_caller_id_from",
+                "value": "from"
+            },
+            {
+                "title": "@account_caller_id_ppi",
+                "value": "ppi"
+            },
+            {
+                "title": "@account_caller_id_pai",
+                "value": "pai"
+            },
+            {
+                "title": "@account_caller_id_rpid",
+                "value": "rpid"
+            }
+        ]
+    }
+]

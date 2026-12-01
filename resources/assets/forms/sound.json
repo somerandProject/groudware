@@ -1,0 +1,101 @@
+[
+    {
+        "@" : "select",
+        "title" : "@audio_processing",
+        "description" : "@audio_processing_desc",
+        "key" : "systemAudioProcessing",
+        "options" : [
+            {
+                "title" : "@audio_processing_system",
+                "value" : true
+            },
+            {
+                "title" : "@audio_processing_app",
+                "value" : false
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "condition" : {
+            "@" : "match",
+            "key" : "systemAudioProcessing",
+            "value" : false
+        },
+        "items" : [
+            {
+                "@" : "switch",
+                "title" : "@echo_cancellation",
+                "description" : "@echo_cancellation_long",
+                "key" : "echoSuppressionEnabled"
+            },
+            {
+                "@" : "switch",
+                "title" : "@outgoing_noise_suppression",
+                "description" : "@outgoing_noise_suppression_long",
+                "key" : "bnsOutgoing"
+            }
+        ]
+    },
+    {
+        "@" : "switch",
+        "title" : "@incoming_noise_suppression",
+        "description" : "@incoming_noise_suppression_long",
+        "key" : "bnsIncoming"
+    },
+    {
+        "@" : "slider",
+        "title" : "@output_boost",
+        "icon" : "@ic_playback",
+        "key" : "volumeBoostPlayback",
+        "max" : "8",
+        "min" : "-8",
+        "indicator" : false
+    },
+    {
+        "@" : "slider",
+        "title" : "@microphone_level",
+        "icon" : "@ic_mic",
+        "key" : "volumeBoostMicrophone",
+        "max" : "8",
+        "min" : "-8",
+        "indicator" : false
+    },
+    {
+        "@" : "slider",
+        "title" : "@keypad_volume",
+        "icon" : "@ic_keypad_volume",
+        "key" : "keypadVolume",
+        "description" : "@keypad_volume_description",
+        "max" : "12",
+        "min" : "5",
+        "indicator" : false
+    },
+    {
+        "@" : "switch",
+        "title" : "@speaker_on_display_down",
+        "description" : "@speaker_on_display_down_long",
+        "key" : "speakerOnDisplayDown"
+    },
+    {
+        "@" : "switch",
+        "title" : "@speaker_on_tablet",
+        "description" : "@speaker_on_tablet_long",
+        "key" : "autoSpeakerOnTablet",
+        "condition" : {
+            "@" : "match",
+            "key": "deviceType",
+            "value": "Tablet"
+        }
+    },
+    {
+        "@" : "label",
+        "title" : "@advanced_sound_settings",
+        "description" : "@advanced_sound_descr",
+        "action" : {
+            "@" : "form",
+            "name" : "sound_advanced",
+            "title" : "@advanced_sound_settings"
+        }
+    }
+]

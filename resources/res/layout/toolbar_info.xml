@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/contact_info_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toStartOf="@id/selected_account_view" android:layout_alignParentStart="true">
+        <TextView android:id="@id/name_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" style="@style/TopBarTitleStyle" />
+        <TextView android:textSize="14.0sp" android:id="@id/number_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_below="@id/name_view" style="@style/TopBarTitleStyle" />
+    </RelativeLayout>
+    <TextView android:textSize="14.0sp" android:layout_gravity="end" android:id="@id/selected_account_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="70.0dip" android:layout_centerVertical="true" android:contentDescription="@string/account" android:layout_alignParentEnd="true" style="@style/TopBarTitleStyle" />
+</RelativeLayout>

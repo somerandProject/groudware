@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/account_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignWithParentIfMissing="true" android:contentDescription="@string/account_status" android:animateLayoutChanges="true" android:layout_marginStart="16.0dip" android:layout_marginEnd="@dimen/account_oval_margin_end" android:layout_toStartOf="@id/filter_container" android:layout_alignParentStart="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/account_oval" />
+</FrameLayout>

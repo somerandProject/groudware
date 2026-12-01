@@ -1,0 +1,102 @@
+[
+    {
+        "@": "group",
+        "title": "@auto_answer_incoming_calls",
+        "items": [
+            {
+                "@": "switch",
+                "title": "@enabled",
+                "key": "appInitiatedAutoAnswerEnabled"
+            },
+            {
+                "@": "select",
+                "title": "@auto_answer_timeout",
+                "description": "@auto_answer_timeout_footer",
+                "key": "autoAnswerTimeoutInSeconds",
+                "condition" : {
+                    "@" : "match",
+                    "key" : "appInitiatedAutoAnswerEnabled",
+                    "value" : true
+                },
+                "options" : [
+                    {
+                        "title" : "0",
+                        "value" : "0"
+                    },
+                    {
+                        "title" : "1",
+                        "value" : "1"
+                    },
+                    {
+                        "title" : "2",
+                        "value" : "2"
+                    },
+                    {
+                        "title" : "3",
+                        "value" : "3"
+                    },
+                    {
+                        "title" : "4",
+                        "value" : "4"
+                    },
+                    {
+                        "title" : "5",
+                        "value" : "5"
+                    },
+                    {
+                        "title" : "10",
+                        "value" : "10"
+                    },
+                    {
+                        "title" : "15",
+                        "value" : "15"
+                    },
+                    {
+                        "title" : "20",
+                        "value" : "20"
+                    },
+                    {
+                        "title" : "25",
+                        "value" : "25"
+                    },
+                    {
+                        "title" : "30",
+                        "value" : "30"
+                    }
+                ]
+            },
+            {
+                "@": "select",
+                "title": "@audio_route",
+                "key": "pagingAudioRoute",
+                "condition" : {
+                    "@" : "match",
+                    "key" : "appInitiatedAutoAnswerEnabled",
+                    "value" : true
+                },
+                "options" : [
+                    {
+                        "title" : "@receiver",
+                        "value" : "Receiver"
+                    },
+                    {
+                        "title" : "@headset",
+                        "value" : "Headset"
+                    },
+                    {
+                        "title" : "@speaker",
+                        "value" : "Speaker"
+                    },
+                    {
+                        "title" : "@bluetooth_sco",
+                        "value" : "BluetoothSCO"
+                    },
+                    {
+                        "title" : "@bluetooth_a2dp",
+                        "value" : "BluetoothA2DP"
+                    }
+                ]
+            }
+        ]
+    }
+]

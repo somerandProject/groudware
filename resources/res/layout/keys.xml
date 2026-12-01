@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/keypad_top_bottom_margin" android:layout_marginBottom="@dimen/keypad_top_bottom_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TableLayout android:id="@id/keys" android:layout_width="fill_parent" android:layout_height="fill_parent" android:stretchColumns="*" style="@style/DisableDarkMode">
+        <TableRow android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" android:layoutDirection="ltr">
+            <cz.acrobits.softphone.widget.KeypadButton android:tag="1" android:contentDescription="1" style="@style/KeypadButton" />
+            <cz.acrobits.softphone.widget.KeypadButton android:tag="2" android:contentDescription="2" style="@style/KeypadButton" />
+            <cz.acrobits.softphone.widget.KeypadButton android:tag="3" android:contentDescription="3" style="@style/KeypadButton" />
+        </TableRow>
+        <TableRow android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" android:layoutDirection="ltr">
+            <cz.acrobits.softphone.widget.KeypadButton android:tag="4" android:contentDescription="4" style="@style/KeypadButton" />
+            <cz.acrobits.softphone.widget.KeypadButton android:tag="5" android:contentDescription="5" style="@style/KeypadButton" />
+            <cz.acrobits.softphone.widget.KeypadButton android:tag="6" android:contentDescription="6" style="@style/KeypadButton" />
+        </TableRow>
+        <TableRow android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" android:layoutDirection="ltr">
+            <cz.acrobits.softphone.widget.KeypadButton android:tag="7" android:contentDescription="7" style="@style/KeypadButton" />
+            <cz.acrobits.softphone.widget.KeypadButton android:tag="8" android:contentDescription="8" style="@style/KeypadButton" />
+            <cz.acrobits.softphone.widget.KeypadButton android:tag="9" android:contentDescription="9" style="@style/KeypadButton" />
+        </TableRow>
+        <TableRow android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" android:layoutDirection="ltr">
+            <cz.acrobits.softphone.widget.KeypadButton android:tag="*" android:contentDescription="*" style="@style/KeypadButton" />
+            <cz.acrobits.softphone.widget.KeypadButton android:tag="0" android:contentDescription="0" style="@style/KeypadButton" />
+            <cz.acrobits.softphone.widget.KeypadButton android:tag="\#" android:contentDescription="\#" style="@style/KeypadButton" />
+        </TableRow>
+    </TableLayout>
+</FrameLayout>

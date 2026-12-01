@@ -1,0 +1,25 @@
+[
+    {
+        "@" : "input",
+        "title" : "@username",
+        "key" : "cardDavUsername"
+    },
+    {
+        "@" : "input",
+        "title" : "@password",
+        "type" : "password",
+        "key" : "cardDavPassword"
+    },
+    {
+        "@" : "input",
+        "title" : "@contact_source_carddav_principal",
+        "type" : "url",
+        "key" : "cardDavPrincipalUrl"
+    },
+    {
+        "@" : "input",
+        "title" : "@contact_source_carddav_refresh",
+        "type" : "number",
+        "key" : "cardDavRefresh"
+    }
+]

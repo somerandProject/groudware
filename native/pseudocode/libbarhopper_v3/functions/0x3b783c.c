@@ -1,0 +1,222 @@
+// rea decompile_all
+// name: FUN_003b783c
+// address: 0x3b783c
+// body: available
+// range: 0x3b783c-0x3b7cab inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: ca6f78cc75e28f49a934682883bdab024ac8447c90dfce5ebea0f7e08530eb46
+// limitations: The session serves operations only after Ghidra reports default auto-analysis complete; incomplete analysis does not expose partial results.; Ghidra Program checkpoint mode is disabled: closing discards metadata edits; original executable bytes are unchanged. For stock ELF/PE/Mach-O on Linux/macOS, set REA_GHIDRA_CHECKPOINT_DIR to a private absolute directory before starting REA (restart MCP after changing its startup environment).; Cancelling an active Ghidra read request stops only that request when Ghidra answers it within 2000 ms, as a decompilation does (REA_GHIDRA_CANCEL_GRACE_MS, default). Cancelling an active edit (annotate_native_function, define_native_data_types, set_address_name, set_addresses_names), or a read Ghidra does not answer in time, terminates the ephemeral database and discards session annotations; the selected target remains open and the next provider query imports the original artifact again.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void FUN_003b783c(uint param_1,double *param_2,long param_3)
+
+{
+  double *pdVar1;
+  uint uVar2;
+  uint uVar3;
+  long lVar4;
+  ulong uVar5;
+  long extraout_x1;
+  ulong uVar6;
+  double *pdVar7;
+  ulong uVar8;
+  long lVar9;
+  ulong uVar10;
+  long extraout_x8;
+  ulong uVar11;
+  long extraout_x9;
+  long extraout_x10;
+  long lVar12;
+  long extraout_x11;
+  double *extraout_x12;
+  int extraout_w13;
+  ulong uVar13;
+  long extraout_x14;
+  double *pdVar14;
+  long lVar15;
+  ulong uVar16;
+  long lVar17;
+  long lVar18;
+  long lVar19;
+  ulong uVar20;
+  long lVar21;
+  long lVar22;
+  ulong uVar23;
+  double dVar24;
+  double dVar25;
+  double dVar26;
+  double dVar27;
+  double dVar28;
+  double extraout_d16;
+  double dVar29;
+  double dVar30;
+  double dVar31;
+  double extraout_d17;
+  double dVar32;
+  double extraout_d18;
+  double dVar33;
+  double dVar34;
+  double extraout_d19;
+  double dVar35;
+  double dVar36;
+  double extraout_d20;
+  double dVar37;
+  double dVar38;
+  double dVar39;
+  double dVar40;
+  
+  uVar2 = (int)param_1 >> 3;
+  uVar16 = (ulong)uVar2;
+  uVar10 = -(ulong)(uVar2 >> 0x1f) & 0xfffffffe00000000 | uVar16 << 1;
+  lVar21 = uVar10 + (long)(int)uVar2;
+  uVar11 = -(ulong)(uVar2 >> 0x1f) & 0xfffffff000000000 | uVar16 << 4;
+  uVar3 = (uint)(uVar16 << 1) | 1;
+  lVar18 = lVar21 * 0x10;
+  uVar5 = lVar21 * 0x10 | 8;
+  uVar8 = -(ulong)(uVar2 >> 0x1f) & 0xffffffe000000000 | uVar16 << 5;
+  uVar23 = ((ulong)(long)(int)(uVar2 << 2) >> 2) << 5 | 8;
+  dVar28 = *(double *)((long)param_2 + uVar5);
+  dVar27 = *(double *)((long)param_2 + uVar23);
+  dVar24 = *(double *)(param_3 + 8);
+  dVar32 = *(double *)((long)param_2 + uVar11) - dVar28;
+  dVar33 = param_2[(int)uVar3] + param_2[lVar21 * 2];
+  dVar28 = *(double *)((long)param_2 + uVar11) + dVar28;
+  dVar26 = param_2[(int)uVar3] - param_2[lVar21 * 2];
+  dVar29 = param_2[1] + *(double *)((long)param_2 + uVar8);
+  dVar35 = *param_2 - dVar27;
+  dVar27 = *param_2 + dVar27;
+  dVar25 = param_2[1] - *(double *)((long)param_2 + uVar8);
+  dVar34 = dVar24 * (dVar32 - dVar33);
+  dVar33 = dVar24 * (dVar32 + dVar33);
+  lVar4 = (long)((ulong)param_1 << 0x20) >> 0x23;
+  dVar32 = dVar24 * (dVar28 + dVar26);
+  dVar24 = dVar24 * (dVar28 - dVar26);
+  uVar6 = -(ulong)(uVar2 >> 0x1f) & 0xffffffc000000000 | uVar16 << 6;
+  uVar20 = -(ulong)((uVar2 * 3 & 0x7fffffff) >> 0x1e) & 0xfffffff800000000 | (ulong)(uVar2 * 6) << 3
+  ;
+  *param_2 = dVar35 + dVar34;
+  param_2[1] = dVar29 + dVar33;
+  lVar12 = 0x10;
+  pdVar14 = (double *)(param_3 + 0x38);
+  uVar16 = lVar4 << 5 | 0x10;
+  lVar15 = lVar4 << 0x23;
+  uVar13 = lVar4 << 5 | 0x18;
+  lVar17 = uVar8 - 8;
+  *(double *)((long)param_2 + uVar11) = dVar35 - dVar34;
+  param_2[(int)uVar3] = dVar29 - dVar33;
+  *(double *)((long)param_2 + uVar8) = dVar27 - dVar32;
+  *(double *)((long)param_2 + uVar23) = dVar25 + dVar24;
+  param_2[lVar21 * 2] = dVar27 + dVar32;
+  lVar19 = uVar20 - 8;
+  lVar21 = uVar20 + 0x18;
+  *(double *)((long)param_2 + uVar5) = dVar25 - dVar24;
+  lVar22 = 2;
+  pdVar7 = (double *)(param_3 + lVar4 * 0x20 + -0x10);
+  uVar5 = uVar11;
+  lVar9 = lVar18;
+  while( true ) {
+    lVar15 = lVar15 + -0x200000000;
+    lVar9 = lVar9 + 0x10;
+    lVar18 = lVar18 + -0x10;
+    uVar6 = uVar6 - 0x10;
+    uVar8 = uVar8 - 0x10;
+    uVar5 = uVar5 - 0x10;
+    if (lVar4 <= lVar22) break;
+    pdVar1 = (double *)((long)param_2 + lVar12);
+    dVar25 = pdVar14[-3];
+    dVar28 = pdVar14[-2];
+    dVar37 = *(double *)((long)param_2 + uVar11 + 0x10);
+    dVar38 = *(double *)((long)param_2 + uVar11 + 0x18);
+    dVar26 = pdVar7[-2];
+    dVar32 = pdVar7[-1];
+    dVar24 = *pdVar1 - *(double *)((long)param_2 + uVar13);
+    dVar27 = pdVar1[1] + *(double *)((long)param_2 + uVar16);
+    dVar29 = dVar37 - *(double *)((long)param_2 + lVar21);
+    dVar33 = dVar38 + *(double *)((long)param_2 + lVar9);
+    dVar40 = dVar25 * dVar24 - dVar28 * dVar27;
+    dVar34 = dVar28 * dVar24 + dVar25 * dVar27;
+    dVar30 = dVar32 * dVar29 - dVar26 * dVar33;
+    dVar39 = dVar26 * dVar29 + dVar32 * dVar33;
+    dVar24 = pdVar14[-1];
+    dVar27 = *pdVar14;
+    dVar31 = *pdVar7;
+    dVar35 = pdVar7[1];
+    dVar29 = *pdVar1 + *(double *)((long)param_2 + uVar13);
+    dVar33 = pdVar1[1] - *(double *)((long)param_2 + uVar16);
+    dVar37 = dVar37 + *(double *)((long)param_2 + lVar21);
+    dVar38 = dVar38 - *(double *)((long)param_2 + lVar9);
+    dVar36 = dVar24 * dVar29 + dVar27 * dVar33;
+    dVar29 = dVar24 * dVar33 - dVar27 * dVar29;
+    dVar33 = dVar35 * dVar37 + dVar31 * dVar38;
+    dVar37 = dVar35 * dVar38 - dVar31 * dVar37;
+    *pdVar1 = dVar40 + dVar30;
+    pdVar1[1] = dVar34 + dVar39;
+    *(double *)((long)param_2 + uVar11 + 0x10) = dVar40 - dVar30;
+    *(double *)((long)param_2 + uVar11 + 0x18) = dVar34 - dVar39;
+    pdVar1 = (double *)((long)param_2 + uVar5);
+    uVar23 = lVar15 >> 0x1d | 8;
+    *(double *)((long)param_2 + uVar16) = dVar36 + dVar33;
+    *(double *)((long)param_2 + uVar13) = dVar29 + dVar37;
+    *(double *)((long)param_2 + lVar9) = dVar36 - dVar33;
+    *(double *)((long)param_2 + lVar21) = dVar29 - dVar37;
+    dVar37 = *(double *)((long)param_2 + uVar23);
+    dVar39 = *pdVar1 - *(double *)((long)param_2 + lVar19);
+    dVar40 = pdVar1[1] + *(double *)((long)param_2 + lVar18);
+    dVar29 = *pdVar1 + *(double *)((long)param_2 + lVar19);
+    dVar33 = pdVar1[1] - *(double *)((long)param_2 + lVar18);
+    dVar34 = *(double *)((long)param_2 + uVar8) - dVar37;
+    dVar30 = *(double *)((long)param_2 + lVar17) + *(double *)((long)param_2 + uVar6);
+    dVar37 = *(double *)((long)param_2 + uVar8) + dVar37;
+    dVar36 = *(double *)((long)param_2 + lVar17) - *(double *)((long)param_2 + uVar6);
+    dVar38 = dVar26 * dVar39 - dVar32 * dVar40;
+    dVar26 = dVar32 * dVar39 + dVar26 * dVar40;
+    dVar32 = dVar28 * dVar34 - dVar25 * dVar30;
+    dVar25 = dVar25 * dVar34 + dVar28 * dVar30;
+    dVar28 = dVar31 * dVar29 + dVar35 * dVar33;
+    dVar29 = dVar31 * dVar33 - dVar35 * dVar29;
+    dVar33 = dVar27 * dVar37 + dVar24 * dVar36;
+    dVar24 = dVar27 * dVar36 - dVar24 * dVar37;
+    lVar22 = lVar22 + 2;
+    lVar12 = lVar12 + 0x10;
+    uVar11 = uVar11 + 0x10;
+    uVar16 = uVar16 + 0x10;
+    uVar13 = uVar13 + 0x10;
+    lVar21 = lVar21 + 0x10;
+    *pdVar1 = dVar38 + dVar32;
+    pdVar1[1] = dVar26 + dVar25;
+    *(double *)((long)param_2 + uVar8) = dVar38 - dVar32;
+    *(double *)((long)param_2 + lVar17) = dVar26 - dVar25;
+    *(double *)((long)param_2 + lVar18) = dVar28 + dVar33;
+    *(double *)((long)param_2 + lVar19) = dVar29 + dVar24;
+    *(double *)((long)param_2 + uVar6) = dVar28 - dVar33;
+    *(double *)((long)param_2 + uVar23) = dVar29 - dVar24;
+    lVar19 = lVar19 + -0x10;
+    lVar17 = lVar17 + -0x10;
+    pdVar14 = pdVar14 + 4;
+    pdVar7 = pdVar7 + -4;
+  }
+  dVar24 = *(double *)(param_3 + uVar10 * 8);
+  dVar25 = param_2[lVar4];
+  dVar28 = (param_2 + lVar4)[1];
+  dVar27 = *(double *)(param_3 + (long)(int)uVar3 * 8);
+  dVar32 = param_2[lVar4 * 3] + param_2[(long)(int)(uVar2 * 7) + 1];
+  dVar26 = dVar27 * (dVar25 - param_2[lVar4 * 5 + 1]) + dVar24 * (dVar28 + param_2[lVar4 * 5]);
+  dVar29 = dVar27 * (param_2[(int)(uVar2 * 3 + 1)] + param_2[lVar4 * 7]);
+  dVar33 = dVar24 * (param_2[(int)(uVar2 * 3 + 1)] - param_2[lVar4 * 7]);
+  dVar25 = dVar24 * (dVar25 + param_2[lVar4 * 5 + 1]) + dVar27 * (dVar28 - param_2[lVar4 * 5]);
+  dVar28 = dVar27 * (param_2[lVar4 * 3] - param_2[(long)(int)(uVar2 * 7) + 1]);
+  dVar27 = dVar27 * dVar32;
+  dVar24 = (double)FUN_001c0cf8(dVar24 * dVar32);
+  *extraout_x12 = extraout_d16 + (dVar28 - extraout_d17);
+  extraout_x12[1] = dVar26 + extraout_d20 + dVar29;
+  *(double *)(extraout_x1 + extraout_x8 * 8) = extraout_d16 - (dVar28 - extraout_d17);
+  *(double *)(extraout_x1 + (long)extraout_w13 * 8) = dVar26 - (extraout_d20 + dVar29);
+  *(double *)(extraout_x1 + extraout_x9 * 8) = extraout_d18 - (dVar24 - extraout_d19);
+  *(double *)(extraout_x11 + 8) = dVar25 - (dVar27 + dVar33);
+  *(double *)(extraout_x1 + extraout_x10 * 8) = extraout_d18 + (dVar24 - extraout_d19);
+  *(double *)(extraout_x14 + 8) = dVar25 + dVar27 + dVar33;
+  return;
+}
+

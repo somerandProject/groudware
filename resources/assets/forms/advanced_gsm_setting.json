@@ -1,0 +1,125 @@
+[
+    {
+        "@": "group",
+        "title": "@permissions_group_title",
+        "description": "@phone_permission_needed_description",
+        "items": [
+            {
+                "@": "permission",
+                "title": "@phone_permission_needed",
+                "permission": "android.permission.READ_PHONE_STATE",
+                "showIfGranted": true,
+                "condition": {
+                    "@": "manifestPermission",
+                    "permission": "android.permission.READ_PHONE_STATE"
+                }
+            },
+            {
+                "@": "permission",
+                "title": "@call_permission_needed",
+                "permission": "android.permission.CALL_PHONE",
+                "showIfGranted": true,
+                "condition": {
+                    "@": "manifestPermission",
+                    "permission": "android.permission.CALL_PHONE"
+                }
+            }
+        ]
+    },
+    {
+        "@": "select",
+        "title": "@on_gsm_call",
+        "description": "@on_gsm_call_desc",
+        "key": "gsmCallInterruptionBehavior",
+        "options": [
+            {
+                "title": "@gsm_do_nothing",
+                "value": "none"
+            },
+            {
+                "title": "@gsm_on_hold",
+                "value": "hold"
+            },
+            {
+                "title": "@gsm_play_message",
+                "value": "message"
+            },
+            {
+                "title": "@gsm_play_music",
+                "value": "music"
+            },
+            {
+                "title": "@gsm_hold_with_music",
+                "value": "holdWithMusic"
+            }
+        ],
+        "condition": {
+            "@": "callIntegration",
+            "negate": true
+        }
+    },
+    {
+        "@": "label",
+        "title": "@customize_message",
+        "action": {
+            "@": "form",
+            "type": "gsmIntercept"
+        },
+        "condition": {
+            "@": "and",
+            "operands": [
+                {
+                    "@": "match",
+                    "key": "gsmCallInterruptionBehavior",
+                    "value": "message"
+                },
+                {
+                    "condition": {
+                        "@": "callIntegration",
+                        "negate": true
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "@": "select",
+        "title": "@on_sip_call",
+        "description": "@on_sip_call_desc",
+        "key": "sipCallInterruptionBehavior",
+        "options": [
+            {
+                "title": "@gsm_do_nothing",
+                "value": "none"
+            },
+            {
+                "title": "@reject_call",
+                "value": "reject"
+            }
+        ],
+        "condition": {
+            "@": "callIntegration",
+            "negate": true
+        }
+    },
+    {
+        "@": "select",
+        "title": "@handle_gsm_call_when",
+        "description": "@gsm_behavior",
+        "key": "gsmInterruptionEvent",
+        "options": [
+            {
+                "title": "@gsm_ringing",
+                "value": "ringing"
+            },
+            {
+                "title": "@acrobits_call_result_answered",
+                "value": "answered"
+            }
+        ],
+        "condition": {
+            "@": "callIntegration",
+            "negate": true
+        }
+    }
+]

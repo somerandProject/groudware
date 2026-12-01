@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar" android:id="@id/app_bar" android:layout_width="fill_parent" android:layout_height="192.0dip">
+        <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/collapsing_toolbar" android:layout_width="fill_parent" android:layout_height="fill_parent" app:collapsedTitleTextAppearance="@style/CollapsedTextStyle" app:contentScrim="?colorPrimary" app:expandedTitleMarginEnd="30.0dip" app:expandedTitleMarginStart="20.0dip" app:expandedTitleTextAppearance="@style/ExpandedTextStyle" app:layout_scrollFlags="scroll|exitUntilCollapsed">
+            <ImageView android:id="@id/qd_photo" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:contentDescription="@string/qd_photo" app:layout_collapseMode="parallax" />
+            <androidx.appcompat.widget.Toolbar android:theme="@style/ToolbarPopup" android:id="@id/qd_action_toolbar" android:layout_width="fill_parent" android:layout_height="?actionBarSize" android:layout_marginTop="@dimen/qd_toolbar_top_padding" android:minHeight="?actionBarSize" app:layout_collapseMode="pin" app:popupTheme="@style/ToolbarPopup" />
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.core.widget.NestedScrollView android:layout_gravity="fill_vertical" android:background="@color/qd_text_bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <LinearLayout android:orientation="vertical" android:id="@id/qd_detail" android:padding="15.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.google.android.material.textfield.TextInputLayout android:theme="@style/Theme.TextInputLayout" android:gravity="start" android:id="@id/title_layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.google.android.material.textfield.TextInputEditText android:textSize="@dimen/quick_dial_font_size" android:textColor="@color/qd_text_color" android:layout_gravity="start" android:id="@id/qd_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:hint="@string/title" android:maxLines="1" android:inputType="textCapSentences|textCapWords" android:fontFamily="@string/font_regular" android:textAlignment="viewStart" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:theme="@style/Theme.TextInputLayout" android:gravity="start" android:id="@id/number_layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.google.android.material.textfield.TextInputEditText android:textSize="@dimen/quick_dial_font_size" android:textColor="@color/qd_text_color" android:layout_gravity="start" android:id="@id/qd_number" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:hint="@string/phone_number" android:maxLines="1" android:inputType="textNoSuggestions|textUri" android:fontFamily="@string/font_regular" android:textAlignment="viewStart" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <RelativeLayout android:id="@id/busy_lamp_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="12.0dip">
+                <LinearLayout android:orientation="horizontal" android:id="@id/busy_lamp_text_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toStartOf="@id/busy_lamp_switch" android:layout_alignParentStart="true">
+                    <TextView android:textSize="@dimen/quick_dail_color_chooser_height" android:textColor="@color/qd_text_color" android:id="@id/busy_lamp_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:text="@string/busy_lamp_field" android:drawablePadding="16.0dip" android:fontFamily="@string/font_regular" />
+                    <ImageView android:layout_gravity="center_vertical" android:id="@id/busy_lamp_state" android:layout_width="16.0dip" android:layout_height="16.0dip" android:contentDescription="@string/busy_lamp_field_status" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" />
+                </LinearLayout>
+                <TextView android:textSize="16.0sp" android:layout_gravity="start" android:id="@id/busy_lamp_select" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/busy_lamp_text_icon" android:fontFamily="@string/font_regular" />
+                <androidx.appcompat.widget.SwitchCompat android:id="@id/busy_lamp_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" app:theme="@style/Theme" />
+            </RelativeLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

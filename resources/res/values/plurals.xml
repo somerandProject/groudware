@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="calls_plural">
+        <item quantity="other">%1$d Calls</item>
+        <item quantity="one">%1$d Call</item>
+        <item quantity="two">%1$d Calls</item>
+        <item quantity="few">%1$d Calls</item>
+        <item quantity="many">%1$d Calls</item>
+    </plurals>
+    <plurals name="contacts_plural">
+        <item quantity="other">%1$d contacts</item>
+        <item quantity="one">%1$d contact</item>
+        <item quantity="two">%1$d contacts</item>
+        <item quantity="few">%1$d contacts</item>
+        <item quantity="many">%1$d contacts</item>
+    </plurals>
+    <plurals name="form_required_permissions">
+        <item quantity="other">Required permissions</item>
+        <item quantity="one">Required permission</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="other">%1$s hr</item>
+        <item quantity="one">%1$s hr</item>
+    </plurals>
+    <plurals name="hours_tb">
+        <item quantity="other">%1$s hours</item>
+        <item quantity="one">%1$s hour</item>
+    </plurals>
+    <plurals name="lbl_missed_calls">
+        <item quantity="other">%1$d missed calls</item>
+        <item quantity="one">%1$d missed call</item>
+        <item quantity="few">%1$d missed calls</item>
+        <item quantity="many">%1$d missed calls</item>
+    </plurals>
+    <plurals name="lbl_missed_calls_from">
+        <item quantity="other">%1$d missed calls from %2$s</item>
+        <item quantity="one">%1$d missed call from %2$s</item>
+        <item quantity="few">%1$d missed calls from %2$s</item>
+        <item quantity="many">%1$d missed calls from %2$s</item>
+    </plurals>
+    <plurals name="message_typing_plural">
+        <item quantity="other">%1$d members are typing…</item>
+        <item quantity="one">%1$d member is typing…</item>
+        <item quantity="two">%1$d members are typing…</item>
+        <item quantity="few">%1$d members are typing…</item>
+        <item quantity="many">%1$d members are typing…</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="other">%1$s min</item>
+        <item quantity="one">%1$s min</item>
+    </plurals>
+    <plurals name="minutes_tb">
+        <item quantity="other">%1$s minutes</item>
+        <item quantity="one">%1$s minute</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d new notifications</item>
+        <item quantity="one">%d new notification</item>
+    </plurals>
+    <plurals name="participants_count">
+        <item quantity="other">%1$d participants</item>
+        <item quantity="one">%1$d participant</item>
+        <item quantity="few">%1$d participants</item>
+    </plurals>
+    <plurals name="place_call_missing_permissions">
+        <item quantity="other">Please grant %d missing permissions before placing a call.</item>
+        <item quantity="one">Please grant %d missing permission before placing a call.</item>
+        <item quantity="few">Please grant %d missing permissions before placing a call.</item>
+        <item quantity="many">Please grant %d missing permissions before placing a call.</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="other">%1$s sec</item>
+        <item quantity="one">%1$s sec</item>
+    </plurals>
+    <plurals name="seconds_tb">
+        <item quantity="other">%1$s seconds</item>
+        <item quantity="one">%1$s second</item>
+    </plurals>
+    <plurals name="there_is_d_old_accounts_do_you_want_to">
+        <item quantity="other">There are %1$d old accounts settings detected. Do you want to restore them?</item>
+        <item quantity="one">There is %1$d old account setting detected. Do you want to restore it?</item>
+        <item quantity="few">There are %1$d old accounts settings detected. Do you want to restore them?</item>
+        <item quantity="many">There are %1$d old accounts settings detected. Do you want to restore them?</item>
+    </plurals>
+    <plurals name="unread_messages_count">
+        <item quantity="other">%1$d Unread Messages</item>
+        <item quantity="one">%1$d Unread Message</item>
+        <item quantity="two">%1$d Unread Messages</item>
+        <item quantity="few">%1$d Unread Messages</item>
+        <item quantity="many">%1$d Unread Messages</item>
+    </plurals>
+</resources>

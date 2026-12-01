@@ -1,0 +1,12 @@
+[
+  {
+    "@" : "securityOption",
+    "minCount" : "1",
+    "titleEnabled" : "@title_enabled_cipher",
+    "titleDisabled" : "@title_disabled_cipher",
+    "description" : "@drag_drop_between",
+    "protocol"  : "sdes",
+    "type"  : "cipher",
+    "key" : "sdesEnabledCipherSuites"
+  }
+]

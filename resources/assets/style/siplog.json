@@ -1,0 +1,9 @@
+{
+    "@activity" : "cz.acrobits.forms.activity.SipLogActivity",
+    "rules" : [
+        {
+            "@id" : "tabs",
+            "color" : "@toolbar"
+        }
+    ]
+}

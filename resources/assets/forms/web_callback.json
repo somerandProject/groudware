@@ -1,0 +1,91 @@
+[
+  {
+    "@" : "switch",
+    "title" : "@enabled",
+    "description": "@web_call_back_des",
+    "key" : "wcb_enabled"
+  },
+  {
+    "@": "input",
+    "title": "@callback_number",
+    "description": "@callback_number_des",
+    "key": "callbackNumber",
+    "condition" : {
+      "@" : "match",
+      "key" : "wcb_enabled",
+      "value" : true
+    }
+  },
+  {
+    "@" : "group",
+    "description" : "@callback_url_des",
+    "condition" : {
+      "@" : "match",
+      "key" : "wcb_enabled",
+      "value" : true
+    },
+    "items" : [
+      {
+        "@" : "input",
+        "title" : "@url",
+        "key" : "wcb_url",
+        "description": "@web_callback_url_des"
+      },
+      {
+        "@" : "select",
+        "title" : "@callback_method",
+        "key" : "wcb_method",
+        "options" : [
+          {
+            "title" : "@method_get",
+            "value" : "get"
+          },
+          {
+            "title" : "@method_post",
+            "value" : "post"
+          }
+        ],
+        "condition" : {
+          "@" : "and",
+          "operands" : [
+            {
+              "@": "match",
+              "key": "wcb_enabled",
+              "value": true
+            },
+            {
+              "@" : "match",
+              "key" : "wcb_url",
+              "method" : "required"
+            }
+          ]
+        }
+      },
+      {
+        "@" : "input",
+        "title" : "@post_data",
+        "key" : "wcb_postData",
+        "condition" : {
+          "@" : "and",
+          "operands" : [
+            {
+              "@": "match",
+              "key": "wcb_enabled",
+              "value": true
+            },
+            {
+              "@" : "match",
+              "key" : "wcb_url",
+              "method" : "required"
+            },
+            {
+              "@": "match",
+              "key": "wcb_method",
+              "value": "post"
+            }
+          ]
+        }
+      }
+    ]
+  }
+]

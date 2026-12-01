@@ -1,0 +1,127 @@
+[
+    {
+        "@": "header",
+        "title": "@wizard_call_integration_title"
+    },
+    {
+        "@" : "icon",
+        "icon" : "@native_ringer_anim"
+    },
+    {
+        "@": "wizard",
+        "steps": [
+            {
+                "@": "label",
+                "description": "@wizard_call_integration_desc",
+                "condition": {
+                    "@": "wizardSkippable"
+                }
+            },
+            {
+                "@": "permission",
+                "title": "@phone_permission_needed",
+                "description": "@call_integration_phone_permission_desc",
+                "permission": [
+                    "android.permission.CALL_PHONE",
+                    "android.permission.READ_PHONE_STATE"
+                ],
+                "condition": {
+                    "@": "and",
+                    "operands":[
+                        {
+                            "@": "api",
+                            "min": 28,
+                            "max": 30
+                        },
+                        {
+                            "@": "match",
+                            "key": "callIntegrationMode",
+                            "value": "off",
+                            "negate": true
+                        },
+                        {
+                            "@": "permission",
+                            "permission": "android.permission.CALL_PHONE",
+                            "negate": true
+                        },
+                        {
+                            "@": "permission",
+                            "permission": "android.permission.READ_PHONE_STATE",
+                            "negate": true
+                        }
+                    ]
+                }
+            },
+            {
+                "@": "permission",
+                "title": "@phone_permission_needed",
+                "description": "@call_integration_phone_permission_desc",
+                "permission": [
+                    "android.permission.CALL_PHONE",
+                    "android.permission.READ_PHONE_STATE"
+                ],
+                "condition": {
+                    "@": "and",
+                    "operands":[
+                        {
+                            "@": "api",
+                            "min": 31
+                        },
+                        {
+                            "@": "permission",
+                            "permission": "android.permission.CALL_PHONE",
+                            "negate": true
+                        },
+                        {
+                            "@": "permission",
+                            "permission": "android.permission.READ_PHONE_STATE",
+                            "negate": true
+                        }
+                    ]
+                }
+            },
+            {
+                "@": "permission",
+                "title": "@bluetooth_permission_needed",
+                "description": "@call_integration_bluetooth_permission_desc",
+                "permission": "android.permission.BLUETOOTH_CONNECT",
+                "condition": {
+                    "@": "and",
+                    "operands": [
+                        {
+                            "@": "permission",
+                            "permission": "android.permission.BLUETOOTH_CONNECT",
+                            "negate": true
+                        },
+                        {
+                            "@": "api",
+                            "min": 31
+                        }
+                    ]
+                }
+            },
+            {
+                "@": "permission",
+                "title": "@call_integration_system_permission_title",
+                "description": "@call_integration_system_permission_desc",
+                "permission": "permission.calling_account",
+                "condition": {
+                    "@": "permission",
+                    "permission": "permission.calling_account",
+                    "negate": true
+                }
+            },
+            {
+                "@": "permission",
+                "title": "@show_bubble_overlay",
+                "description": "@show_bubble_overlay_desc",
+                "permission": "permission.draw_overlay",
+                "condition": {
+                    "@": "permission",
+                    "permission": "permission.draw_overlay",
+                    "negate": true
+                }
+            }
+        ]
+    }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "@": "switch",
+    "title": "@show_contacts_without_number",
+    "key": "showContactsWithoutNumber"
+  },
+  {
+    "@": "switch",
+    "title": "@show_contacts_photo_list",
+    "key": "showContactsPhotoList"
+  },
+  {
+    "@" : "switch",
+    "title" : "@inject_app_contacts",
+    "description" : "@inject_app_contacts_desc",
+    "key" : "injectAppContacts"
+  }
+]

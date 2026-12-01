@@ -1,0 +1,6 @@
+{
+    "dnd_day_active" : "#4c4f56",
+    "dnd_day_inactive" : "#dcdcde",
+    "dnd_day_rest_active" : "#aa0000",
+    "dnd_day_rest_inactive" : "#FFD9D9"
+}

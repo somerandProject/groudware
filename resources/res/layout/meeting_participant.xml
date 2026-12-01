@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/chime_meeting_participants_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.google.android.material.button.MaterialButton android:id="@id/mute_all_button" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mute_all" android:layout_centerVertical="true" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" android:layout_marginEnd="18.0dip" android:layout_alignParentEnd="true" app:backgroundTint="@color/chime_meeting_mute_all_btn_bg_color" style="@style/ChimeMeetingMuteAllTextStyle" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/cancel_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="20.0dip" android:layout_marginStart="12.0dip" app:srcCompat="@drawable/ic_chime_cancel" />
+        <TextView android:id="@id/participant_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/participants" android:layout_centerVertical="true" android:layout_marginStart="15.0dip" android:layout_marginEnd="5.0dip" android:layout_toStartOf="@id/mute_all_button" android:layout_toEndOf="@id/cancel_view" style="@style/ChimeMeetingParticipantTitleStyle" />
+    </RelativeLayout>
+    <View android:id="@id/divider" android:background="@color/chime_bottom_sheet_stroke_color" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/participant_list_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="20.0dip" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" />
+</LinearLayout>

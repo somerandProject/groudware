@@ -1,0 +1,19 @@
+<tracking>
+    <permissions>
+        <users>sha1</users>
+        <numbers>full</numbers>
+
+        <timings>0</timings>
+        <events>1</events>
+        <errors>1</errors>
+        <screens>1</screens>
+        <crashes>1</crashes>
+    </permissions>
+
+    <consumers>
+        <consumer type="firebase">
+            <enabled>1</enabled>
+        </consumer>
+    </consumers>
+</tracking>
+

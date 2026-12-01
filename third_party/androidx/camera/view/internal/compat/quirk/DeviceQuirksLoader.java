@@ -1,0 +1,18 @@
+package androidx.camera.view.internal.compat.quirk;
+
+import androidx.camera.core.impl.Quirk;
+import java.util.ArrayList;
+import java.util.List;
+
+public class DeviceQuirksLoader {
+    private DeviceQuirksLoader() {
+    }
+
+    static List<Quirk> loadQuirks() {
+        ArrayList arrayList = new ArrayList();
+        if (PreviewStretchedQuirk.load()) {
+            arrayList.add(new PreviewStretchedQuirk());
+        }
+        return arrayList;
+    }
+}

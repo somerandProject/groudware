@@ -1,0 +1,20 @@
+# Editor / OS noise
+*.swp
+*.swo
+*~
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Build output
+build/
+out/
+target/
+.gradle/
+local.properties
+
+# Temp/scratch
+tmp/
+*.tmp
+*.log

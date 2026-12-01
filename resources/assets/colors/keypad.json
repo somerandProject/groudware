@@ -1,0 +1,9 @@
+{
+    "keypad_call_background" : "#03a9f4",
+    "keypad_gsm_background" : "@keypad_call_background",
+    "keypad_number" : "@main_text",
+    "keypad_number_background" : "none",
+    "keypad_voicemail_background" : "@keypad_call_background",
+    "keypad_highlighter" : "#00000040",
+    "keypad_contact" : "#03A9F4"
+}

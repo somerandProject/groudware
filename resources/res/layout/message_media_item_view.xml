@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.google.android.material.card.MaterialCardView android:theme="@style/Theme.MaterialComponents" android:id="@id/preview_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/attachment_preview_margin" app:cardCornerRadius="8.0dip" app:cardElevation="0.0dip">
+            <FrameLayout android:id="@id/document_preview" android:background="@color/white_color" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:id="@id/file" android:layout_width="@dimen/attachment_preview_size" android:layout_height="@dimen/attachment_preview_size" android:src="@drawable/attachment_file" android:tint="@color/insert_file_color" android:contentDescription="@string/thumb_preview" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/white_color" android:layout_gravity="center" android:id="@id/ext_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLength="4" android:fontFamily="@string/font_regular" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/media_preview" android:background="@color/white_color" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:id="@id/thumbnail" android:layout_width="@dimen/attachment_preview_size" android:layout_height="@dimen/attachment_preview_size" android:scaleType="centerCrop" android:contentDescription="@string/thumb_preview" />
+                <ImageView android:layout_gravity="start|bottom|center" android:id="@id/video_icon" android:visibility="gone" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_margin="5.0dip" android:src="@drawable/ic_videocam_24dp" android:contentDescription="@string/item_media_type" />
+            </FrameLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.progressindicator.LinearProgressIndicator android:theme="@style/Theme.MaterialComponents" android:layout_gravity="bottom|center" android:id="@id/preview_progress" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="5.0dip" android:indeterminate="true" android:layout_marginStart="@dimen/attachment_preview_margin" android:layout_marginEnd="@dimen/attachment_preview_margin" />
+        <ImageView android:layout_gravity="end" android:id="@id/preview_delete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/xbutton" android:contentDescription="@string/delete" />
+        <ImageView android:layout_gravity="center" android:id="@id/preview_error" android:visibility="gone" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/ic_attachment_error" android:contentDescription="@string/done" />
+    </FrameLayout>
+</RelativeLayout>

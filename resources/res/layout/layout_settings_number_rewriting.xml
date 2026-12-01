@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:id="@id/settings_number_rewriting_root" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.google.android.material.appbar.CollapsingToolbarLayout android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_scrollFlags="scroll|exitUntilCollapsed">
+            <RelativeLayout android:id="@id/settings_number_rewriting_header" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip" app:layout_collapseMode="parallax">
+                <TextView android:id="@id/settings_number_rewriting_help" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/help" android:layout_alignParentEnd="true" style="@style/SettingsMainText" />
+                <TextView android:id="@id/settings_number_rewriting_test" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/test" android:layout_alignParentStart="true" style="@style/SettingsMainText" />
+            </RelativeLayout>
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/settings_number_rewriting_rules_list" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton android:theme="@style/Theme.MaterialComponents" android:textColor="@color/white_color" android:layout_gravity="end|bottom|center" android:id="@id/settings_number_rewriting_add_rule_button" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_margin="16.0dip" android:text="@string/add_rewriting_rule_button_text" android:contentDescription="@string/add_rewriting_rule" android:textAllCaps="false" android:backgroundTint="@color/color_fab_default" app:icon="@drawable/ic_add_white_24dp" app:iconTint="@color/white_color" />
+    <TextView android:textStyle="italic" android:layout_gravity="center" android:id="@id/settings_number_rewriting_no_rules_text" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:text="@string/number_rewriting_rules_nothing" android:textAlignment="center" style="@style/SettingsMainText" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

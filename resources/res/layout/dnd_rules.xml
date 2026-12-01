@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/ToolbarPopup" android:id="@id/toolbar" android:tag="toolbar" android:background="?colorPrimary" android:layout_width="fill_parent" android:layout_height="?android:actionBarSize" android:elevation="4.0dip" app:popupTheme="@style/ToolbarPopup">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end" android:id="@id/delete_rules" android:padding="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:onClick="onDeleteRuleClicked" android:layout_marginEnd="10.0dip" android:layout_alignParentEnd="true" app:srcCompat="@drawable/ic_delete_24dp" />
+        </androidx.appcompat.widget.Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/dnd_rules_list" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    <TextView android:textSize="18.0sp" android:layout_gravity="center" android:id="@id/empty_rules_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/click_the_button_to_add_the_first_rule" android:fontFamily="@string/font_regular" />
+    <com.google.android.material.floatingactionbutton.FloatingActionButton android:layout_gravity="end|bottom|center" android:id="@id/fab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="24.0dip" android:contentDescription="@string/new_dnd_rule" app:srcCompat="@drawable/ic_add_white_24dp" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,19 @@
+.class public interface abstract Lcz/acrobits/softphone/message/MessageUtil$OnAccountSelected;
+.super Ljava/lang/Object;
+.source "MessageUtil.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcz/acrobits/softphone/message/MessageUtil;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "OnAccountSelected"
+.end annotation
+
+
+# virtual methods
+.method public abstract onSelected(Ljava/lang/String;)V
+.end method

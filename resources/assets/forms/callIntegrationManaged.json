@@ -1,0 +1,22 @@
+[
+    {
+        "@": "permission",
+        "title": "@call_integration_system_permission_title",
+        "description": "@call_integration_system_permission_desc",
+        "permission": "permission.calling_account",
+        "showIfGranted": true
+    },
+    {
+        "@": "label",
+        "title": "@system_dialer_configuration",
+        "description": "@system_dialer_configuration_desc",
+        "action": {
+            "@": "intent",
+            "action": "android.telecom.action.CHANGE_PHONE_ACCOUNTS"
+        },
+        "condition": {
+            "@": "permission",
+            "permission": "permission.calling_account"
+        }
+    }
+]

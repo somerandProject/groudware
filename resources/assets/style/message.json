@@ -1,0 +1,79 @@
+[{
+  "@activity" : "cz.acrobits.softphone.message.MessageDetailActivity",
+  "rules" :
+  [
+    {
+      "@id" : "message_layout",
+      "background" : "@background"
+    },
+    {
+      "@id": "my_chat_text",
+      "color" : "@message_sent_text"
+    },
+    {
+      "@id": "user_chat_text",
+      "color" : "@message_received_text"
+    },
+    {
+      "@id": "send_button",
+      "image" : "@message_send_button",
+      "background" : "@message_send_button_background",
+      "color" : "@toolbar"
+    },
+    {
+      "@id": "bottom_controls_container",
+      "background" : "@message_bottom_container_background"
+    },
+    {
+      "@id": "message_input_text",
+      "color" : "@message_input_text_color",
+      "cursor" : {
+        "color" : "@message_input_text_color",
+        "style" : "MessageInputEditTextCursorStyle"
+      }
+    },
+    {
+      "@id": "address_layout",
+      "color" : "@toolbar",
+      "background" : "@toolbar_background"
+    },
+    {
+      "@id": "address_input",
+      "color" : "@toolbar",
+      "hint" :  {
+        "color": "@toolbar"
+      },
+      "cursor": {
+        "color" : "@toolbar",
+        "style" : "AddressInputEditTextCursorStyle"
+      }
+    },
+    {
+      "@id": "back_btn",
+      "color": "@toolbar"
+    },
+    {
+      "@id": "delete_btn",
+      "color": "@toolbar"
+    },
+    {
+      "@id": "address_text",
+      "color": "@toolbar"
+    },
+    {
+      "@id": "button_contact_filter",
+      "color": "@toolbar"
+    }
+  ]
+},
+{
+  "@fragment": "cz.acrobits.softphone.message.MessagesFragment",
+  "rules":
+  [
+    {
+      "@id": "tab_messages",
+      "background": "@message_list_background"
+    }
+  ]
+}
+]

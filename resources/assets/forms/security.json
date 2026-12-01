@@ -1,0 +1,51 @@
+[
+    {
+        "@" : "switch",
+        "title" : "@require_unlock_title",
+        "description" : "@require_unlock_desc",
+        "key" : "requireUnlock"
+    },
+    {
+      "@" : "group",
+      "items" : [
+        {
+          "@" : "label",
+          "title" : "@tls",
+          "action" : {
+            "@" : "form",
+            "name" : "tls"
+          }
+        }
+      ]
+    },
+    {
+        "@" : "group",
+        "title" : "@srtp",
+        "items" : [
+          {
+            "@" : "label",
+            "title" : "@sdes",
+            "action" : {
+              "@" : "form",
+              "name" : "sdes"
+            }
+          },
+          {
+            "@" : "label",
+            "title" : "@zrtp",
+            "action" : {
+              "@" : "form",
+              "name" : "zrtp"
+            }
+          },
+          {
+            "@" : "label",
+            "title" : "@dtls",
+            "action" : {
+              "@" : "form",
+              "name" : "dtls"
+            }
+          }
+        ]
+    }
+]

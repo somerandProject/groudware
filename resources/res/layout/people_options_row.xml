@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/contact_row" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/contact_icon" android:layout_width="@dimen/dimen_stream_icon" android:layout_height="@dimen/dimen_stream_icon" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:contentDescription="@string/qd_photo" android:layout_marginStart="8.0dip" android:layout_marginEnd="16.0dip" />
+        <TextView android:id="@id/admin_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/group_admin" android:layout_alignTop="@id/contact_icon" android:layout_alignParentEnd="true" style="@style/GroupAdminStyle" />
+        <TextView android:textColor="@color/contact_text_color" android:ellipsize="end" android:id="@id/contact_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" android:layout_alignTop="@id/contact_icon" android:textAlignment="viewStart" android:layout_marginEnd="3.0dip" android:layout_toStartOf="@id/admin_view" android:layout_toEndOf="@id/contact_icon" style="@style/PeopleOptionMainTextStyle" />
+        <TextView android:textColor="#ff999999" android:ellipsize="end" android:id="@id/contact_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:maxLines="1" android:lines="1" android:layout_below="@id/contact_name" android:textDirection="ltr" android:layout_toStartOf="@id/admin_view" android:layout_toEndOf="@id/contact_icon" style="@style/PeopleOptionTextStyle" />
+    </RelativeLayout>
+</LinearLayout>

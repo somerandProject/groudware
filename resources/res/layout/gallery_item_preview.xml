@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:gui="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/item_container" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/thumbnail_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:contentDescription="@string/gallery_thumbnail" />
+        <ImageView android:id="@id/overlay_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/gallery_overlay" android:contentDescription="@string/gallery_thumbnail_overlay" />
+        <FrameLayout android:id="@id/selected_overlay_view" android:background="@drawable/album_item_overlay" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:layout_gravity="center" android:layout_width="36.0dip" android:layout_height="36.0dip" android:contentDescription="@string/album_item_picked" gui:srcCompat="@drawable/ic_done_24dp" />
+        </FrameLayout>
+        <ImageView android:id="@id/media_type" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="6.0dip" android:layout_alignParentBottom="true" android:contentDescription="@string/item_media_type" android:layout_marginStart="4.0dip" gui:srcCompat="@drawable/ic_videocam_24dp" />
+        <TextView android:textColor="@color/white_color" android:id="@id/count_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:layout_alignParentBottom="true" android:fontFamily="@string/font_regular" android:layout_marginEnd="4.0dip" android:layout_alignParentEnd="true" />
+        <TextView android:textColor="@color/white_color" android:ellipsize="end" android:id="@id/name_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:lines="1" android:layout_alignParentBottom="true" android:fontFamily="@string/font_regular" android:layout_marginStart="4.0dip" android:layout_toStartOf="@id/count_view" />
+    </RelativeLayout>
+</FrameLayout>

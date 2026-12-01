@@ -1,0 +1,43 @@
+[
+  {
+    "@": "group",
+    "title": "@sas_type",
+    "items": [
+      {
+        "@": "switch",
+        "title": "@prefer_two",
+        "key": "preferBase256Sas",
+        "description": "@you_can_select"
+      },
+      {
+        "@": "select",
+        "title": "@security_level",
+        "key": "zrtpAcceptableSecurityLevel",
+        "description": "@zrtp_security_description",
+        "options": [
+          {
+            "title": "High",
+            "value": "high"
+          },
+          {
+            "title": "Low",
+            "value": "low"
+          },
+          {
+            "title": "Ultra High",
+            "value": "ultra"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@" : "button",
+    "title" : "@clear_zrtp_cache",
+    "description" : "@clears_all_shared",
+    "action" : {
+        "@" : "clearZrtpCache"
+    }
+
+  }
+]

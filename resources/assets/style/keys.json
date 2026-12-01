@@ -1,0 +1,55 @@
+{
+    "@activity": "cz.acrobits.softphone.app.HomeActivity",
+    "@id": "keys",
+    "background": "@keys",
+    "rules": [
+        {
+            "@tag": "1",
+            "image": "@key_1"
+        },
+        {
+            "@tag": "2",
+            "image": "@key_2"
+        },
+        {
+            "@tag": "3",
+            "image": "@key_3"
+        },
+        {
+            "@tag": "4",
+            "image": "@key_4"
+        },
+        {
+            "@tag": "5",
+            "image": "@key_5"
+        },
+        {
+            "@tag": "6",
+            "image": "@key_6"
+        },
+        {
+            "@tag": "7",
+            "image": "@key_7"
+        },
+        {
+            "@tag": "8",
+            "image": "@key_8"
+        },
+        {
+            "@tag": "9",
+            "image": "@key_9"
+        },
+        {
+            "@tag": "*",
+            "image": "@key_star"
+        },
+        {
+            "@tag": "0",
+            "image": "@key_0"
+        },
+        {
+            "@tag": "#",
+            "image": "@key_hash"
+        }
+    ]
+}

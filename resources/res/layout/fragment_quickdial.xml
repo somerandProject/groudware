@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/qd_recycler" android:background="@color/contact_bg_color" android:paddingLeft="4.0dip" android:paddingTop="8.0dip" android:paddingRight="4.0dip" android:paddingBottom="100.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:id="@id/no_qd_view" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:layout_gravity="center" android:id="@id/no_qd_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/empty" style="@style/EmptyQuickdialText" />
+    </FrameLayout>
+    <com.google.android.material.floatingactionbutton.FloatingActionButton android:layout_gravity="end|bottom|center" android:id="@id/action_button" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_margin="16.0dip" android:contentDescription="@string/add_new_quick_dial" app:srcCompat="@drawable/ic_add_white_24dp" />
+</FrameLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@color/contact_bg_color" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/swipe_refresh_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dip">
+        <cz.acrobits.softphone.history.HistoryListView android:id="@id/history_list" android:layout_width="fill_parent" android:layout_height="fill_parent" android:cacheColorHint="#00000000" android:divider="@android:color/transparent" android:dividerHeight="@dimen/home_list_divider_height" />
+        <TextView android:textSize="18.0sp" android:gravity="center" android:id="@id/empty" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/history_empty" android:fontFamily="@string/font_regular" />
+        <com.google.android.material.floatingactionbutton.FloatingActionButton android:layout_gravity="bottom|center" android:id="@id/fab_to_start_history" android:focusable="true" android:visibility="invisible" android:clickable="true" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_margin="16.0dip" android:contentDescription="@string/histroy_filter_tb" android:backgroundTint="#33000000" app:borderWidth="0.0dip" app:elevation="0.0dip" app:pressedTranslationZ="0.0dip" app:srcCompat="@drawable/ic_up_arrow" />
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</FrameLayout>

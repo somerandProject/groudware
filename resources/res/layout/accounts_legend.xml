@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/subheading_txt_size" android:textStyle="bold" android:textColor="@color/group_name_text_color" android:id="@id/icon_legend" android:paddingTop="16.0dip" android:paddingBottom="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/forms_activity_accounts_icons" android:fontFamily="@string/font_regular" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" />
+    <LinearLayout android:layout_gravity="center" android:id="@id/layout_outgoing_call" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="4.0dip">
+        <ImageView android:id="@id/icon_legend_outgoing_call" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="4.0dip" android:contentDescription="@string/forms_activity_accounts_icon_default" android:layout_marginEnd="8.0dip" app:srcCompat="@drawable/phone_outgoing" />
+        <TextView android:textSize="@dimen/title_text" android:id="@id/txt_legend_outgoing_calls_des" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="4.0dip" android:text="@string/forms_activity_accounts_icon_default" android:layout_weight="0.8" android:fontFamily="@string/font_regular" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="center" android:id="@id/layout_incoming_call" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="4.0dip">
+        <ImageView android:id="@id/icon_legend_incoming_call" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="4.0dip" android:contentDescription="@string/forms_activity_accounts_icon_incoming" android:layout_marginEnd="8.0dip" app:srcCompat="@drawable/ic_incoming_calls" />
+        <TextView android:textSize="@dimen/title_text" android:id="@id/txt_legend_incoming_calls_des" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="4.0dip" android:text="@string/forms_activity_accounts_icon_incoming" android:layout_weight="0.8" android:fontFamily="@string/font_regular" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="center" android:id="@id/layout_push_call" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="4.0dip">
+        <ImageView android:id="@id/icon_legend_push_call" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="4.0dip" android:contentDescription="@string/forms_activity_accounts_icon_push" android:layout_marginEnd="8.0dip" app:srcCompat="@drawable/ico_incoming_push" />
+        <TextView android:textSize="@dimen/title_text" android:id="@id/txt_legend_push_calls_des" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="4.0dip" android:text="@string/forms_activity_accounts_icon_push" android:layout_weight="0.8" android:fontFamily="@string/font_regular" />
+    </LinearLayout>
+</LinearLayout>

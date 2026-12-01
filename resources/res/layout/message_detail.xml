@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/message_layout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:gui="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/topbarLayout" android:tag="toolbar" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar android:theme="@style/ToolbarPopup" android:id="@id/toolbar" android:layout_width="fill_parent" android:layout_height="?actionBarSize" gui:popupTheme="@style/ToolbarPopup" />
+        <FrameLayout android:layout_gravity="top" android:id="@id/address_view_container" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </FrameLayout>
+    <RelativeLayout android:id="@id/bottom_controls_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <LinearLayout android:orientation="vertical" android:id="@id/attachments_preview_container" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <cz.acrobits.softphone.message.MessagePreview android:layout_gravity="end" android:id="@id/process_message_preview" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="10.0dip" />
+            <FrameLayout android:id="@id/message_attachments_view_container" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <FrameLayout android:id="@id/recorder_view_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="4.0dip" android:layout_below="@id/attachments_preview_container" android:layout_alignWithParentIfMissing="true" />
+        <TextView android:gravity="center_horizontal" android:id="@id/alert_view" android:padding="12.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/you_cannot_send_msg" android:layout_below="@id/attachments_preview_container" android:layout_centerHorizontal="true" android:layout_alignWithParentIfMissing="true" style="@style/GroupAlertStyle" />
+        <RelativeLayout android:id="@id/msg_compose_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="4.0dip" android:layout_below="@id/attachments_preview_container" android:layout_alignWithParentIfMissing="true">
+            <com.google.android.material.floatingactionbutton.FloatingActionButton android:id="@id/send_button" android:focusable="true" android:clickable="true" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_centerVertical="true" android:contentDescription="@string/send_message" android:layout_marginStart="@dimen/message_item_edge_margin" android:layout_marginEnd="@dimen/message_item_edge_margin" android:layout_alignParentEnd="true" gui:elevation="1.0dip" />
+            <cz.acrobits.softphone.message.MessageTextView android:id="@id/message_text_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="4.0dip" android:layout_marginStart="@dimen/message_item_edge_margin" android:layout_toStartOf="@id/send_button" />
+            <FrameLayout android:id="@id/gallery_view" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/send_button" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip" android:layout_above="@id/bottom_controls_container" android:layout_below="@id/topbarLayout">
+        <ListView android:id="@id/conversation_list" android:longClickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@android:color/transparent" android:cacheColorHint="@android:color/transparent" android:fastScrollEnabled="true" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/message_text_color" android:gravity="center" android:id="@id/no_message" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/lbl_no_messages_to" android:fontFamily="@string/font_regular" android:textAlignment="gravity" />
+    </RelativeLayout>
+</RelativeLayout>

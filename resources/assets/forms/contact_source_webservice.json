@@ -1,0 +1,90 @@
+[
+    {
+        "@" : "group",
+        "title" : "@form_account_display_name",
+        "items" : [
+            {
+                "@" : "input",
+                "title" : "@contact_source_webservice_title",
+                "key" : "wsContactsTitle"
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@contact_source_webservice_parameters",
+        "items" : [
+            {
+                "@" : "input",
+                "title" : "@contact_source_webservice_url",
+                "type" : "url",
+                "key" : "wsContactsUrl"
+            },
+            {
+                "@" : "select",
+                "title" : "@contact_source_webservice_method",
+                "key" : "wsContactsMethod",
+                "options" : [
+                    {
+                        "title" : "@method_get",
+                        "value" : "GET"
+                    },
+                    {
+                        "title" : "@method_post",
+                        "value" : "POST"
+                    }
+                ]
+            },
+            {
+                "@" : "input",
+                "title" : "@contact_source_webservice_content_type",
+                "type" : "url",
+                "key" : "wsContactsContentType"
+            },
+            {
+                "@" : "input",
+                "title" : "@post_data",
+                "key" : "wsContactsPostData",
+                "condition" : {
+                    "@" : "match",
+                    "key" : "wsContactsMethod",
+                    "value" : "POST"
+                }
+            },
+            {
+                "@" : "input",
+                "title" : "@contact_source_webservice_auth_username",
+                "key" : "wsContactsAuthUsername"
+            },
+            {
+                "@" : "input",
+                "title" : "@contact_source_webservice_auth_password",
+                "key" : "wsContactsAuthPassword"
+            },
+            {
+                "@" : "input",
+                "title" : "@contact_source_webservice_xpath",
+                "key" : "wsContactsXPath"
+            },
+            {
+                "@" : "input",
+                "title" : "@contact_source_webservice_refresh",
+                "type" : "number",
+                "key" : "wsContactsRefresh"
+            },
+            {
+                "@" : "input",
+                "title" : "@contact_source_webservice_keyword_mapping",
+                "key" : "wsContactsKeywordMapping"
+            },
+            {
+                "@" : "label",
+                "title" : "@contact_source_webservice_documentation",
+                "action" : {
+                    "@" : "link",
+                    "href" : "https://doc.acrobits.net/api/client/web_contacts.html"
+                }
+            }
+        ]
+    }
+]

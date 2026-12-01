@@ -1,0 +1,35 @@
+[
+    {
+        "@" : "reorder",
+        "title" : "@contact_match_order_form_title",
+        "key" : "contactMatchOrder",
+        "minCount" : "1",
+        "hasDisabled" : true,
+        "titleEnabled" : "@contact_match_order_form_enabled_title",
+        "titleDisabled" : "@contact_match_order_form_disable_title",
+        "options" : [
+            {
+                "title" : "@contact_match_order_form_contacts_title",
+                "value" : "contacts"
+            },
+            {
+                "title" : "@contact_match_order_form_smart_contacts_title",
+                "value" : "smartContacts",
+                "condition": {
+                    "@": "accountLevelPrefKey",
+                    "key": "smartContactsEnabled2",
+                    "accountFilter": "anyEnabled",
+                    "value": true
+                }
+            },
+            {
+                "title" : "@contact_match_order_form_qd_title",
+                "value" : "qd"
+            },
+            {
+                "title" : "@contact_match_order_form_display_name_title",
+                "value" : "displayName"
+            }
+        ]
+    }
+]

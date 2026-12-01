@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/delete_recording" android:title="@string/delete" />
+    <item android:id="@id/share_recording" android:title="@string/share" />
+    <item android:id="@id/protect_recording" android:title="@string/prevent_auto_delete" />
+</menu>

@@ -1,0 +1,259 @@
+[
+    {
+        "@" : "group",
+        "title" : "@account_settings",
+        "items" : [
+            {
+                "@" : "label",
+                "icon" : "@ic_account",
+                "title" : "@accounts",
+                "action" : {
+                    "@" : "form",
+                    "type" : "accountList"
+                }
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@notifications_group",
+        "items" : [
+            {
+                "@" : "select",
+                "title" : "@incoming_calls",
+                "icon" : "@ic_incoming_calls",
+                "key" : "icm",
+                "condition" : {
+                    "@" : "supportGooglePlay",
+                    "negate" : false
+                },
+                "options" : [
+                    {
+                        "title" : "@icm_push",
+                        "value" : "push"
+                    },
+		            {
+                        "title" : "@icm_standard",
+                        "value" : "keepAwake"
+                    },
+                    {
+                        "title" : "@icm_off",
+                        "value" : "off"
+                    }
+                ]
+            },
+            {
+                "@" : "select",
+                "title" : "@incoming_calls",
+                "icon" : "@ic_incoming_calls",
+                "key" : "icm",
+                "condition" : {
+                    "@" : "supportGooglePlay",
+                    "negate" : true
+                },
+                "options" : [
+                    {
+                        "title" : "@icm_standard",
+                        "value" : "keepAwake"
+                    },
+                    {
+                        "title" : "@icm_off",
+                        "value" : "off"
+                    }
+                ]
+            },
+            {
+                "@" : "permission",
+                "title" : "@alarm_reminders_permission_needed",
+                "description" : "@alarm_reminders_permission_description",
+                "permission" : "permission.schedule_exact_alarm",
+                "showIfGranted" : false,
+                "condition" : {
+                    "@" : "and",
+                    "operands" :
+                    [
+                        {
+                            "@" : "match",
+                            "key" : "icm",
+                            "value" : "keepAwake"
+                        },
+                        {
+                            "@" : "permission",
+                            "permission" : "permission.schedule_exact_alarm"
+                        }
+                    ]
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@notification_settings",
+                "icon" : "@ic_notification",
+                "action" : {
+                    "@" : "notificationSettings"
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@push_test",
+                "icon" : "@ic_notif_test",
+                "action" : {
+                    "@" : "form",
+                    "name" : "push_test"
+                },
+                "condition" : {
+                    "@" : "match",
+                    "key" : "icm",
+                    "value" : "push"
+                }
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@program_settings",
+        "items" : [
+            {
+                "@" : "label",
+                "icon" : "@ic_preference",
+                "title" : "@preferences",
+                "action" : {
+                    "@" : "form",
+                    "name" : "preferences"
+                }
+            },
+            {
+                "@" : "label",
+                "icon" : "@ic_add_ons",
+                "title" : "@addons",
+                "action" : {
+                    "@" : "form",
+                    "type" : "addons"
+                }
+            },
+            {
+                "@" : "label",
+                "icon" : "@form_permissions",
+                "title" : "@form_permissions",
+                "action" : {
+                    "@" : "form",
+                    "type" : "permission"
+                }
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@troubleshooting",
+        "items" : [
+            {
+                "@" : "label",
+                "icon" : "@ic_history_backup",
+                "title" : "@event_history",
+                "condition" : {
+                    "@" : "eventHistoryBackupAvailable"
+                },
+                "action" : {
+                    "@" : "eventHistoryBackup"
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@sip_log",
+                "icon" : "@ic_logs",
+                "condition" : {
+                    "@" : "match",
+                    "key" : "sipTrafficLogging",
+                    "value" : true
+                },
+                "action" : {
+                    "@" : "form",
+                    "type" : "sipLog"
+                }
+            }
+        ],
+        "condition" : {
+            "@" : "or",
+            "operands" : [
+                {
+                    "@" : "match",
+                    "key" : "sipTrafficLogging",
+                    "value" : true
+                },
+                {
+                    "@" : "eventHistoryBackupAvailable"
+                }
+            ]
+        }
+    },
+    {
+        "@" : "group",
+        "title" : "@information",
+        "items" : [
+            {
+                "@" : "label",
+                "icon" : "@ic_directions",
+                "title" : "@backgrounding_tips",
+                "action" : {
+                    "@" : "form",
+                    "name" : "backgrounding_tips"
+                }
+            },
+            {
+                "@" : "label",
+                "icon" : "@ic_about",
+                "title" : "@about",
+                "action" : {
+                    "@" : "form",
+                    "type" : "about"
+                }
+            },
+            {
+                "@" : "label",
+                "icon" : "@ic_privacy",
+                "title" : "@privacy_policy",
+                "action" : {
+                    "@" : "acrobitsPolicy"
+                }
+            },
+            {
+                "@" : "label",
+                "title" : "@help",
+                "icon" : "@ic_help",
+                "action" : {
+                    "@" : "link",
+                    "href" : "https://faq.acrobits.net/kb-tickets/new"
+                }
+            },
+            {
+                "@" : "label",
+                "icon" : "@ic_usage",
+                "title" : "@usage",
+                "action" : {
+                    "@": "form",
+                    "type": "usage"
+                }
+            },
+            {
+                "@" : "label",
+                "icon" : "@ic_share",
+                "title" : "@share_with_friends",
+                "action" : {
+                    "@" : "form",
+                    "name" : "share"
+                }
+            }
+        ]
+    },
+    {
+        "@" : "group",
+        "title" : "@form_diagnostics",
+        "items" : [
+            {
+                "@" : "switch",
+                "title" : "@form_diagnostics_title",
+                "description" : "@form_diagnostics_description",
+                "key" : "collectDiagnosticData"
+            }
+        ]
+    }
+]

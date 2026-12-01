@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" style="@style/WizardColors"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/wizard_google_play_title" style="@style/WizardPermTitle" />
+    <TextView android:id="@id/description" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/wizard_google_play_push_description" style="@style/WizardPermText" />
+    <RadioGroup android:id="@id/call_mode_radio_group" android:layout_width="fill_parent" android:layout_height="wrap_content" android:checkedButton="@id/radio_button_1" android:layout_marginStart="10.0dip">
+        <RadioButton android:id="@id/radio_button_standard" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="10.0dip" android:text="@string/wizard_google_play_icm_standard_description" />
+        <RadioButton android:id="@id/radio_button_off" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="10.0dip" android:text="@string/wizard_google_play_icm_off_description" />
+    </RadioGroup>
+    <ImageView android:id="@id/image" android:padding="20.0dip" android:layout_width="fill_parent" android:layout_height="0.0dip" android:src="@drawable/ic_google_play" android:scaleType="fitCenter" android:layout_weight="1.0" android:importantForAccessibility="no" />
+</LinearLayout>

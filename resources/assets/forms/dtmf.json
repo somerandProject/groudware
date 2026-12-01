@@ -1,0 +1,30 @@
+[
+    {
+        "@" : "dtmf",
+        "minCount" : "1",
+        "titleEnabled" : "@enabled_dtmf_modes",
+        "titleDisabled" : "@disabled_dtmf_modes",
+        "description" : "@drag_drop_between",
+	    "key" : "dtmfOrder",
+        "options" : [
+            {
+                "title" : "@dtmf_rfc_2833",
+                "value" : "rfc2833"
+            },
+            {
+                "title" : "@dtmf_sip_info",
+                "value" : "info"
+            },
+            {
+                "title" : "@audio",
+                "value" : "audio"
+            }
+        ]
+    },
+    {
+        "@" : "switch",
+        "title" : "@send_all_enabled",
+        "description" : "@when_turned_on",
+        "key" : "dtmfAll"
+    }
+]
