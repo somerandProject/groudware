@@ -1,0 +1,811 @@
+// rea decompile_all
+// name: FUN_00d2bf24
+// address: 0xd2bf24
+// body: available
+// range: 0xd2bf24-0xd2ceb7 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 220d7d1b9209fbe6aa232503496f57d239b1599944ed95f51ef4b1b2c144cf17
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void FUN_00d2bf24(long *param_1,undefined8 param_2,undefined8 param_3,undefined8 *param_4,
+                 undefined8 param_5,undefined8 param_6,undefined4 param_7,long param_8)
+
+{
+  char *pcVar1;
+  uint uVar2;
+  int iVar3;
+  undefined1 auVar4 [16];
+  undefined1 auVar5 [16];
+  void *pvVar6;
+  int iVar7;
+  undefined8 uVar8;
+  undefined8 *puVar9;
+  long *plVar10;
+  long *plVar11;
+  long *plVar12;
+  undefined4 uVar13;
+  long lVar14;
+  undefined *puVar15;
+  undefined1 auVar16 [16];
+  char *local_158;
+  undefined4 local_150;
+  char *local_148;
+  undefined4 local_140;
+  char *local_138;
+  int local_130;
+  void *local_108;
+  undefined *local_100;
+  undefined4 uStack_f8;
+  undefined4 uStack_f4;
+  char *local_f0;
+  undefined8 uStack_e8;
+  char *local_e0;
+  undefined4 local_d8;
+  undefined8 local_d0;
+  undefined8 uStack_c8;
+  undefined *local_c0;
+  undefined8 uStack_b8;
+  char *local_b0;
+  undefined4 uStack_a8;
+  undefined4 uStack_a4;
+  undefined8 local_a0;
+  undefined4 uStack_98;
+  undefined4 uStack_94;
+  undefined2 uStack_90;
+  undefined2 uStack_8e;
+  undefined4 uStack_8c;
+  undefined2 uStack_88;
+  undefined6 uStack_86;
+  undefined4 uStack_80;
+  undefined3 uStack_7c;
+  long *local_78;
+  
+  local_108 = (void *)*param_4;
+  *param_4 = 0;
+                    /* try { // try from 00d2bf68 to 00d2bf6f has its CatchHandler @ 00d2cfb0 */
+  FUN_00d67da0();
+  pvVar6 = local_108;
+  if (local_108 != (void *)0x0) {
+    FUN_00d9cb08(local_108);
+    operator_delete(pvVar6);
+  }
+  *(undefined4 *)(param_1 + 0x131) = 0;
+  local_108 = (void *)0xffffffffffffffff;
+  param_1[0x130] = 0;
+  param_1[0x12f] = 0;
+  param_1[0x137] = 0;
+  param_1[0x136] = 0;
+  param_1[0x139] = 0;
+  param_1[0x138] = 0;
+  param_1[0x13b] = 0;
+  param_1[0x13a] = 0;
+  param_1[0x13d] = 0;
+  param_1[0x13c] = 0;
+  param_1[0x13f] = 0;
+  param_1[0x13e] = 0;
+  param_1[0x137] = (long)param_1 + 0x9c4;
+  param_1[0x13e] = (long)param_1 + 0x9fc;
+  param_1[0x14c] = param_8;
+  param_1[0x13c] = (long)param_1 + 0x9ec;
+  param_1[0x146] = 0;
+  param_1[0x145] = 0;
+  param_1[0x1b2] = 0;
+  param_1[0x1b1] = 0;
+  param_1[0x1b4] = 0;
+  param_1[0x1b3] = 0;
+  lVar14 = *param_1;
+  param_1[0x143] = (long)param_1 + 0xa24;
+  param_1[0x150] = (long)param_1 + 0xa8c;
+  param_1[0x1b0] = 0;
+  param_1[0x1af] = 0;
+  param_1[0x14e] = 0;
+  param_1[0x14d] = 0;
+  param_1[0x141] = 0;
+  param_1[0x140] = 0;
+  param_1[0x152] = (long)param_1 + 0xa9c;
+  param_1[0x16f] = (long)param_1 + 0xb84;
+  param_1[0x142] = 0;
+  param_1[0x155] = (long)param_1 + 0xab4;
+  param_1[0x173] = (long)param_1 + 0xba4;
+  *(undefined8 *)((long)param_1 + 0x9d4) = 0;
+  *(undefined8 *)((long)param_1 + 0x9cc) = 0;
+  param_1[0x157] = (long)param_1 + 0xac4;
+  param_1[0x178] = (long)param_1 + 0xbcc;
+  *(undefined8 *)((long)param_1 + 0xa0c) = 0;
+  *(undefined8 *)((long)param_1 + 0xa04) = 0;
+  param_1[0x15a] = (long)param_1 + 0xadc;
+  param_1[0x17a] = (long)param_1 + 0xbdc;
+  *(int *)((long)param_1 + 0xa3c) = (int)((ulong)param_6 >> 0x20);
+  param_1[0x15c] = (long)param_1 + 0xaec;
+  param_1[0x182] = (long)param_1 + 0xc1c;
+  *(undefined8 *)((long)param_1 + 0xb5c) = 0x200000002;
+  *(undefined8 *)((long)param_1 + 0xb54) = 0x200000000;
+  param_1[0x15f] = (long)param_1 + 0xb04;
+  param_1[0x186] = (long)param_1 + 0xc3c;
+  *(undefined8 *)((long)param_1 + 0xb1c) = 0;
+  param_1[0x161] = (long)param_1 + 0xb14;
+  param_1[0x18b] = (long)param_1 + 0xc64;
+  *(undefined8 *)((long)param_1 + 0xbb4) = 0;
+  param_1[0x165] = (long)param_1 + 0xb34;
+  param_1[0x18d] = (long)param_1 + 0xc74;
+  *(undefined8 *)((long)param_1 + 0xbf4) = 0x200000002;
+  *(undefined8 *)((long)param_1 + 0xbec) = 0x200000000;
+  param_1[0x167] = (long)param_1 + 0xb44;
+  *(undefined8 *)((long)param_1 + 0xc4c) = 0;
+  *(undefined8 *)((long)param_1 + 0xc8c) = 0x200000002;
+  *(undefined8 *)((long)param_1 + 0xc84) = 0x200000000;
+  *(undefined4 *)((long)param_1 + 0xb64) = 2;
+  *(undefined4 *)((long)param_1 + 0xbfc) = 2;
+  *(undefined4 *)((long)param_1 + 0xc94) = 2;
+  *(undefined4 *)((long)param_1 + 0xd2c) = 2;
+  *(undefined8 *)((long)param_1 + 0xce4) = 0;
+  *(undefined8 *)((long)param_1 + 0xd24) = 0x200000002;
+  *(undefined8 *)((long)param_1 + 0xd1c) = 0x200000000;
+  param_1[0x1a8] = (long)param_1 + 0xd4c;
+  param_1[0x1c8] = 0;
+  param_1[0x1c7] = 0;
+  param_1[0x1ca] = 0;
+  param_1[0x1c9] = 0;
+  param_1[0x1c6] = 0;
+  param_1[0x1c5] = 0;
+  param_1[0x1ac] = (long)param_1 + 0xd6c;
+  *(undefined8 *)((long)param_1 + 0xd9c) = 0;
+  *(undefined8 *)((long)param_1 + 0xd94) = 0;
+  param_1[0x195] = (long)param_1 + 0xcb4;
+  param_1[0x1b0] = (long)param_1 + 0xd8c;
+  *(undefined8 *)((long)param_1 + 0xe04) = 0;
+  *(undefined8 *)((long)param_1 + 0xdfc) = 0;
+  param_1[0x199] = (long)param_1 + 0xcd4;
+  param_1[0x1b5] = (long)param_1 + 0xdb4;
+  *(undefined8 *)((long)param_1 + 0xe4c) = 0;
+  *(undefined8 *)((long)param_1 + 0xe44) = 0;
+  param_1[0x200] = 0;
+  param_1[0x1ff] = 0;
+  param_1[0x202] = 0;
+  param_1[0x201] = 0;
+  param_1[0x1b9] = (long)param_1 + 0xdd4;
+  param_1[0x1fc] = 0;
+  param_1[0x1fb] = 0;
+  param_1[0x1fe] = 0;
+  param_1[0x1fd] = 0;
+  param_1[0x1d8] = (long)param_1 + 0xecc;
+  param_1[0x1bd] = (long)param_1 + 0xdf4;
+  param_1[0x1f8] = 0;
+  param_1[0x1f7] = 0;
+  param_1[0x1fa] = 0;
+  param_1[0x1f9] = 0;
+  param_1[500] = 0;
+  param_1[499] = 0;
+  param_1[0x1f6] = 0;
+  param_1[0x1f5] = 0;
+  param_1[0x1c2] = (long)param_1 + 0xe1c;
+  param_1[0x1f0] = 0;
+  param_1[0x1ef] = 0;
+  param_1[0x1f2] = 0;
+  param_1[0x1f1] = 0;
+  param_1[0x1ec] = 0;
+  param_1[0x1eb] = 0;
+  param_1[0x1ee] = 0;
+  param_1[0x1ed] = 0;
+  param_1[0x1c6] = (long)param_1 + 0xe3c;
+  param_1[0x1e8] = 0;
+  param_1[0x1e7] = 0;
+  param_1[0x1ea] = 0;
+  param_1[0x1e9] = 0;
+  param_1[0x1e4] = 0;
+  param_1[0x1e3] = 0;
+  param_1[0x1e6] = 0;
+  param_1[0x1e5] = 0;
+  param_1[0x1cb] = (long)param_1 + 0xe64;
+  param_1[0x1e0] = 0;
+  param_1[0x1df] = 0;
+  param_1[0x1e2] = 0;
+  param_1[0x1e1] = 0;
+  param_1[0x1cf] = (long)param_1 + 0xe84;
+  param_1[0x19e] = (long)param_1 + 0xcfc;
+  param_1[0x20a] = 0;
+  param_1[0x209] = 0;
+  param_1[0x1d3] = (long)param_1 + 0xea4;
+  param_1[0x1a0] = (long)param_1 + 0xd0c;
+  param_1[0x21c] = 0;
+  param_1[0x21b] = 0;
+  param_1[0x1df] = (long)param_1 + 0xf04;
+  param_1[0x1e1] = (long)param_1 + 0xf14;
+  param_1[0x1b7] = (long)param_1 + 0xdc4;
+  param_1[0x212] = 0;
+  param_1[0x211] = 0;
+  param_1[0x1e3] = (long)param_1 + 0xf24;
+  param_1[0x1e7] = (long)param_1 + 0xf44;
+  param_1[0x1cd] = (long)param_1 + 0xe74;
+  param_1[0x1e9] = (long)param_1 + 0xf54;
+  param_1[0x222] = 0;
+  param_1[0x221] = 0;
+  param_1[0x21e] = 0;
+  param_1[0x21d] = 0;
+  param_1[0x1f2] = 0;
+  param_1[0x1f1] = 0;
+  param_1[0x1ed] = (long)param_1 + 0xf74;
+  param_1[0x1e5] = (long)param_1 + 0xf34;
+  param_1[500] = (long)param_1 + 0xfac;
+  param_1[0x228] = 0;
+  param_1[0x227] = 0;
+  param_1[0x224] = 0;
+  param_1[0x223] = 0;
+  param_1[0x1f2] = (long)param_1 + 0xf9c;
+  param_1[0x1f9] = (long)param_1 + 0xfd4;
+  param_1[0x1eb] = (long)param_1 + 0xf64;
+  param_1[0x22a] = 0;
+  param_1[0x229] = 0;
+  param_1[0x1fb] = (long)param_1 + 0xfe4;
+  param_1[0x1fe] = 0;
+  param_1[0x1fd] = 0;
+  param_1[0x214] = 0;
+  param_1[0x213] = 0;
+  param_1[0x20c] = 0;
+  param_1[0x20b] = 0;
+  param_1[0x1f0] = 0;
+  param_1[0x1ef] = 0;
+  plVar11 = param_1 + 0x207;
+  param_1[0x204] = 0;
+  param_1[0x203] = 0;
+  param_1[0x206] = 0;
+  param_1[0x205] = 0;
+  param_1[0x220] = 0;
+  param_1[0x21f] = 0;
+  param_1[0x210] = 0;
+  param_1[0x20f] = 0;
+  param_1[0x218] = 0;
+  param_1[0x217] = 0;
+  param_1[0x21a] = 0;
+  param_1[0x219] = 0;
+  param_1[0x226] = 0;
+  param_1[0x225] = 0;
+  param_1[0x20e] = 0;
+  param_1[0x20d] = 0;
+  param_1[0x216] = 0;
+  param_1[0x215] = 0;
+  param_1[0x208] = 0;
+  *plVar11 = 0;
+  *plVar11 = (long)param_1 + 0x1044;
+  param_1[0x21a] = 0;
+  param_1[0x219] = 0;
+  param_1[0x218] = 0;
+  param_1[0x217] = 0;
+  param_1[0x209] = (long)param_1 + 0x1054;
+  param_1[0x20d] = (long)param_1 + 0x1074;
+  *(undefined1 *)(param_1 + 0x220) = 0;
+  param_1[0x21c] = (long)param_1 + 0x10ec;
+  param_1[0x213] = (long)param_1 + 0x10a4;
+  param_1[0x223] = (long)param_1 + 0x1124;
+  param_1[0x221] = (long)param_1 + 0x1114;
+  param_1[0x21a] = (long)param_1 + 0x10dc;
+  param_1[0x22e] = 0;
+  param_1[0x22d] = 0;
+  param_1[0x20b] = (long)param_1 + 0x1064;
+  param_1[0x20f] = (long)param_1 + 0x1084;
+  param_1[0x22c] = 0;
+  param_1[0x22b] = 0;
+  param_1[0x133] = 0;
+  param_1[0x132] = 0;
+  param_1[0x135] = 0;
+  param_1[0x134] = 0;
+  param_1[0x13d] = 0;
+  param_1[0x144] = 0;
+  *(int *)(param_1 + 0x147) = (int)param_6;
+  param_1[0x14a] = 0;
+  param_1[0x149] = 0;
+  param_1[0x148] = 0;
+  *(undefined4 *)(param_1 + 0x14b) = param_7;
+  param_1[0x151] = 0;
+  *(undefined2 *)(param_1 + 0x14f) = 0;
+  *(undefined1 *)((long)param_1 + 0xa8c) = 0;
+  param_1[0x153] = 0;
+  *(undefined1 *)((long)param_1 + 0xa9c) = 0;
+  *(undefined2 *)(param_1 + 0x154) = 0;
+  param_1[0x156] = 0;
+  *(undefined1 *)((long)param_1 + 0xab4) = 0;
+  param_1[0x158] = 0;
+  *(undefined1 *)((long)param_1 + 0xac4) = 0;
+  *(undefined2 *)(param_1 + 0x159) = 0;
+  param_1[0x15b] = 0;
+  *(undefined1 *)((long)param_1 + 0xadc) = 0;
+  param_1[0x15d] = 0;
+  *(undefined1 *)((long)param_1 + 0xaec) = 0;
+  *(undefined2 *)(param_1 + 0x15e) = 0;
+  param_1[0x160] = 0;
+  *(undefined1 *)((long)param_1 + 0xb04) = 0;
+  param_1[0x162] = 0;
+  *(undefined1 *)((long)param_1 + 0xb14) = 0;
+  *(undefined1 *)(param_1 + 0x163) = 0;
+  param_1[0x166] = 0;
+  *(undefined1 *)((long)param_1 + 0xb34) = 0;
+  param_1[0x168] = 0;
+  *(undefined1 *)((long)param_1 + 0xb44) = 0;
+  *(undefined4 *)(param_1 + 0x16a) = 0;
+  param_1[0x169] = 0;
+  *(undefined2 *)(param_1 + 0x16d) = 0;
+  *(undefined1 *)((long)param_1 + 0xb6a) = 0;
+  *(undefined1 *)(param_1 + 0x16e) = 0;
+  param_1[0x170] = 0;
+  *(undefined1 *)((long)param_1 + 0xb84) = 0;
+  *(undefined2 *)(param_1 + 0x171) = 0;
+  *(undefined1 *)(param_1 + 0x172) = 0;
+  param_1[0x174] = 0;
+  *(undefined1 *)((long)param_1 + 0xba4) = 0;
+  *(undefined2 *)(param_1 + 0x175) = 0;
+  *(undefined1 *)(param_1 + 0x176) = 0;
+  param_1[0x179] = 0;
+  *(undefined1 *)((long)param_1 + 0xbcc) = 0;
+  param_1[0x17b] = 0;
+  *(undefined1 *)((long)param_1 + 0xbdc) = 0;
+  *(undefined4 *)(param_1 + 0x17d) = 0;
+  param_1[0x17c] = 0;
+  *(undefined2 *)(param_1 + 0x180) = 0;
+  *(undefined1 *)((long)param_1 + 0xc02) = 0;
+  *(undefined1 *)(param_1 + 0x181) = 0;
+  param_1[0x183] = 0;
+  *(undefined1 *)((long)param_1 + 0xc1c) = 0;
+  *(undefined2 *)(param_1 + 0x184) = 0;
+  *(undefined1 *)(param_1 + 0x185) = 0;
+  param_1[0x187] = 0;
+  *(undefined1 *)((long)param_1 + 0xc3c) = 0;
+  *(undefined2 *)(param_1 + 0x188) = 0;
+  *(undefined1 *)(param_1 + 0x189) = 0;
+  param_1[0x18c] = 0;
+  *(undefined1 *)((long)param_1 + 0xc64) = 0;
+  param_1[0x18e] = 0;
+  *(undefined1 *)((long)param_1 + 0xc74) = 0;
+  *(undefined4 *)(param_1 + 400) = 0;
+  param_1[399] = 0;
+  *(undefined2 *)(param_1 + 0x193) = 0;
+  *(undefined1 *)((long)param_1 + 0xc9a) = 0;
+  *(undefined1 *)(param_1 + 0x194) = 0;
+  param_1[0x196] = 0;
+  *(undefined1 *)((long)param_1 + 0xcb4) = 0;
+  *(undefined2 *)(param_1 + 0x197) = 0;
+  *(undefined1 *)(param_1 + 0x198) = 0;
+  param_1[0x19a] = 0;
+  *(undefined1 *)((long)param_1 + 0xcd4) = 0;
+  *(undefined2 *)(param_1 + 0x19b) = 0;
+  *(undefined1 *)(param_1 + 0x19c) = 0;
+  param_1[0x19f] = 0;
+  *(undefined1 *)((long)param_1 + 0xcfc) = 0;
+  param_1[0x1a1] = 0;
+  *(undefined1 *)((long)param_1 + 0xd0c) = 0;
+  *(undefined4 *)(param_1 + 0x1a3) = 0;
+  param_1[0x1a2] = 0;
+  *(undefined2 *)(param_1 + 0x1a6) = 0;
+  *(undefined1 *)((long)param_1 + 0xd32) = 0;
+  *(undefined1 *)(param_1 + 0x1a7) = 0;
+  param_1[0x1a9] = 0;
+  *(undefined1 *)((long)param_1 + 0xd4c) = 0;
+  *(undefined2 *)(param_1 + 0x1aa) = 0;
+  *(undefined1 *)(param_1 + 0x1ab) = 0;
+  param_1[0x1ad] = 0;
+  *(undefined1 *)((long)param_1 + 0xd6c) = 0;
+  *(undefined2 *)(param_1 + 0x1ae) = 0;
+  param_1[0x1b6] = 0;
+  param_1[0x1b8] = 0;
+  param_1[0x1ba] = 0;
+  *(undefined2 *)(param_1 + 0x1bb) = 0;
+  *(undefined1 *)(param_1 + 0x1bc) = 0;
+  param_1[0x1be] = 0;
+  *(undefined4 *)(param_1 + 0x1bf) = 0;
+  *(undefined2 *)((long)param_1 + 0xe0c) = 0;
+  param_1[0x1c3] = 0;
+  *(undefined4 *)(param_1 + 0x1c4) = 0;
+  *(undefined1 *)((long)param_1 + 0xe24) = 0;
+  param_1[0x1cc] = 0;
+  param_1[0x1ce] = 0;
+  param_1[0x1d0] = 0;
+  *(undefined2 *)(param_1 + 0x1d1) = 0;
+  *(undefined1 *)(param_1 + 0x1d2) = 0;
+  param_1[0x1d4] = 0;
+  *(undefined4 *)(param_1 + 0x1d5) = 0;
+  *(undefined8 *)((long)param_1 + 0xeb4) = 0;
+  *(undefined8 *)((long)param_1 + 0xeac) = 0;
+  *(undefined2 *)((long)param_1 + 0xebc) = 0;
+  param_1[0x1d9] = 0;
+  *(undefined4 *)(param_1 + 0x1da) = 0;
+  *(undefined1 *)((long)param_1 + 0xed4) = 0;
+  param_1[0x1dc] = 0;
+  param_1[0x1db] = 0;
+  param_1[0x1de] = 0;
+  param_1[0x1dd] = 0;
+  param_1[0x1e2] = 0;
+  param_1[499] = 0;
+  param_1[0x1f5] = 0;
+  param_1[0x1f7] = 0;
+  param_1[0x1f6] = 0;
+  *(undefined1 *)(param_1 + 0x1f8) = 0;
+  *(undefined4 *)(param_1 + 0x1ff) = 0;
+  *(undefined4 *)(param_1 + 0x202) = 0;
+  param_1[0x201] = 0;
+  param_1[0x200] = 0;
+  param_1[0x20a] = 0;
+  param_1[0x211] = (long)param_1 + 0x1094;
+  param_1[0x215] = (long)param_1 + 0x10b4;
+  param_1[0x21b] = 0;
+  param_1[0x21d] = 0;
+  param_1[0x21f] = 0;
+  param_1[0x21e] = 0;
+  param_1[0x226] = 0;
+  param_1[0x225] = 0;
+  *(undefined4 *)(param_1 + 0x227) = 0;
+  *(undefined4 *)(param_1 + 0x22a) = 0;
+  param_1[0x229] = 0;
+  param_1[0x228] = 0;
+  param_1[0x230] = 0;
+  param_1[0x22f] = 0;
+  param_1[0x231] = 0;
+  *(undefined1 *)(param_1 + 0x232) = 1;
+  param_1[0x235] = 0;
+  param_1[0x234] = 0;
+  param_1[0x233] = 0;
+                    /* try { // try from 00d2c5e4 to 00d2c607 has its CatchHandler @ 00d2cff0 */
+  FUN_01202668(&local_a0,0);
+  lVar14 = FUN_01181944(lVar14 + 0x68,&local_a0);
+  iVar7 = FUN_012025c0(lVar14 + 4,0xfffe);
+  *(int *)((long)param_1 + 0x11cc) = (int)param_6;
+  *(int *)(param_1 + 0x236) = iVar7 + 1;
+  plVar10 = param_1 + 2;
+  param_1[0x238] = 0;
+  param_1[0x237] = 0;
+  *(undefined8 *)((long)param_1 + 0x11e4) = 0;
+  *(undefined2 *)(param_1 + 0x239) = 0;
+  *(undefined8 *)((long)param_1 + 0x11dc) = 0;
+  *(undefined8 *)((long)param_1 + 0x121c) = 0;
+  *(undefined4 *)(param_1 + 0x23a) = param_7;
+  *(undefined8 *)((long)param_1 + 0x1214) = 0;
+  *(undefined1 *)((long)param_1 + 0x11d4) = 0;
+  *(undefined4 *)(param_1 + 0x23b) = 0;
+  *(undefined4 *)((long)param_1 + 0x11ec) = 0;
+  *(undefined1 *)(param_1 + 0x23e) = 0;
+  *(undefined4 *)((long)param_1 + 0x11f4) = 0;
+  param_1[0x240] = 0;
+  param_1[0x23f] = 0;
+  *(undefined4 *)(param_1 + 0x241) = 0;
+  *(undefined1 *)((long)param_1 + 0x120c) = 0;
+  *(undefined4 *)(param_1 + 0x242) = 0;
+  *(undefined4 *)((long)param_1 + 0x1224) = 0;
+  *(undefined1 *)(param_1 + 0x245) = 0;
+  *(undefined4 *)((long)param_1 + 0x122c) = 0;
+  *(undefined4 *)(param_1 + 0x248) = 0;
+  param_1[0x246] = 0;
+  local_a0._0_4_ = 0x2be14f;
+  local_a0._4_4_ = 0;
+  param_1[0x247] = 0;
+  uStack_98 = 0xe;
+                    /* try { // try from 00d2c6b0 to 00d2c6bf has its CatchHandler @ 00d2cfa8 */
+  FUN_00d5024c(param_1 + 0x249,plVar10,&local_a0);
+  param_1[0x273] = 0;
+  uStack_98 = 0xe;
+  auVar16 = NEON_fmov(0x3fd0000000000000,8);
+  param_1[0x249] = (long)&PTR_FUN_013e6210;
+  param_1[0x24a] = (long)&PTR_LAB_013e6258;
+  param_1[0x275] = auVar16._8_8_;
+  param_1[0x274] = auVar16._0_8_;
+  local_a0._0_4_ = 0x288cd3;
+  local_a0._4_4_ = 0;
+                    /* try { // try from 00d2c6f8 to 00d2c707 has its CatchHandler @ 00d2cfa0 */
+  FUN_00d5024c(param_1 + 0x276,plVar10,&local_a0);
+  param_1[0x2b0] = 0;
+  *(undefined4 *)(param_1 + 0x2b2) = 0;
+  *(undefined1 *)((long)param_1 + 0x1594) = 0;
+  *(undefined1 *)((long)param_1 + 0x15fc) = 0;
+  param_1[0x276] = (long)&PTR_FUN_013e6298;
+  param_1[0x277] = (long)&PTR_LAB_013e62e0;
+  local_a0 = param_1 + 0x2c8;
+  param_1[0x2a1] = 0;
+  param_1[0x2a0] = 0;
+  param_1[0x2b1] = (long)param_1 + 0x1594;
+  param_1[0x2a3] = 0;
+  param_1[0x2a2] = 0;
+  param_1[0x2be] = (long)param_1 + 0x15fc;
+  param_1[0x2af] = 0;
+  param_1[0x2ae] = 0;
+  param_1[0x2ad] = 0;
+  param_1[0x2ac] = 0;
+  param_1[0x2ab] = 0;
+  param_1[0x2aa] = 0;
+  param_1[0x2a9] = 0;
+  param_1[0x2a8] = 0;
+  param_1[0x2a7] = 0;
+  param_1[0x2a6] = 0;
+  param_1[0x2a5] = 0;
+  param_1[0x2a4] = 0;
+  param_1[0x2b4] = 0;
+  param_1[0x2b3] = 0;
+  param_1[0x2b6] = 0;
+  param_1[0x2b5] = 0;
+  param_1[0x2b8] = 0;
+  param_1[0x2b7] = 0;
+  param_1[0x2ba] = 0;
+  param_1[0x2b9] = 0;
+  param_1[700] = 0;
+  param_1[699] = 0;
+  param_1[0x2bd] = 0;
+  *(undefined4 *)(param_1 + 0x2bf) = 0;
+  param_1[0x2c1] = 0;
+  param_1[0x2c0] = 0;
+  param_1[0x2c3] = 0;
+  param_1[0x2c2] = 0;
+  param_1[0x2c5] = 0;
+  param_1[0x2c4] = 0;
+  param_1[0x2c6] = (long)param_1;
+  *(undefined4 *)(param_1 + 0x2c7) = 0;
+  *(undefined1 *)((long)param_1 + 0x1664) = 0;
+  param_1[0x2cd] = 0;
+  param_1[0x2cf] = 0;
+  param_1[0x2ce] = 0;
+  param_1[0x2c9] = 0;
+  param_1[0x2c8] = 0;
+  param_1[0x2cb] = 0;
+  param_1[0x2ca] = 0;
+  *(undefined4 *)((long)param_1 + 0x165f) = 0;
+  uStack_98 = 8;
+                    /* try { // try from 00d2c7dc to 00d2c7e3 has its CatchHandler @ 00d2cf78 */
+  FUN_0120228c(0x1668,&local_a0);
+                    /* try { // try from 00d2c7ec to 00d2c7f3 has its CatchHandler @ 00d2cf70 */
+  FUN_00d2d528();
+  param_1[0x2d1] = 0;
+  plVar12 = *(long **)(*param_1 + 0x28);
+  param_1[0x2d2] = *plVar12;
+  lVar14 = plVar12[1];
+  param_1[0x2d3] = lVar14;
+  if (lVar14 != 0) {
+    FUN_013a0a00(1,lVar14 + 8);
+    plVar12 = *(long **)(*param_1 + 0x28);
+  }
+  param_1[0x2d4] = 0;
+  *(undefined1 *)(param_1 + 0x2d5) = 0;
+  param_1[0x2d6] = *plVar12;
+  lVar14 = plVar12[1];
+  param_1[0x2d7] = lVar14;
+  if (lVar14 != 0) {
+    FUN_013a0a00(1,lVar14 + 8);
+    plVar12 = *(long **)(*param_1 + 0x28);
+  }
+  param_1[0x2d8] = *plVar12;
+  lVar14 = plVar12[1];
+  param_1[0x2d9] = lVar14;
+  if (lVar14 != 0) {
+    FUN_013a0a00(1,lVar14 + 8);
+  }
+                    /* try { // try from 00d2c878 to 00d2c8a3 has its CatchHandler @ 00d2cfe4 */
+  uVar8 = FUN_0108f990(0);
+  FUN_01092b54(&local_138,"/builds/master/acrobits/siplib/src/Rtp.cpp",0x730000002a,plVar10,0,uVar8)
+  ;
+  if (local_138 != (char *)0x0) {
+    uVar2 = *(uint *)(param_1 + 0x131);
+    if (uVar2 < 7) {
+      local_c0 = (&PTR_s_NotInitialized_013e65f0)[(int)uVar2];
+      uVar13 = *(undefined4 *)(&DAT_002d8640 + (long)(int)uVar2 * 4);
+    }
+    else {
+      uVar13 = 3;
+      local_c0 = &DAT_002873af;
+    }
+    uStack_b8 = CONCAT44(uStack_b8._4_4_,uVar13);
+    uStack_a8 = 3;
+    local_a0._0_4_ = 0x2c6e94;
+    local_a0._4_4_ = 0;
+    uStack_98 = 5;
+    local_b0 = "%{}";
+                    /* try { // try from 00d2c910 to 00d2c9af has its CatchHandler @ 00d2cff8 */
+    FUN_008bcf9c(&local_138,&local_a0,&local_b0,&local_c0);
+    local_100 = &DAT_0029b1fb;
+    local_a0._0_4_ = 0;
+    local_a0._4_4_ = 0;
+    uStack_98 = 0;
+    uStack_f8 = 3;
+    auVar16._8_4_ = 3;
+    auVar16._0_8_ = &DAT_0029b1fb;
+    auVar16._12_4_ = uStack_f4;
+    local_b0 = (char *)0x0;
+    uStack_a8 = 0;
+    uStack_b8 = auVar16._8_8_;
+    local_c0 = &DAT_0029b1fb;
+    FUN_0117da1c(&local_a0,&local_b0,&local_100,&local_c0);
+    local_d0 = CONCAT44(local_a0._4_4_,(int)local_a0);
+    auVar5._8_4_ = uStack_98;
+    auVar5._0_8_ = local_d0;
+    auVar5._12_4_ = uStack_94;
+    pcVar1 = local_138 + 0x40;
+    uStack_c8 = auVar5._8_8_;
+    FUN_0117db64(pcVar1,&local_d0);
+    auVar4._8_4_ = uStack_a8;
+    auVar4._0_8_ = local_b0;
+    auVar4._12_4_ = uStack_a4;
+    local_d8 = 0x15;
+    local_e0 = "Rtp::Session::Session";
+    uStack_e8 = auVar4._8_8_;
+    local_f0 = local_b0;
+    FUN_0117d7a0(pcVar1,&local_e0,&local_f0);
+    FUN_0117dc58(pcVar1,&local_100);
+                    /* try { // try from 00d2c9b4 to 00d2c9ef has its CatchHandler @ 00d2cfd8 */
+    FUN_00d6885c(&local_c0,param_1 + 0x83);
+    local_b0 = "%{}";
+    uStack_98 = 9;
+    local_a0._0_4_ = 0x288301;
+    local_a0._4_4_ = 0;
+    uStack_a8 = 3;
+    uVar8 = FUN_008bcf9c(&local_138,&local_a0,&local_b0,&local_c0);
+    local_150 = 9;
+    local_148 = "Hold State";
+    local_140 = 10;
+    local_158 = "%{} / %{}";
+                    /* try { // try from 00d2ca1c to 00d2ca23 has its CatchHandler @ 00d2cf24 */
+    FUN_00d0693c(&local_d0,param_1 + 0x147);
+                    /* try { // try from 00d2ca28 to 00d2ca47 has its CatchHandler @ 00d2cfd4 */
+    FUN_00d0693c(&local_e0,(long)param_1 + 0xa3c);
+    uVar8 = FUN_00d2d69c(uVar8,&local_148,&local_158,&local_d0,&local_e0);
+    local_b0 = "%{}";
+    uStack_98 = 0xd;
+    local_a0._0_4_ = 0x2aebbf;
+    local_a0._4_4_ = 0;
+    uStack_a8 = 3;
+                    /* try { // try from 00d2ca6c to 00d2ca77 has its CatchHandler @ 00d2cf20 */
+    uVar8 = FUN_00d56fd8(uVar8,&local_a0,&local_b0,param_1 + 0x14b);
+    local_b0 = "RtpSettings";
+    uStack_a8 = 0xb;
+                    /* try { // try from 00d2ca90 to 00d2ca97 has its CatchHandler @ 00d2cf1c */
+    local_100 = (undefined *)FUN_0121b4a8(&local_b0);
+                    /* try { // try from 00d2ca9c to 00d2caa7 has its CatchHandler @ 00d2cee8 */
+    FUN_0122c578(&local_a0,&local_100);
+    if (*(int *)(local_100 + -4) != 0) {
+      puVar15 = local_100 + -8;
+      iVar7 = FUN_013a0a00(0xffffffff,puVar15);
+      if (iVar7 == 1) {
+        operator_delete__(puVar15);
+      }
+    }
+                    /* try { // try from 00d2cad8 to 00d2caf3 has its CatchHandler @ 00d2cfc4 */
+    FUN_00d9cc4c(param_1 + 4,&local_a0);
+    FUN_0122cb4c(&local_f0,&local_a0,2,0);
+    FUN_0122c6f4(&local_a0);
+    local_b0 = "%{}";
+    uStack_98 = 8;
+    local_a0._0_4_ = 0x28be4a;
+    local_a0._4_4_ = 0;
+    uStack_a8 = 3;
+                    /* try { // try from 00d2cb1c to 00d2cb2f has its CatchHandler @ 00d2ced8 */
+    FUN_00aa5c60(uVar8,&local_a0,&local_b0,&local_f0);
+    FUN_0121c4d4(&local_f0);
+  }
+  FUN_0109275c(&local_138);
+                    /* try { // try from 00d2cb44 to 00d2cb5b has its CatchHandler @ 00d2cfe8 */
+  FUN_00d2d8ac(param_1 + 0x249,param_1 + 0x9d);
+  FUN_00d2d8ac(param_1 + 0x276,param_1 + 0x9d);
+  uStack_98 = 1;
+  local_a0._0_4_ = 0x2930b0;
+  local_a0._4_4_ = 0;
+                    /* try { // try from 00d2cb70 to 00d2cb7b has its CatchHandler @ 00d2cf6c */
+  FUN_0121cc9c(plVar11,&local_a0);
+  uStack_98 = 1;
+  local_a0._0_4_ = 0x281d28;
+  local_a0._4_4_ = 0;
+                    /* try { // try from 00d2cb94 to 00d2cb9b has its CatchHandler @ 00d2cf68 */
+  FUN_0121cc9c(param_1 + 0x209,&local_a0);
+  lVar14 = *param_1;
+                    /* try { // try from 00d2cba0 to 00d2cbb7 has its CatchHandler @ 00d2cfe0 */
+  FUN_01202668(&local_a0,0);
+  lVar14 = FUN_01181944(lVar14 + 0x68,&local_a0);
+  local_c0 = (undefined *)((long)&uStack_b8 + 4);
+  uStack_b8 = uStack_b8 & 0xffffff0000000000;
+                    /* try { // try from 00d2cbd0 to 00d2cbe3 has its CatchHandler @ 00d2cf58 */
+  puVar9 = (undefined8 *)FUN_0121cf68(&local_c0,10,0);
+  uStack_98 = *(undefined4 *)(puVar9 + 1);
+  local_130 = 10;
+  local_a0._0_4_ = (int)*puVar9;
+  local_a0._4_4_ = (undefined4)((ulong)*puVar9 >> 0x20);
+  local_138 = "1234567890";
+                    /* try { // try from 00d2cc08 to 00d2cc1b has its CatchHandler @ 00d2cf54 */
+  FUN_01202890(&local_b0,&local_a0,lVar14 + 4,&local_138);
+  FUN_0121cd54(param_1 + 0x20b,&local_c0,0,0x7fffffff);
+  FUN_0121c4d4(&local_c0);
+  uStack_94 = 0;
+  uStack_90 = 0;
+  local_a0._4_4_ = 0;
+  uStack_98 = 0;
+  uStack_8e = 0;
+  uStack_8c = 0;
+  uStack_88 = 0;
+  local_a0._0_4_ = 1;
+                    /* try { // try from 00d2cc54 to 00d2cc5b has its CatchHandler @ 00d2cf50 */
+  FUN_0104f834(&local_a0,(int)param_1[0x236]);
+  local_138 = (char *)((ulong)&local_a0 | 4);
+  local_130 = (int)local_a0 + -1;
+                    /* try { // try from 00d2cc70 to 00d2cc7b has its CatchHandler @ 00d2cf4c */
+  FUN_0121cc9c(param_1 + 0x20d,&local_138);
+  uStack_98 = 2;
+  local_a0._0_4_ = 0x2a7e70;
+  local_a0._4_4_ = 0;
+                    /* try { // try from 00d2cc90 to 00d2cc9b has its CatchHandler @ 00d2cf48 */
+  FUN_0121cc9c(param_1 + 0x20f,&local_a0);
+  lVar14 = *param_1;
+                    /* try { // try from 00d2cca0 to 00d2ccb7 has its CatchHandler @ 00d2cfdc */
+  FUN_01202668(&local_a0,0);
+  lVar14 = FUN_01181944(lVar14 + 0x68,&local_a0);
+  local_c0 = (undefined *)((long)&uStack_b8 + 4);
+  uStack_b8 = uStack_b8 & 0xffffff0000000000;
+                    /* try { // try from 00d2ccd0 to 00d2ccdf has its CatchHandler @ 00d2cf44 */
+  puVar9 = (undefined8 *)FUN_0121cf68(&local_c0,7,0);
+  uStack_98 = *(undefined4 *)(puVar9 + 1);
+  local_a0._0_4_ = (int)*puVar9;
+  local_a0._4_4_ = (undefined4)((ulong)*puVar9 >> 0x20);
+  local_138 = "abcdefghijklmnopqrstuvwxyz";
+  local_130 = 0x1a;
+                    /* try { // try from 00d2cd08 to 00d2cd17 has its CatchHandler @ 00d2cf40 */
+  FUN_01202890(&local_b0,&local_a0,lVar14 + 4,&local_138);
+  FUN_0121cd54(param_1 + 0x215,&local_c0,0,0x7fffffff);
+  FUN_0121c4d4(&local_c0);
+                    /* try { // try from 00d2cd34 to 00d2cd3b has its CatchHandler @ 00d2cfe8 */
+  plVar10 = operator_new(0x20);
+  iVar3 = (int)param_1[0x219];
+  iVar7 = *(int *)((long)param_1 + 0x10cc);
+  *plVar10 = (long)plVar10 + 0xc;
+  plVar10[1] = 0;
+  plVar10[2] = (long)plVar10 + 0x1c;
+  plVar10[3] = 0;
+  if (iVar3 == iVar7) {
+                    /* try { // try from 00d2cd6c to 00d2cd7b has its CatchHandler @ 00d2ceb8 */
+    FUN_00d57180(param_1 + 0x218,(long)iVar3,0,plVar10,1);
+    iVar7 = (int)param_1[0x219];
+  }
+  else {
+    iVar7 = iVar3 + 1;
+    *(long **)(param_1[0x218] + (long)iVar3 * 8) = plVar10;
+    *(int *)(param_1 + 0x219) = iVar7;
+  }
+  local_a0._0_4_ = 0x2930b0;
+  local_a0._4_4_ = 0;
+  uStack_98 = 1;
+                    /* try { // try from 00d2cdb4 to 00d2cdbb has its CatchHandler @ 00d2cf3c */
+  FUN_0121cc9c(*(undefined8 *)(param_1[0x218] + (long)(iVar7 + -1) * 8),&local_a0);
+  local_a0._0_4_ = 0x2930b0;
+  local_a0._4_4_ = 0;
+  uStack_98 = 1;
+                    /* try { // try from 00d2cdd8 to 00d2cde3 has its CatchHandler @ 00d2cf38 */
+  FUN_0121cc9c(*(long *)(param_1[0x218] + (long)(int)param_1[0x219] * 8 + -8) + 0x10,&local_a0);
+  uStack_7c = 0;
+  uStack_80 = 0;
+  local_a0._0_4_ = 0x13e6350;
+  local_a0._4_4_ = 0;
+  uStack_98 = SUB84(param_1,0);
+  uStack_94 = (undefined4)((ulong)param_1 >> 0x20);
+  uStack_90 = 0xdc14;
+  uStack_8e = 0xd2;
+  uStack_8c = 0;
+  uStack_88 = 0;
+  uStack_86 = 0;
+  local_78 = &local_a0;
+                    /* try { // try from 00d2ce08 to 00d2ce0f has its CatchHandler @ 00d2cf28 */
+  plVar10 = operator_new(0x48);
+  *plVar10 = (long)&PTR_LAB_013b4b08;
+  FUN_0109b820(plVar10 + 1);
+  plVar10[8] = 0;
+  *plVar10 = (long)&PTR_LAB_013ccaa8;
+  plVar10[4] = 0;
+  plVar10[3] = 0;
+  plVar10[6] = 0;
+  plVar10[5] = 0;
+  *(undefined8 *)((long)plVar10 + 0x37) = 0;
+  if (local_78 != (long *)0x0) {
+                    /* try { // try from 00d2ce5c to 00d2ce5f has its CatchHandler @ 00d2cec8 */
+    lVar14 = (**(code **)(*local_78 + 0x10))();
+    plVar10[8] = lVar14;
+  }
+  plVar11 = (long *)param_1[0x235];
+  param_1[0x235] = (long)plVar10;
+  plVar10[1] = (long)"/builds/master/acrobits/siplib/src/Rtp.cpp";
+  plVar10[2] = 0xcc0000002a;
+  if ((plVar11 != plVar10) && (plVar11 != (long *)0x0)) {
+    (**(code **)(*plVar11 + 8))();
+  }
+  return;
+}
+

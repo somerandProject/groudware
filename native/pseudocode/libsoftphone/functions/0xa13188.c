@@ -1,0 +1,142 @@
+// rea decompile_all
+// name: FUN_00a13188
+// address: 0xa13188
+// body: available
+// range: 0xa13188-0xa135ef inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 220d7d1b9209fbe6aa232503496f57d239b1599944ed95f51ef4b1b2c144cf17
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Ghidra Listing reports a terminal call at 0xa135ec to 0x122c6f4 FUN_0122c6f4 (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void FUN_00a13188(long param_1)
+
+{
+  FUN_0121c4d4(param_1 + 0x1138);
+  FUN_0121c4d4(param_1 + 0x1128);
+  FUN_0121c4d4(param_1 + 0x1110);
+  FUN_0121c4d4(param_1 + 0x1100);
+  FUN_0121c4d4(param_1 + 0x10f0);
+  FUN_0121c4d4(param_1 + 0x10e0);
+  FUN_0121c4d4(param_1 + 0x10d0);
+  FUN_0121c4d4(param_1 + 0x10a0);
+  FUN_0121c4d4(param_1 + 0x1090);
+  FUN_0121c4d4(param_1 + 0x1078);
+  FUN_0121c4d4(param_1 + 0x1050);
+  FUN_0121c4d4(param_1 + 0x1030);
+  FUN_0121c4d4(param_1 + 0x1008);
+  FUN_0121c4d4(param_1 + 0xff8);
+  FUN_0121c4d4(param_1 + 0xfe8);
+  FUN_0121c4d4(param_1 + 0xfd8);
+  FUN_009f44f4(param_1 + 0xbd8);
+  FUN_009f46e8(param_1 + 0xa78);
+  FUN_0121c4d4(param_1 + 0xa58);
+  FUN_0121c4d4(param_1 + 0xa48);
+  FUN_0121c4d4(param_1 + 0xa38);
+  FUN_0121c4d4(param_1 + 0xa20);
+  FUN_0121c4d4(param_1 + 0xa10);
+  FUN_0121c4d4(param_1 + 0x9a8);
+  FUN_0121c4d4(param_1 + 0x998);
+  FUN_0121c4d4(param_1 + 0x930);
+  FUN_0121c4d4(param_1 + 0x920);
+  FUN_0121c4d4(param_1 + 0x908);
+  FUN_0121c4d4(param_1 + 0x8e0);
+  FUN_0121c4d4(param_1 + 0x8d0);
+  FUN_0121c4d4(param_1 + 0x8c0);
+  FUN_0121c4d4(param_1 + 0x8b0);
+  FUN_0121c4d4(param_1 + 0x8a0);
+  FUN_0121c4d4(param_1 + 0x890);
+  FUN_0121c4d4(param_1 + 0x880);
+  FUN_0121c4d4(param_1 + 0x870);
+  FUN_0121c4d4(param_1 + 0x858);
+  FUN_0121c4d4(param_1 + 0x848);
+  FUN_009f47fc(param_1 + 0x830);
+  FUN_0121c4d4(param_1 + 0x818);
+  FUN_0121c4d4(param_1 + 0x800);
+  FUN_0121c4d4(param_1 + 0x7f0);
+  FUN_0121c4d4(param_1 + 0x7e0);
+  FUN_0121c4d4(param_1 + 0x7c8);
+  FUN_0121c4d4(param_1 + 0x7b0);
+  FUN_0121c4d4(param_1 + 0x790);
+  FUN_0121c4d4(param_1 + 0x770);
+  FUN_0121c4d4(param_1 + 0x758);
+  FUN_0121c4d4(param_1 + 0x748);
+  FUN_0121c4d4(param_1 + 0x738);
+  FUN_0121c4d4(param_1 + 0x710);
+  FUN_009ff6b0(param_1 + 0x6f8);
+  FUN_009ff6b0(param_1 + 0x6e8);
+  FUN_009feba4(param_1 + 0x6c8);
+  FUN_0121c4d4(param_1 + 0x6b0);
+  FUN_009f48dc(param_1 + 0x580);
+  FUN_0065a1a8(param_1 + 0x550);
+  FUN_0121c4d4(param_1 + 0x530);
+  FUN_0121c4d4(param_1 + 0x520);
+  FUN_0121c4d4(param_1 + 0x510);
+  FUN_0121c4d4(param_1 + 0x4f8);
+  FUN_0121c4d4(param_1 + 0x4e8);
+  FUN_0121c4d4(param_1 + 0x4d8);
+  FUN_0121c4d4(param_1 + 0x4c8);
+  FUN_0121c4d4(param_1 + 0x4a8);
+  FUN_0121c4d4(param_1 + 0x498);
+  FUN_0121c4d4(param_1 + 0x488);
+  FUN_0121c4d4(param_1 + 0x470);
+  FUN_0121c4d4(param_1 + 0x460);
+  FUN_0121c4d4(param_1 + 0x448);
+  FUN_0121c4d4(param_1 + 0x430);
+  FUN_0121c4d4(param_1 + 0x420);
+  FUN_0121c4d4(param_1 + 0x408);
+  FUN_0121c4d4(param_1 + 0x3f8);
+  FUN_0121c4d4(param_1 + 1000);
+  FUN_0121c4d4(param_1 + 0x3d0);
+  FUN_0121c4d4(param_1 + 0x3c0);
+  FUN_0121c4d4(param_1 + 0x3b0);
+  FUN_0121c4d4(param_1 + 0x3a0);
+  FUN_0121c4d4(param_1 + 0x390);
+  FUN_0121c4d4(param_1 + 0x380);
+  FUN_0121c4d4(param_1 + 0x370);
+  FUN_0121c4d4(param_1 + 0x360);
+  FUN_0121c4d4(param_1 + 0x350);
+  FUN_0121c4d4(param_1 + 0x340);
+  FUN_0121c4d4(param_1 + 0x330);
+  FUN_0121c4d4(param_1 + 0x318);
+  FUN_0121c4d4(param_1 + 0x308);
+  FUN_0121c4d4(param_1 + 0x2f0);
+  FUN_0121c4d4(param_1 + 0x2e0);
+  FUN_0121c4d4(param_1 + 0x2d0);
+  FUN_0121c4d4(param_1 + 0x2c0);
+  FUN_0121c4d4(param_1 + 0x2b0);
+  FUN_0121c4d4(param_1 + 0x2a0);
+  FUN_0121c4d4(param_1 + 0x290);
+  FUN_0121c4d4(param_1 + 0x278);
+  FUN_0121c4d4(param_1 + 0x268);
+  FUN_0121c4d4(param_1 + 0x250);
+  FUN_0121c4d4(param_1 + 0x240);
+  FUN_0121c4d4(param_1 + 0x230);
+  FUN_0121c4d4(param_1 + 0x220);
+  FUN_0121c4d4(param_1 + 0x200);
+  FUN_0121c4d4(param_1 + 0x1e8);
+  FUN_0121c4d4(param_1 + 0x1c8);
+  FUN_0121c4d4(param_1 + 0x1b0);
+  FUN_0121c4d4(param_1 + 0x1a0);
+  FUN_0121c4d4(param_1 + 0x188);
+  FUN_0121c4d4(param_1 + 0x160);
+  FUN_0121c4d4(param_1 + 0x148);
+  FUN_0121c4d4(param_1 + 0x138);
+  FUN_0121c4d4(param_1 + 0x128);
+  FUN_0121c4d4(param_1 + 0x118);
+  FUN_0121c4d4(param_1 + 0x108);
+  FUN_0121c4d4(param_1 + 0xe0);
+  FUN_0121c4d4(param_1 + 0xd0);
+  FUN_0121c4d4(param_1 + 0xa8);
+  FUN_0121c4d4(param_1 + 0x98);
+  FUN_0121c4d4(param_1 + 0x88);
+  FUN_0121c4d4(param_1 + 0x78);
+  FUN_0121c4d4(param_1 + 0x68);
+  FUN_0121c4d4(param_1 + 0x58);
+  FUN_0121c4d4(param_1 + 0x48);
+  FUN_0121c4d4(param_1 + 0x38);
+  FUN_0122c6f4(param_1);
+  return;
+}
+

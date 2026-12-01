@@ -1,0 +1,143 @@
+// rea decompile_all
+// name: FUN_00de6b5c
+// address: 0xde6b5c
+// body: available
+// range: 0xde6b5c-0xde6d9f inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 220d7d1b9209fbe6aa232503496f57d239b1599944ed95f51ef4b1b2c144cf17
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; A terminal call in this function targets a callee that Ghidra's Non-Returning Functions - Discovered analyzer inferred cannot return, so Ghidra excluded that call's fall-through from the analyzed body and from the pseudocode and facts derived from it. If the callee returns, code reachable only through that fall-through is missing from this result. To compare, analyze a fresh import with REA_GHIDRA_DISABLED_ANALYZERS='Non-Returning Functions - Discovered'.; Ghidra Listing reports a terminal call at 0xde6d54 to 0x13a49b0 operator.delete[] (external=false, thunk=true, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.; Ghidra Listing reports a terminal call at 0xde6d9c to 0x107f68c FUN_0107f68c (external=false, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. Ghidra's Non-Returning Functions - Discovered analyzer bookmarked this callee as a non-returning function it found; the flag is an analysis inference, not an independent verification that the callee cannot return.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void FUN_00de6b5c(undefined8 *param_1,undefined4 param_2,undefined4 param_3,void *param_4)
+
+{
+  int iVar1;
+  void *pvVar2;
+  uint uVar3;
+  ulong uVar4;
+  long lVar5;
+  undefined8 *puVar6;
+  undefined8 *puVar7;
+  ulong uVar8;
+  undefined8 uVar9;
+  void *__s;
+  uint uVar10;
+  ulong uVar11;
+  undefined8 uVar12;
+  undefined8 uVar13;
+  undefined8 uVar14;
+  char *local_60;
+  undefined4 local_58;
+  
+  uVar10 = *(uint *)(param_1 + 1);
+  uVar11 = (ulong)uVar10;
+  if (0xffffffe < (int)uVar10) {
+    local_58 = 0x1c;
+    local_60 = "Requested capacity too large";
+                    /* WARNING: Subroutine does not return */
+    FUN_0107f68c(&local_60,"/builds/master/acrobits/ali/src/ali_array.h",0x89e0000002b);
+  }
+  uVar3 = uVar10;
+  if ((int)uVar10 < 0) {
+    uVar3 = uVar10 + 1;
+  }
+  iVar1 = (int)uVar3 >> 1;
+  if ((int)(0xfffffff - uVar10) <= (int)uVar3 >> 1) {
+    iVar1 = 0xfffffff - uVar10;
+  }
+  if (iVar1 < 2) {
+    iVar1 = 1;
+  }
+  uVar3 = iVar1 + uVar10;
+  if ((int)uVar3 < 5) {
+    uVar3 = 4;
+  }
+  pvVar2 = operator_new__((ulong)uVar3 << 3);
+  __s = (void *)*param_1;
+  if (uVar10 == 0) goto LAB_00de6c70;
+  if ((uVar10 < 4) ||
+     (__s < (void *)((long)pvVar2 + uVar11 * 8) && pvVar2 < (void *)((long)__s + uVar11 * 8))) {
+    uVar4 = 0;
+LAB_00de6c44:
+    lVar5 = uVar11 - uVar4;
+    puVar6 = (undefined8 *)((long)__s + uVar4 * 8);
+    puVar7 = (undefined8 *)((long)pvVar2 + uVar4 * 8);
+    do {
+      uVar9 = *puVar6;
+      lVar5 = lVar5 + -1;
+      *puVar6 = 0;
+      *puVar7 = uVar9;
+      puVar6 = puVar6 + 1;
+      puVar7 = puVar7 + 1;
+    } while (lVar5 != 0);
+  }
+  else {
+    uVar4 = uVar11 & 0xfffffffc;
+    puVar6 = (undefined8 *)((long)pvVar2 + 0x10);
+    puVar7 = (undefined8 *)((long)__s + 0x10);
+    uVar8 = uVar4;
+    do {
+      uVar12 = puVar7[-1];
+      uVar9 = puVar7[-2];
+      uVar14 = puVar7[1];
+      uVar13 = *puVar7;
+      puVar7[-1] = 0;
+      puVar7[-2] = 0;
+      puVar7[1] = 0;
+      *puVar7 = 0;
+      puVar7 = puVar7 + 4;
+      uVar8 = uVar8 - 4;
+      puVar6[-1] = uVar12;
+      puVar6[-2] = uVar9;
+      puVar6[1] = uVar14;
+      *puVar6 = uVar13;
+      puVar6 = puVar6 + 4;
+    } while (uVar8 != 0);
+    if (uVar4 != uVar11) goto LAB_00de6c44;
+  }
+  __s = (void *)*param_1;
+LAB_00de6c70:
+  iVar1 = *(int *)((long)param_1 + 0xc);
+  *param_1 = pvVar2;
+  *(uint *)((long)param_1 + 0xc) = uVar3;
+  uVar3 = (uint)((ulong)((long)param_4 - (long)__s) >> 3);
+  if (((void *)((long)__s + (long)(int)uVar10 * 8) <= param_4 || param_4 < __s) ||
+      __s == (void *)0x0) {
+    uVar3 = 0xffffffff;
+  }
+  if ((int)uVar3 < 0) {
+                    /* try { // try from 00de6cbc to 00de6ccf has its CatchHandler @ 00de6da0 */
+    FUN_00de6db8(param_1,param_2,param_3,param_4);
+  }
+  else {
+                    /* try { // try from 00de6ca8 to 00de6cb7 has its CatchHandler @ 00de6da4 */
+    FUN_00de6db8(param_1,param_2,param_3,(void *)((long)pvVar2 + (ulong)uVar3 * 8));
+  }
+  if (uVar10 != 0) {
+    while( true ) {
+      uVar10 = uVar10 - 1;
+      uVar11 = (long)(int)uVar11 - 1;
+      pvVar2 = *(void **)((long)__s + uVar11 * 8);
+      if (pvVar2 != (void *)0x0) {
+        if (*(long **)((long)pvVar2 + 8) != (long *)0x0) {
+          (**(code **)(**(long **)((long)pvVar2 + 8) + 8))();
+        }
+        operator_delete(pvVar2);
+      }
+      *(undefined8 *)((long)__s + uVar11 * 8) = 0xffffffffffffffff;
+      if (uVar10 == 0) break;
+      uVar11 = uVar11 & 0xffffffff;
+    }
+  }
+  if (iVar1 != 0) {
+    memset(__s,0,(long)iVar1 << 3);
+  }
+  if (__s == (void *)0x0) {
+    return;
+  }
+  operator_delete__(__s);
+  return;
+}
+

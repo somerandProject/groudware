@@ -1,0 +1,50 @@
+// rea decompile_all
+// name: FUN_00a8bb28
+// address: 0xa8bb28
+// body: available
+// range: 0xa8bb28-0xa8bc0f inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 220d7d1b9209fbe6aa232503496f57d239b1599944ed95f51ef4b1b2c144cf17
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Ghidra Listing reports a terminal call at 0xa8bc0c to 0xa13188 FUN_00a13188 (external=false, thunk=false, hasNoReturn=false); fallthrough is excluded by Ghidra's flow model. The reason for the terminal flow is not established by this observation.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void FUN_00a8bb28(undefined8 *param_1)
+
+{
+  void *__s;
+  long *plVar1;
+  
+  *param_1 = &PTR_FUN_013d50f0;
+  FUN_00a8e8ec(param_1 + 0x23d);
+  FUN_009ae044(param_1 + 0x23b);
+  FUN_00a8e9c4(param_1 + 0x239,*(undefined4 *)(param_1 + 0x23a));
+  __s = (void *)param_1[0x239];
+  if (*(int *)((long)param_1 + 0x11d4) != 0) {
+    memset(__s,0,(long)*(int *)((long)param_1 + 0x11d4) << 5);
+    __s = (void *)param_1[0x239];
+  }
+  if (__s != (void *)0x0) {
+    operator_delete__(__s);
+  }
+  param_1[0x239] = 0xffffffffffffffff;
+  *param_1 = &PTR_LAB_013d5188;
+  param_1[0x23a] = 0x3fffffff7fffffff;
+  FUN_00a86ba8(param_1 + 0x237);
+  plVar1 = (long *)param_1[0x236];
+  if (plVar1 != (long *)0x0) {
+                    /* try { // try from 00a8bbd8 to 00a8bbdb has its CatchHandler @ 00a8bc14 */
+    (**(code **)(*plVar1 + 0x18))(plVar1,param_1 + 0x231);
+    param_1[0x236] = 0;
+  }
+  plVar1 = (long *)param_1[0x230];
+  if (plVar1 != (long *)0x0) {
+                    /* try { // try from 00a8bbf8 to 00a8bbfb has its CatchHandler @ 00a8bc10 */
+    (**(code **)(*plVar1 + 0x18))(plVar1,param_1 + 0x22b);
+    param_1[0x230] = 0;
+  }
+  FUN_00a13188(param_1 + 1);
+  return;
+}
+

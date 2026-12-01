@@ -1,0 +1,132 @@
+// rea decompile_all
+// name: FUN_009faafc
+// address: 0x9faafc
+// body: available
+// range: 0x9faafc-0x9fad17 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 220d7d1b9209fbe6aa232503496f57d239b1599944ed95f51ef4b1b2c144cf17
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; A terminal call in this function targets a callee that Ghidra's Non-Returning Functions - Discovered analyzer inferred cannot return, so Ghidra excluded that call's fall-through from the analyzed body and from the pseudocode and facts derived from it. If the callee returns, code reachable only through that fall-through is missing from this result. To compare, analyze a fresh import with REA_GHIDRA_DISABLED_ANALYZERS='Non-Returning Functions - Discovered'.; Ghidra Listing reports a terminal call at 0x9fad14 to 0x107f68c FUN_0107f68c (external=false, thunk=false, hasNoReturn=true); fallthrough is excluded by Ghidra's flow model. Ghidra's Non-Returning Functions - Discovered analyzer bookmarked this callee as a non-returning function it found; the flag is an analysis inference, not an independent verification that the callee cannot return.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void FUN_009faafc(undefined8 *param_1,int *param_2)
+
+{
+  uint uVar1;
+  int iVar2;
+  int *piVar3;
+  int iVar4;
+  ulong uVar5;
+  int *piVar6;
+  int local_e0 [5];
+  undefined2 local_cc;
+  undefined1 local_ca;
+  undefined *local_c0;
+  undefined4 local_b8;
+  undefined8 local_b0;
+  undefined8 uStack_a8;
+  undefined8 *local_98;
+  undefined4 local_90;
+  undefined8 local_88;
+  int local_80 [6];
+  undefined8 local_68;
+  undefined4 local_60;
+  undefined8 local_58;
+  undefined4 local_50;
+  char *local_48;
+  undefined4 local_40;
+  undefined4 uStack_3c;
+  undefined7 uStack_38;
+  
+  local_98 = &local_88;
+  uStack_a8 = param_1[1];
+  local_b0 = *param_1;
+  local_c0 = &DAT_0028a274;
+  local_88 = 0;
+  local_80[0] = 0;
+  local_80[2] = 0;
+  local_80[3] = 0;
+  local_80[4] = 0;
+  local_68 = 0;
+  local_60 = 0;
+  local_58 = 0;
+  local_50 = 0;
+  local_90 = 4;
+  local_b8 = 1;
+  uVar1 = FUN_0121c0a4(&local_98,&local_b0,&local_c0,1);
+  *param_2 = 0;
+  if (0 < (int)uVar1) {
+    iVar4 = 0;
+    uVar5 = (ulong)uVar1;
+    piVar6 = local_80;
+    do {
+      iVar2 = *piVar6;
+      piVar3 = *(int **)(piVar6 + -2);
+      if (iVar2 == 2) {
+        if ((short)*piVar3 != 0x6f74) goto LAB_009fabc4;
+        if (iVar4 == 4) goto LAB_009facec;
+        iVar2 = 2;
+LAB_009fabb8:
+        param_2[(long)iVar4 + 1] = iVar2;
+        iVar4 = iVar4 + 1;
+        *param_2 = iVar4;
+      }
+      else {
+        if (iVar2 == 3) {
+          if ((short)*piVar3 == 0x6170 && *(char *)((long)piVar3 + 2) == 'i') {
+            if (iVar4 == 4) {
+LAB_009facec:
+              local_40 = 0x1c;
+              local_48 = "Requested capacity too large";
+                    /* WARNING: Subroutine does not return */
+              FUN_0107f68c(&local_48,"/builds/master/acrobits/ali/src/ali_array.h",0xac60000002b);
+            }
+            iVar2 = 3;
+          }
+          else {
+            if ((short)*piVar3 != 0x7070 || *(char *)((long)piVar3 + 2) != 'i') goto LAB_009fabc4;
+            if (iVar4 == 4) goto LAB_009facec;
+            iVar2 = 4;
+          }
+          goto LAB_009fabb8;
+        }
+        if (iVar2 == 4) {
+          if (*piVar3 == 0x6d6f7266) {
+            if (iVar4 == 4) goto LAB_009facec;
+            iVar2 = 1;
+          }
+          else {
+            if (*piVar3 != 0x64697072) goto LAB_009fabc4;
+            if (iVar4 == 4) goto LAB_009facec;
+            iVar2 = 5;
+          }
+          goto LAB_009fabb8;
+        }
+      }
+LAB_009fabc4:
+      piVar6 = piVar6 + 4;
+      uVar5 = uVar5 - 1;
+    } while (uVar5 != 0);
+    if (iVar4 != 0) {
+      return;
+    }
+  }
+  local_ca = 0;
+  local_cc = 0;
+  local_e0[4] = 4;
+  local_e0[2] = 1;
+  local_e0[3] = 5;
+  local_e0[0] = 4;
+  local_e0[1] = 3;
+  if (local_e0 != param_2) {
+    FUN_00a01af8(param_2,local_e0);
+    local_48 = (char *)0x0;
+    local_40 = 0;
+    uStack_3c = 0;
+    uStack_38 = 0;
+    FUN_00a01af8(&local_48,local_e0);
+  }
+  return;
+}
+

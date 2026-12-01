@@ -1,0 +1,198 @@
+// rea decompile_all
+// name: FUN_0120afec
+// address: 0x120afec
+// body: available
+// range: 0x120afec-0x120b367 inclusive
+// non_contiguous: false
+// provider: Ghidra 12.2 (ghidra)
+// analysis_profile: 220d7d1b9209fbe6aa232503496f57d239b1599944ed95f51ef4b1b2c144cf17
+// limitations: Ghidra Program checkpoint mode is enabled (REA_GHIDRA_CHECKPOINT_DIR). Opening the same target/profile automatically restores saved analysis, names, comments and types; no separate save or restore tool is needed. Restored analysis is retained state, not a fresh discovery.; REA saves initial completed analysis and metadata changes on normal close (close_binary in MCP). A failed save retains the live session for close retry. Sessions can share a target; a save is refused when another session saved first, and its edits must be reapplied after reopening. Cancellation or process failure can lose changes after the last successful save; unfinished initial auto-analysis is not resumable.; The live project is a temporary working copy. Checkpoints persist in REA_GHIDRA_CHECKPOINT_DIR; source executables and caller-selected source projects are not modified.; Default-space addresses use lowercase 0x-prefixed hexadecimal; other address spaces use <percent-encoded-space>:0x<hex>.; Created the initial owned Ghidra Program from the executable and saved its analysis checkpoint; metadata edits are saved on normal close.; Known provider defect ghidra-10154 (jump-table-unrecovered-function-truncated): Ghidra 12.2 leaves an aarch64 switch unrecovered when it is a byte-offset bounded by and-0xff. The function body stops at the indirect branch. Upstream issue https://github.com/NationalSecurityAgency/ghidra/issues/10154 is open and names a Swift -O swift-enum switch; it has no fix commit and no milestone. REA reproduced the unrecovered jump table on the exact 12.2 build with an AArch64 ELF object of that instruction shape. A compare-bounded byte table still recovers. This record stays on every admitted build until a release is known to clear it.; Pseudocode is Ghidra decompiler output, not original source and not text-equivalent to Hopper output.; External functions and functions without an analyzable body return null; other decompiler failures remain explicit.
+// pseudocode: provider-specific; not original source
+
+
+void FUN_0120afec(long param_1,long param_2)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined1 uVar3;
+  undefined1 uVar4;
+  undefined8 uVar5;
+  undefined8 uVar6;
+  
+  FUN_0121c688();
+  FUN_0121c688(param_1 + 0x10,param_2 + 0x10);
+  uVar1 = *(undefined4 *)(param_1 + 0x28);
+  uVar6 = *(undefined8 *)(param_2 + 0x20);
+  *(undefined4 *)(param_1 + 0x28) = *(undefined4 *)(param_2 + 0x28);
+  uVar5 = *(undefined8 *)(param_1 + 0x20);
+  *(undefined4 *)(param_2 + 0x28) = uVar1;
+  uVar1 = *(undefined4 *)(param_2 + 0x2c);
+  uVar2 = *(undefined4 *)(param_1 + 0x2c);
+  *(undefined8 *)(param_1 + 0x20) = uVar6;
+  *(undefined8 *)(param_2 + 0x20) = uVar5;
+  uVar6 = *(undefined8 *)(param_2 + 0x30);
+  *(undefined4 *)(param_1 + 0x2c) = uVar1;
+  *(undefined4 *)(param_2 + 0x2c) = uVar2;
+  uVar1 = *(undefined4 *)(param_1 + 0x38);
+  *(undefined4 *)(param_1 + 0x38) = *(undefined4 *)(param_2 + 0x38);
+  *(undefined4 *)(param_2 + 0x38) = uVar1;
+  uVar1 = *(undefined4 *)(param_1 + 0x3c);
+  *(undefined4 *)(param_1 + 0x3c) = *(undefined4 *)(param_2 + 0x3c);
+  uVar5 = *(undefined8 *)(param_1 + 0x30);
+  *(undefined4 *)(param_2 + 0x3c) = uVar1;
+  uVar1 = *(undefined4 *)(param_2 + 0x48);
+  *(undefined8 *)(param_1 + 0x30) = uVar6;
+  uVar2 = *(undefined4 *)(param_1 + 0x48);
+  *(undefined8 *)(param_2 + 0x30) = uVar5;
+  uVar5 = *(undefined8 *)(param_2 + 0x40);
+  *(undefined4 *)(param_1 + 0x48) = uVar1;
+  uVar6 = *(undefined8 *)(param_1 + 0x40);
+  *(undefined4 *)(param_2 + 0x48) = uVar2;
+  uVar1 = *(undefined4 *)(param_2 + 0x4c);
+  *(undefined8 *)(param_1 + 0x40) = uVar5;
+  uVar2 = *(undefined4 *)(param_1 + 0x4c);
+  *(undefined8 *)(param_2 + 0x40) = uVar6;
+  *(undefined4 *)(param_1 + 0x4c) = uVar1;
+  *(undefined4 *)(param_2 + 0x4c) = uVar2;
+  FUN_0121c688(param_1 + 0x50,param_2 + 0x50);
+  FUN_0121c688(param_1 + 0x60,param_2 + 0x60);
+  uVar1 = *(undefined4 *)(param_1 + 0x78);
+  uVar6 = *(undefined8 *)(param_2 + 0x70);
+  *(undefined4 *)(param_1 + 0x78) = *(undefined4 *)(param_2 + 0x78);
+  uVar5 = *(undefined8 *)(param_1 + 0x70);
+  *(undefined4 *)(param_2 + 0x78) = uVar1;
+  uVar1 = *(undefined4 *)(param_2 + 0x7c);
+  *(undefined8 *)(param_1 + 0x70) = uVar6;
+  uVar2 = *(undefined4 *)(param_1 + 0x7c);
+  *(undefined8 *)(param_2 + 0x70) = uVar5;
+  uVar3 = *(undefined1 *)(param_2 + 0x80);
+  *(undefined4 *)(param_1 + 0x7c) = uVar1;
+  uVar4 = *(undefined1 *)(param_1 + 0x80);
+  *(undefined4 *)(param_2 + 0x7c) = uVar2;
+  uVar6 = *(undefined8 *)(param_2 + 0x88);
+  *(undefined1 *)(param_1 + 0x80) = uVar3;
+  uVar5 = *(undefined8 *)(param_1 + 0x88);
+  *(undefined1 *)(param_2 + 0x80) = uVar4;
+  uVar1 = *(undefined4 *)(param_2 + 0x90);
+  *(undefined8 *)(param_1 + 0x88) = uVar6;
+  uVar2 = *(undefined4 *)(param_1 + 0x90);
+  *(undefined8 *)(param_2 + 0x88) = uVar5;
+  *(undefined4 *)(param_1 + 0x90) = uVar1;
+  *(undefined4 *)(param_2 + 0x90) = uVar2;
+  uVar5 = *(undefined8 *)(param_1 + 0x94);
+  *(undefined8 *)(param_1 + 0x94) = *(undefined8 *)(param_2 + 0x94);
+  *(undefined8 *)(param_2 + 0x94) = uVar5;
+  FUN_0121c688(param_1 + 0xa0,param_2 + 0xa0);
+  FUN_0121c688(param_1 + 0xb0,param_2 + 0xb0);
+  uVar1 = *(undefined4 *)(param_1 + 200);
+  uVar6 = *(undefined8 *)(param_2 + 0xc0);
+  *(undefined4 *)(param_1 + 200) = *(undefined4 *)(param_2 + 200);
+  uVar5 = *(undefined8 *)(param_1 + 0xc0);
+  *(undefined4 *)(param_2 + 200) = uVar1;
+  uVar1 = *(undefined4 *)(param_2 + 0xcc);
+  uVar2 = *(undefined4 *)(param_1 + 0xcc);
+  *(undefined8 *)(param_1 + 0xc0) = uVar6;
+  *(undefined8 *)(param_2 + 0xc0) = uVar5;
+  uVar6 = *(undefined8 *)(param_2 + 0xd0);
+  *(undefined4 *)(param_1 + 0xcc) = uVar1;
+  *(undefined4 *)(param_2 + 0xcc) = uVar2;
+  uVar1 = *(undefined4 *)(param_1 + 0xd8);
+  *(undefined4 *)(param_1 + 0xd8) = *(undefined4 *)(param_2 + 0xd8);
+  *(undefined4 *)(param_2 + 0xd8) = uVar1;
+  uVar1 = *(undefined4 *)(param_1 + 0xdc);
+  *(undefined4 *)(param_1 + 0xdc) = *(undefined4 *)(param_2 + 0xdc);
+  *(undefined4 *)(param_2 + 0xdc) = uVar1;
+  uVar1 = *(undefined4 *)(param_1 + 0xe8);
+  *(undefined4 *)(param_1 + 0xe8) = *(undefined4 *)(param_2 + 0xe8);
+  uVar5 = *(undefined8 *)(param_1 + 0xd0);
+  *(undefined4 *)(param_2 + 0xe8) = uVar1;
+  uVar1 = *(undefined4 *)(param_2 + 0xec);
+  *(undefined8 *)(param_1 + 0xd0) = uVar6;
+  uVar2 = *(undefined4 *)(param_1 + 0xec);
+  *(undefined8 *)(param_2 + 0xd0) = uVar5;
+  uVar5 = *(undefined8 *)(param_2 + 0xe0);
+  *(undefined4 *)(param_1 + 0xec) = uVar1;
+  uVar6 = *(undefined8 *)(param_1 + 0xe0);
+  *(undefined4 *)(param_2 + 0xec) = uVar2;
+  uVar1 = *(undefined4 *)(param_2 + 0xf8);
+  *(undefined8 *)(param_1 + 0xe0) = uVar5;
+  uVar2 = *(undefined4 *)(param_1 + 0xf8);
+  *(undefined8 *)(param_2 + 0xe0) = uVar6;
+  uVar5 = *(undefined8 *)(param_2 + 0xf0);
+  *(undefined4 *)(param_1 + 0xf8) = uVar1;
+  uVar6 = *(undefined8 *)(param_1 + 0xf0);
+  *(undefined4 *)(param_2 + 0xf8) = uVar2;
+  uVar1 = *(undefined4 *)(param_2 + 0xfc);
+  *(undefined8 *)(param_1 + 0xf0) = uVar5;
+  uVar2 = *(undefined4 *)(param_1 + 0xfc);
+  *(undefined8 *)(param_2 + 0xf0) = uVar6;
+  *(undefined4 *)(param_1 + 0xfc) = uVar1;
+  *(undefined4 *)(param_2 + 0xfc) = uVar2;
+  FUN_01206a90(param_1 + 0x100,param_2 + 0x100);
+  FUN_0121c688(param_1 + 0x1f0,param_2 + 0x1f0);
+  FUN_0121c688(param_1 + 0x200,param_2 + 0x200);
+  uVar5 = *(undefined8 *)(param_1 + 0x210);
+  uVar3 = *(undefined1 *)(param_2 + 0x218);
+  uVar4 = *(undefined1 *)(param_1 + 0x218);
+  *(undefined8 *)(param_1 + 0x210) = *(undefined8 *)(param_2 + 0x210);
+  uVar1 = *(undefined4 *)(param_2 + 0x228);
+  *(undefined8 *)(param_2 + 0x210) = uVar5;
+  *(undefined1 *)(param_1 + 0x218) = uVar3;
+  uVar2 = *(undefined4 *)(param_1 + 0x228);
+  *(undefined1 *)(param_2 + 0x218) = uVar4;
+  uVar6 = *(undefined8 *)(param_2 + 0x220);
+  *(undefined4 *)(param_1 + 0x228) = uVar1;
+  uVar5 = *(undefined8 *)(param_1 + 0x220);
+  *(undefined4 *)(param_2 + 0x228) = uVar2;
+  uVar1 = *(undefined4 *)(param_2 + 0x22c);
+  *(undefined8 *)(param_1 + 0x220) = uVar6;
+  uVar2 = *(undefined4 *)(param_1 + 0x22c);
+  *(undefined8 *)(param_2 + 0x220) = uVar5;
+  uVar5 = *(undefined8 *)(param_2 + 0x230);
+  *(undefined4 *)(param_1 + 0x22c) = uVar1;
+  *(undefined4 *)(param_2 + 0x22c) = uVar2;
+  uVar1 = *(undefined4 *)(param_2 + 0x238);
+  uVar6 = *(undefined8 *)(param_1 + 0x230);
+  *(undefined8 *)(param_1 + 0x230) = uVar5;
+  uVar2 = *(undefined4 *)(param_1 + 0x238);
+  *(undefined4 *)(param_1 + 0x238) = uVar1;
+  *(undefined8 *)(param_2 + 0x230) = uVar6;
+  *(undefined4 *)(param_2 + 0x238) = uVar2;
+  uVar5 = *(undefined8 *)(param_1 + 0x23c);
+  *(undefined8 *)(param_1 + 0x23c) = *(undefined8 *)(param_2 + 0x23c);
+  *(undefined8 *)(param_2 + 0x23c) = uVar5;
+  uVar6 = *(undefined8 *)(param_2 + 0x248);
+  uVar1 = *(undefined4 *)(param_1 + 0x250);
+  *(undefined4 *)(param_1 + 0x250) = *(undefined4 *)(param_2 + 0x250);
+  *(undefined4 *)(param_2 + 0x250) = uVar1;
+  uVar1 = *(undefined4 *)(param_1 + 0x254);
+  *(undefined4 *)(param_1 + 0x254) = *(undefined4 *)(param_2 + 0x254);
+  *(undefined4 *)(param_2 + 0x254) = uVar1;
+  uVar1 = *(undefined4 *)(param_1 + 0x260);
+  *(undefined4 *)(param_1 + 0x260) = *(undefined4 *)(param_2 + 0x260);
+  uVar5 = *(undefined8 *)(param_1 + 0x248);
+  *(undefined8 *)(param_1 + 0x248) = uVar6;
+  *(undefined4 *)(param_2 + 0x260) = uVar1;
+  uVar1 = *(undefined4 *)(param_1 + 0x264);
+  *(undefined8 *)(param_2 + 0x248) = uVar5;
+  *(undefined4 *)(param_1 + 0x264) = *(undefined4 *)(param_2 + 0x264);
+  uVar5 = *(undefined8 *)(param_1 + 600);
+  *(undefined4 *)(param_2 + 0x264) = uVar1;
+  uVar1 = *(undefined4 *)(param_2 + 0x270);
+  *(undefined8 *)(param_1 + 600) = *(undefined8 *)(param_2 + 600);
+  uVar2 = *(undefined4 *)(param_1 + 0x270);
+  *(undefined8 *)(param_2 + 600) = uVar5;
+  uVar5 = *(undefined8 *)(param_2 + 0x268);
+  *(undefined4 *)(param_1 + 0x270) = uVar1;
+  uVar6 = *(undefined8 *)(param_1 + 0x268);
+  *(undefined4 *)(param_2 + 0x270) = uVar2;
+  uVar1 = *(undefined4 *)(param_2 + 0x274);
+  *(undefined8 *)(param_1 + 0x268) = uVar5;
+  uVar2 = *(undefined4 *)(param_1 + 0x274);
+  *(undefined8 *)(param_2 + 0x268) = uVar6;
+  *(undefined4 *)(param_1 + 0x274) = uVar1;
+  *(undefined4 *)(param_2 + 0x274) = uVar2;
+  return;
+}
+
